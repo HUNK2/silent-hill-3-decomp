@@ -70,3 +70,13 @@ Our own work here, such as the build tools, names, comments and guides, is under
 It cannot cover what is not ours. Silent Hill 3, its characters and its original code belong to Konami, and the library parts belong to their owners, such as Sony and CRI. The source was reconstructed from the game, so the licence gives you no rights to the game itself.
 
 This is a fan project. It is not made or approved by Konami. There are no game files, compilers or listings of the original code here.
+
+## Credits
+
+- **Team Silent and Konami**, who made Silent Hill 3.
+- [**Memory of Alessa**](https://github.com/dreamingmoths/memory-of-alessa) by dreamingmoths and contributors, a separate, human-made decompilation of Silent Hill 3. The compiler settings used here started from theirs. They are not part of this project and [do not support AI-driven work](https://github.com/dreamingmoths/memory-of-alessa/blob/HEAD/docs/llm-policy.md), so please do not take questions about this one to them.
+- [Ghidra](https://github.com/NationalSecurityAgency/ghidra) and the [Emotion Engine extension](https://github.com/chaoticgd/ghidra-emotionengine-reloaded) by chaoticgd, used to read the original code.
+- [m2c](https://github.com/matt-kempster/m2c) by Matt Kempster and contributors, used for some first drafts.
+- [decomp.me's compiler collection](https://github.com/decompme/compilers) and [AngheloAlf's PS2 toolchain archive](https://github.com/AngheloAlf/sce_ps2_sdk_24), for keeping the old GNU compilers available.
+- [v86](https://github.com/copy/v86) by copy, which runs the old Linux compiler on Windows.
+- [PS2SDK](https://github.com/ps2dev/ps2sdk) by ps2dev, for its PS2 system call documentation.
