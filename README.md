@@ -63,6 +63,10 @@ The main game code is. Pictures, sound, models, text and some graphics and sound
 | [mods](mods/README.md) | How to change the game, and examples |
 | [sh3](sh3/README.md) | The build tools, the checkers and the record of each match |
 
-## Rights
+## Licence
 
-This is a fan project. It is not made or approved by Konami, who own Silent Hill 3 and its characters. There are no game files, compilers or listings of the original code here. The source was reconstructed from the game, so no licence is offered for it.
+Our own work here, such as the build tools, names, comments and guides, is under the [MIT licence](LICENSE).
+
+It cannot cover what is not ours. Silent Hill 3, its characters and its original code belong to Konami, and the library parts belong to their owners, such as Sony and CRI. The source was reconstructed from the game, so the licence gives you no rights to the game itself.
+
+This is a fan project. It is not made or approved by Konami. There are no game files, compilers or listings of the original code here.
