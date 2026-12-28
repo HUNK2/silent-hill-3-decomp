@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="All 9,824 functions are done. 97.3 percent is C code and 2.7 percent is assembly.">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#151716"/><stop offset="1" stop-color="#0b0d0c"/></linearGradient></defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<text x="60" y="112" font-size="84" fill="#f1ecd8" font-weight="700">100%</text>
+<text x="290" y="78" font-size="34" fill="#f1ecd8" font-weight="600">of the main game code is rebuilt</text>
+<text x="290" y="116" font-size="26" fill="#c9beae" >9,824 of 9,824 functions, each one an exact match</text>
+<clipPath id="r"><rect x="60" y="156" width="1080" height="46" rx="12"/></clipPath>
+<g clip-path="url(#r)"><rect x="60" y="156" width="1048" height="46" fill="#e8472f"/><rect x="1111" y="156" width="40" height="46" fill="#ebe5cf"/></g>
+<rect x="60" y="234" width="24" height="24" rx="5" fill="#e8472f"/><text x="96" y="255" font-size="26" fill="#ddd3c3" >97.3% C code</text>
+<rect x="330" y="234" width="24" height="24" rx="5" fill="#ebe5cf"/><text x="366" y="255" font-size="26" fill="#ddd3c3" >2.7% assembly, a form that is harder to read</text>
+</g>
+</svg>

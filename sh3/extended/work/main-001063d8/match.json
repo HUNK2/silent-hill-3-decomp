@@ -1,0 +1,50 @@
+{
+  "owner": "sol-claude-18",
+  "key": "main-001063d8",
+  "bodyBytes": 360,
+  "spanBytes": 360,
+  "compiledBytes": 360,
+  "source": "eac30341edd7d7a182ccc6b02bb94aa28cca847c80b2531cd28a7f03cc452d5b",
+  "text": "1f2bdc35ff338a209ae307039a0f94af9420b36907015abf7a37d5c9d6072903",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc",
+    "--ps2-gselect"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "D_003cb400": "0x003cb400",
+      "FUN_001042f0": "0x001042f0",
+      "FUN_00104738": "0x00104738",
+      "D_003495a4": "0x003495a4",
+      "FUN_00104768": "0x00104768",
+      "FUN_00100a60": "0x00100a60",
+      "D_003cc040": "0x003cc040",
+      "D_003ccb00": "0x003ccb00",
+      "FUN_00103ae8": "0x00103ae8",
+      "FUN_00100a70": "0x00100a70",
+      "FUN_00100aa0": "0x00100aa0"
+    },
+    "relocations": 21
+  },
+  "hardware": {
+    "kind": "gselect",
+    "header": "ee-gnu-select-v1.h",
+    "sha256": "39b0fedfb84089bcfaa059bf0bbdd6104fdef5b1d976fa01e8883c7ad7eb4be8",
+    "translationUnit": "98feff508d75a54998acb64202e190fbfe514a869ca228b08bbc7dd0fbaa3632"
+  },
+  "differences": 0,
+  "exact": true
+}

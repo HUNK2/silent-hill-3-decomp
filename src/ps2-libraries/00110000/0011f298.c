@@ -1,0 +1,1 @@
+extern char D_003bc0f8; extern int mpeg_report_error(int,void *); int func(int x) { return mpeg_report_error(x,&D_003bc0f8); }

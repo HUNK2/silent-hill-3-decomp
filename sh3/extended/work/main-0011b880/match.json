@@ -1,0 +1,27 @@
+{
+  "owner": "astra-claude-22",
+  "key": "main-0011b880",
+  "bodyBytes": 692,
+  "spanBytes": 692,
+  "compiledBytes": 692,
+  "source": "27f7e38e84c3bd2b872dab26c45dd5f9f17edd58405bde5c40fe0488a46e9d6d",
+  "text": "8aa50edc735d558641a19bbfc5cf86b2e9bc332c88644d3726fc09d88daef599",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc"
+  ],
+  "linked": false,
+  "linkage": null,
+  "differences": 0,
+  "exact": true
+}

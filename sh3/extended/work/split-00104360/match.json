@@ -1,0 +1,43 @@
+{
+  "owner": "astra-03",
+  "key": "split-00104360",
+  "bodyBytes": 896,
+  "spanBytes": 900,
+  "compiledBytes": 900,
+  "source": "b7963c14c0029cf2cc5dce01266f104d6bc75e02fb9ee76dfe8f3192cee7ebbe",
+  "text": "4394ad0a090127efacc27b49a15835668604c4d1e84d1ffa2068a52e6d2f52aa",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "D_003495a8": "0x003495a8",
+      "D_003495a0": "0x003495a0",
+      "D_003cc080": "0x003cc080",
+      "FUN_001104b0": "0x001104b0",
+      "D_00349520": "0x00349520",
+      "FUN_00100a90": "0x00100a90"
+    },
+    "relocations": 15,
+    "rodata": {
+      "address": 3911936,
+      "bytes": 100,
+      "sha256": "f23299bbb923ad3d35028f591625599bb509aa3e6483a4c2cbe1d4e50d1e7e73"
+    }
+  },
+  "differences": 0,
+  "exact": true
+}

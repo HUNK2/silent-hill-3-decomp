@@ -1,0 +1,32 @@
+{
+  "owner": "sol-27",
+  "key": "main-00120de8",
+  "bodyBytes": 44,
+  "spanBytes": 44,
+  "compiledBytes": 44,
+  "source": "a9085a26b5737fc5d2fa06c2e1458ec3b82f8f3146cc57853338b69575b68ebd",
+  "text": "0653b2873b818895db5a763b0463362ce13587872d87036b6e80b401ac356d77",
+  "compiler": "c894c769efbce7938f7c334ee408e6e3c1fae2da033e02cbdecfe9f88210f236",
+  "flags": [
+    "-c",
+    "-O3,p",
+    "-sym=off,noelf",
+    "-sdatathreshold",
+    "0",
+    "-cwd",
+    "source"
+  ],
+  "options": [
+    "--ps2-geometry"
+  ],
+  "linked": false,
+  "linkage": null,
+  "hardware": {
+    "kind": "geometry",
+    "header": "vu-geometry-v1.h",
+    "sha256": "4ff64602ad1322efcee526743fda06de9b19e49cb42caa1a161d903793b5377f",
+    "translationUnit": "9eded4f9aa815a3917189e8cecad2607f23cbb70d91e1c2314c7fbf6b58af623"
+  },
+  "differences": 0,
+  "exact": true
+}

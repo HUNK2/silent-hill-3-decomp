@@ -1,0 +1,40 @@
+{
+  "owner": "sol-claude-18",
+  "key": "main-00116738",
+  "bodyBytes": 484,
+  "spanBytes": 484,
+  "compiledBytes": 484,
+  "source": "087a65548dcbfce01ce524a9e752cd45967d20b81b87415bf8b4f654ab88e3da",
+  "text": "3c627a237bd5d3bc86ace58397476cf87a372cd612e7700ee1a4a3259e0e3a47",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc",
+    "--ps2-sync"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "FUN_00116670": "0x00116670"
+    },
+    "relocations": 2
+  },
+  "hardware": {
+    "kind": "sync",
+    "header": "ee-sync-v1.h",
+    "sha256": "0f704ddef4e49ee9b3a930daed43ec2c7b3c94fc271057a153e5c0883bd6f53e",
+    "translationUnit": "108a15a9b005ab676a1e20e2aef349e74f5b38a802e8311e5b2d2edbbd78ed09"
+  },
+  "differences": 0,
+  "exact": true
+}

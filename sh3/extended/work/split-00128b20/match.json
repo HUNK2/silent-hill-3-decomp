@@ -1,0 +1,46 @@
+{
+  "owner": "astra-10",
+  "key": "split-00128b20",
+  "bodyBytes": 2852,
+  "spanBytes": 2892,
+  "compiledBytes": 2892,
+  "source": "2553aadc57b198a083e3005ce73326160664f1cabb6f1350b9a56e3a6e8b3215",
+  "text": "0310759a0491f98ed5dad785d98b63dae8822342210e57dc450608aa8c8290ca",
+  "compiler": "59ec92b3f9f3513e0633331af304733e3094de30884e662a8cb584a51c1c42b5",
+  "assembler": "b8cfdb6ecb6931642914020f92a62e653378f57230eed4895f69afa050d47b5e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL",
+    "-g",
+    "-gstabs"
+  ],
+  "options": [
+    "--ee-296",
+    "--as-debug"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "D_003bd270": "0x003bd270",
+      "litodp": "0x00124b50",
+      "dpmul": "0x00124618",
+      "dpadd": "0x00124558",
+      "dptoli": "0x00124c08",
+      "dpsub": "0x001245b0",
+      "FUN_00112458": "0x00112458",
+      "FUN_0012b180": "0x0012b180",
+      "dpcmp": "0x00124b00",
+      "D_003bd280": "0x003bd280"
+    },
+    "relocations": 63
+  },
+  "runtime": "8f2e7011095c19e49e6e744ab18feadb63be37ec69b38b2d9eb3ed2698948722",
+  "differences": 0,
+  "exact": true
+}

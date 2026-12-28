@@ -1,0 +1,1 @@
+extern char D_003c2b48[]; extern void dvci_call_error_callback(int,void *); int f(unsigned char *p) { if(!p) { dvci_call_error_callback(0,D_003c2b48); return 0; } return *(signed char *)(p+2); }

@@ -1,0 +1,42 @@
+{
+  "owner": "astra-claude-18",
+  "key": "main-001175e0",
+  "bodyBytes": 568,
+  "spanBytes": 568,
+  "compiledBytes": 568,
+  "source": "9a4e2e19903dccb38854f23542040381a9d97fad91f3e04c526eb836acd951d0",
+  "text": "982fe9cd530a70d7be9e40bb527e1a8733f2f9873ed012cbe5420e864e8d8ac9",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc",
+    "--ps2-gfifo"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "FUN_00117578": "0x00117578",
+      "D_0034ce70": "0x0034ce70",
+      "D_0034cec0": "0x0034cec0"
+    },
+    "relocations": 5
+  },
+  "hardware": {
+    "kind": "gfifo",
+    "header": "ee-gnu-fifo-v1.h",
+    "sha256": "980a20ae764a4a53141df42bae89f626d2543a884bbeac637bb2f8687ce26673",
+    "translationUnit": "77eab650b561e7082b0764a80cab87bed0217914104a248849e724571158328b"
+  },
+  "differences": 0,
+  "exact": true
+}

@@ -1,0 +1,32 @@
+{
+  "owner": "sol-34",
+  "key": "main-00120e80",
+  "bodyBytes": 36,
+  "spanBytes": 36,
+  "compiledBytes": 36,
+  "source": "715f4a3633546fbf516afcac897c4eb068ba01ea140b29a3b0c41f444010f850",
+  "text": "c35d6f5d487b1d196217262f0ff597a1a690b079a83a0f8787e03b7ca063219a",
+  "compiler": "c894c769efbce7938f7c334ee408e6e3c1fae2da033e02cbdecfe9f88210f236",
+  "flags": [
+    "-c",
+    "-O3,p",
+    "-sym=off,noelf",
+    "-sdatathreshold",
+    "0",
+    "-cwd",
+    "source"
+  ],
+  "options": [
+    "--ps2-dot"
+  ],
+  "linked": false,
+  "linkage": null,
+  "hardware": {
+    "kind": "dot",
+    "header": "vu-dot-v1.h",
+    "sha256": "75f593fea5f43d75a478af7005ccb1ab47d79a7844db5f23be9b3ec350d98179",
+    "translationUnit": "4635067d71ff7a3f2b2ac94c4430603ec85d5e09d0695666640f7a2e27e4b4f9"
+  },
+  "differences": 0,
+  "exact": true
+}

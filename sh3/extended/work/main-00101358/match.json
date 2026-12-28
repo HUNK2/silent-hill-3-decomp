@@ -1,0 +1,42 @@
+{
+  "owner": "sol-30",
+  "key": "main-00101358",
+  "bodyBytes": 124,
+  "spanBytes": 124,
+  "compiledBytes": 124,
+  "source": "e231d9bf4d55d0b94e8c8b6f8b471918226eee63cf00005c205bf612ecac2ac2",
+  "text": "8d0694236360c6db86a9dff8e5ac28f8604a71b520c3d1411c2769a63e1f34fb",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc",
+    "--ps2-status"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "FUN_001096a0": "0x001096a0",
+      "FUN_001012b0": "0x001012b0",
+      "FUN_001096e8": "0x001096e8"
+    },
+    "relocations": 3
+  },
+  "hardware": {
+    "kind": "status",
+    "header": "ee-status-v1.h",
+    "sha256": "647c85ed0bd577077f311eacbd157132098fe68d592bae4d32787a6c6cb49189",
+    "translationUnit": "bad182a06cf22575c134fafdf316bf70dba06479c990867c57257efbfba1f269"
+  },
+  "differences": 0,
+  "exact": true
+}

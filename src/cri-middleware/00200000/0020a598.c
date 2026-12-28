@@ -1,0 +1,1 @@
+extern char D_003c3608[]; extern void mfci_call_error_callback(int,void *); int f(unsigned char *p) { if(!p) { mfci_call_error_callback(0,D_003c3608); return 0; } return *(signed int *)(p+4); }

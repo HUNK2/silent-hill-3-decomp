@@ -1,0 +1,44 @@
+{
+  "owner": "sol-claude-18",
+  "key": "main-00101910",
+  "bodyBytes": 148,
+  "spanBytes": 148,
+  "compiledBytes": 148,
+  "source": "f2ed439dec094b4912541bcb9b97a76676dee52b28c2095d7550b1c7ab1d269b",
+  "text": "5d8d34cebfb4761c0919dc71f8af2154ec3cb62ddd1efc8879eec9c80e16e757",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc",
+    "--ps2-gthread"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "FUN_001009a0": "0x001009a0",
+      "D_00349500": "0x00349500",
+      "D_003c9058": "0x003c9058",
+      "D_003c9050": "0x003c9050",
+      "FUN_00100a90": "0x00100a90"
+    },
+    "relocations": 8
+  },
+  "hardware": {
+    "kind": "gthread",
+    "header": "ee-gnu-thread-v1.h",
+    "sha256": "a76e572243f44086cbdb3530390c8e4f5f83ec8320e22f980dc7bb1afaca12d1",
+    "translationUnit": "3c16211fa9b9f6acd6c4aa882e8652f02ad8ed7329c9dcb892e3ceb5eea5de01"
+  },
+  "differences": 0,
+  "exact": true
+}

@@ -1,0 +1,1 @@
+unsigned int func(char *p) { return *(unsigned int *)(p + (24)); }

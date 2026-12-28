@@ -1,0 +1,44 @@
+{
+  "owner": "astra-claude-18",
+  "key": "main-00116b10",
+  "bodyBytes": 664,
+  "spanBytes": 664,
+  "compiledBytes": 664,
+  "source": "bb8dfd142ccfb2a32928dd1cec95de9142ac6f88e686acbea5142325eb289ec9",
+  "text": "6692146c9ffa5ee266ec5f551cfa42d5bb6b79886569d92419a160ad623a6689",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc",
+    "--ps2-gzero"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "FUN_00116110": "0x00116110",
+      "FUN_00116238": "0x00116238",
+      "FUN_00116738": "0x00116738",
+      "FUN_00116920": "0x00116920",
+      "FUN_00116670": "0x00116670"
+    },
+    "relocations": 8
+  },
+  "hardware": {
+    "kind": "gzero",
+    "header": "ee-gnu-zero-v1.h",
+    "sha256": "df39b0e91a6c8bfb9018079882e1c539004f9ef52a523c4b7d64baa535b68702",
+    "translationUnit": "f96987043ad69fa0361553127f3cf6bd2bac02dcb5c12c3c1abcac7ca8364be3"
+  },
+  "differences": 0,
+  "exact": true
+}

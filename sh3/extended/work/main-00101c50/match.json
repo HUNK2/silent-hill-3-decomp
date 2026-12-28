@@ -1,0 +1,33 @@
+{
+  "owner": "terra-03",
+  "key": "main-00101c50",
+  "bodyBytes": 36,
+  "spanBytes": 36,
+  "compiledBytes": 36,
+  "source": "6f74231c140f62b03a22b778bbe9942a96a624a07eb89080be54d97212f92c37",
+  "text": "6b1ceb1f52c844c18aeaa8626bd88760288b1326fd6c625a3de7ce84c71dac14",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "FUN_00100e90": "0x00100e90"
+    },
+    "relocations": 1
+  },
+  "differences": 0,
+  "exact": true
+}

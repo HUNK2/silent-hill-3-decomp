@@ -1,0 +1,43 @@
+{
+  "owner": "sol-claude-01",
+  "key": "main-001013f0",
+  "bodyBytes": 164,
+  "spanBytes": 164,
+  "compiledBytes": 164,
+  "source": "a87ed0f45286a16287726ab13ea9bfc2cae25bbdd1b95ad747582099b0e3cf72",
+  "text": "efae136f2caddeaf7058e0f12ff62c5670c7cb1c6e8682f6cce299baecf7023d",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "b8cfdb6ecb6931642914020f92a62e653378f57230eed4895f69afa050d47b5e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc",
+    "--as-linux",
+    "--ps2-cache",
+    "--ps2-sync"
+  ],
+  "linked": false,
+  "linkage": null,
+  "runtime": "8f2e7011095c19e49e6e744ab18feadb63be37ec69b38b2d9eb3ed2698948722",
+  "hardware": {
+    "kind": "cache-sync",
+    "header": "ee-cache-v1.h",
+    "sha256": "c2c65e6425e68a54c1fba37279608038d6136ea48a477f7685984cc3bd90b7a2",
+    "translationUnit": "7af3a3a42dc3c314416cbad2829bba1238ddbd314d1fcb51ffc43efefb974d38",
+    "additional": [
+      {
+        "header": "ee-sync-v1.h",
+        "sha256": "0f704ddef4e49ee9b3a930daed43ec2c7b3c94fc271057a153e5c0883bd6f53e"
+      }
+    ]
+  },
+  "differences": 0,
+  "exact": true
+}

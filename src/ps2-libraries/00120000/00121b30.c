@@ -1,0 +1,1 @@
+extern unsigned char D_003d3248[]; extern int D_003d32c0[]; extern void sceSifCallRpc(unsigned char *,int,int,void *,int,void *,int,int,int); int dbc_get_module_version(void) { int *p=D_003d32c0; sceSifCallRpc(D_003d3248,0x80000963,0,p,0x400,p,0x400,0,0); return *p; }

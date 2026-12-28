@@ -1,0 +1,1 @@
+extern int loadfile_load_module_common(int,int,int,int,int); int f(int a,int b,int c,int d) { return loadfile_load_module_common(a,b,c,d,0); }

@@ -1,0 +1,28 @@
+{"id":"001001d0","reason":"missed-function","evidence":"address used at 0010016c; syscall 35 is ExitThread and never returns","ranges":[["001001d0","001001d7"]],"bytes":8}
+{"id":"00109440","reason":"missed-function","evidence":"exception or thread stub, address used at 0010941c","ranges":[["00109440","0010945b"]],"bytes":28}
+{"id":"00109480","reason":"missed-function","evidence":"exception or thread stub","ranges":[["00109480","00109573"]],"bytes":244}
+{"id":"0010967c","reason":"missed-function","evidence":"exception or thread stub, address used at 00109658","ranges":[["0010967c","0010969b"]],"bytes":32}
+{"id":"001fad30","reason":"missed-function","evidence":"middleware function in a hole of a split function","ranges":[["001fad30","001fad43"]],"bytes":20}
+{"id":"001fad48","reason":"missed-function","evidence":"middleware function in a hole of a split function","ranges":[["001fad48","001fad5b"]],"bytes":20}
+{"id":"001fad60","reason":"missed-function","evidence":"middleware function in a hole of a split function","ranges":[["001fad60","001fad73"]],"bytes":20}
+{"id":"001fad78","reason":"missed-function","evidence":"middleware function in a hole of a split function","ranges":[["001fad78","001fadb7"]],"bytes":64}
+{"id":"001fb408","reason":"missed-function","evidence":"middleware function in a hole of a split function","ranges":[["001fb408","001fb413"]],"bytes":12}
+{"id":"001fb6a0","reason":"missed-function","evidence":"middleware function in a hole of a split function","ranges":[["001fb6a0","001fb6b3"]],"bytes":20}
+{"id":"001fb6b8","reason":"missed-function","evidence":"middleware function in a hole of a split function","ranges":[["001fb6b8","001fb6ff"]],"bytes":72}
+{"id":"001fb7e8","reason":"missed-function","evidence":"middleware function in a hole of a split function","ranges":[["001fb7e8","001fb983"]],"bytes":412}
+{"id":"001fba78","reason":"missed-function","evidence":"middleware function in a hole of a split function","ranges":[["001fba78","001fba8f"]],"bytes":24}
+{"id":"001fbcc8","reason":"missed-function","evidence":"middleware function in a hole of a split function","ranges":[["001fbcc8","001fbcfb"]],"bytes":52}
+{"id":"001fbdc0","reason":"missed-function","evidence":"middleware function in a hole of a split function","ranges":[["001fbdc0","001fbdd3"]],"bytes":20}
+{"id":"001fbdd8","reason":"missed-function","evidence":"middleware function in a hole of a split function","ranges":[["001fbdd8","001fbdeb"]],"bytes":20}
+{"id":"001fbdf0","reason":"missed-function","evidence":"middleware function in a hole of a split function","ranges":[["001fbdf0","001fbe03"]],"bytes":20}
+{"id":"001fbe20","reason":"missed-function","evidence":"middleware function in a hole of a split function","ranges":[["001fbe20","001fbe27"]],"bytes":8}
+{"id":"001fdbc8","reason":"missed-function","evidence":"middleware function in a hole of a split function","ranges":[["001fdbc8","001fdbdb"]],"bytes":20}
+{"id":"001fdbe0","reason":"missed-function","evidence":"middleware function in a hole of a split function","ranges":[["001fdbe0","001fdbf3"]],"bytes":20}
+{"id":"001fdbf8","reason":"missed-function","evidence":"middleware function in a hole of a split function","ranges":[["001fdbf8","001fdc0f"]],"bytes":24}
+{"id":"001fdd58","reason":"missed-function","evidence":"middleware function in a hole of a split function","ranges":[["001fdd58","001fdd6f"]],"bytes":24}
+{"id":"002e02f0","reason":"missed-function","evidence":"pointer at 003a2164","ranges":[["002e02f0","002e037b"]],"bytes":140}
+{"id":"00311890","reason":"missed-function","evidence":"pointer at 003644f8","ranges":[["00311890","00311a2b"]],"bytes":412}
+{"id":"003495d0","reason":"missed-function","evidence":"code copied to kernel memory","ranges":[["003495d0","00349607"]],"bytes":56}
+{"id":"00349c40","reason":"missed-function","evidence":"code copied to kernel memory","ranges":[["00349c40","00349cc3"]],"bytes":132}
+{"id":"0034a408","reason":"missed-function","evidence":"code copied to kernel memory","ranges":[["0034a408","0034a43f"]],"bytes":56}
+{"id":"0034aac8","reason":"missed-function","evidence":"exception or thread stub","ranges":[["0034aac8","0034aaef"]],"bytes":40}

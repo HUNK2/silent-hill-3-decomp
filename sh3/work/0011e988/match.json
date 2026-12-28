@@ -1,0 +1,18 @@
+{
+  "id": "0011e988",
+  "source": "26636e084054e9630dcfa90f46fe4729e7867c3f082cd6a7624939cfce041aef",
+  "compiler": "c894c769efbce7938f7c334ee408e6e3c1fae2da033e02cbdecfe9f88210f236",
+  "flags": "-c -O3,p -sym=off,noelf -sdatathreshold 0 -cwd source",
+  "text": "3f0c32e921cc7c9561bacb9f99e549d49bf022a7a8db415faf53557cd3130d10",
+  "bytes": 16,
+  "exact": true,
+  "differences": 0,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "D_003bc088": "0x003bc088",
+      "FUN_00102b00": "0x00102b00"
+    },
+    "relocations": 3
+  }
+}

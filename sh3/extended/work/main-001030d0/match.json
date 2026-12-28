@@ -1,0 +1,49 @@
+{
+  "owner": "sol-claude-34",
+  "key": "main-001030d0",
+  "bodyBytes": 296,
+  "spanBytes": 296,
+  "compiledBytes": 296,
+  "source": "45f03b9ab21e7a4ef5f1c1f0bd167117ffcc9e005cd5a0529812d1ce8cfe872f",
+  "text": "a26a5dd401d16658fa5df1ec134f57e586e5162dc4bf90aa1379456c2af8ad93",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc",
+    "--ps2-sync",
+    "--ps2-gblock"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "FUN_001096e8": "0x001096e8",
+      "D_003c99d8": "0x003c99d8",
+      "FUN_00100e50": "0x00100e50"
+    },
+    "relocations": 5
+  },
+  "hardware": {
+    "kind": "gblock-sync",
+    "header": "ee-gnu-block-v1.h",
+    "sha256": "66f90a016edfe53c182e56398ea931aa1e90da9bbf6cec956491d200781d9f01",
+    "translationUnit": "a1758d71d69521be370657b5190b1fe807b3dac4563a49dff285c1e1feb6533f",
+    "additional": [
+      {
+        "header": "ee-sync-v1.h",
+        "sha256": "0f704ddef4e49ee9b3a930daed43ec2c7b3c94fc271057a153e5c0883bd6f53e"
+      }
+    ]
+  },
+  "differences": 0,
+  "exact": true
+}

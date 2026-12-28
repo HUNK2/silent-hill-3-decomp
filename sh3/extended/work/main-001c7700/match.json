@@ -1,0 +1,57 @@
+{
+  "owner": "astra-claude-17",
+  "key": "main-001c7700",
+  "bodyBytes": 844,
+  "spanBytes": 844,
+  "compiledBytes": 844,
+  "source": "1da9a44d4acd4c5d40f4dd5fd2307f29e6b24bfbc933f855ae68a8edad39cce9",
+  "text": "03e3161a4a90d05d9b3950ff38e5a7022574b5fe2a425aa086821d739e6412b7",
+  "compiler": "c894c769efbce7938f7c334ee408e6e3c1fae2da033e02cbdecfe9f88210f236",
+  "flags": [
+    "-c",
+    "-O3,p",
+    "-sym=off,noelf",
+    "-sdatathreshold",
+    "0",
+    "-cwd",
+    "source"
+  ],
+  "options": [
+    "--ps2-vu"
+  ],
+  "linked": "unit",
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "FUN_001db410": "0x001db410",
+      "FUN_0012f580": "0x0012f580",
+      "FUN_001c7510": "0x001c7510",
+      "FUN_00256e70": "0x00256e70",
+      "FUN_001c7530": "0x001c7530",
+      "FUN_0019b580": "0x0019b580"
+    },
+    "relocations": 14,
+    "sections": [
+      {
+        "id": "001c7700",
+        "address": 1865472,
+        "bytes": 844,
+        "sha256": "03e3161a4a90d05d9b3950ff38e5a7022574b5fe2a425aa086821d739e6412b7"
+      },
+      {
+        "id": "001c75e0",
+        "address": 1865184,
+        "bytes": 276,
+        "sha256": "0ac4f19421342ec904113e0c8683fe6b2217f1f763c5b1a9ee359c3897b618e4"
+      }
+    ]
+  },
+  "hardware": {
+    "kind": "vu",
+    "header": "vu-vector-v1.h",
+    "sha256": "3b52f16c44a8f559023fe7e9ec4b70237297f07b17f0afcbb1e6b6c087a589ad",
+    "translationUnit": "604d3e7c8db3b5c4c50c190c5f39c2d895350ec4f214bb58a906aab8c914b259"
+  },
+  "differences": 0,
+  "exact": true
+}

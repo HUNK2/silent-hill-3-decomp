@@ -1,0 +1,41 @@
+{
+  "owner": "astra-claude-17",
+  "key": "split-0010f980",
+  "bodyBytes": 584,
+  "spanBytes": 600,
+  "compiledBytes": 600,
+  "source": "291afdc08a7dc9f0edc3c38fb25353314efce72484d225844770ba3394b40e0f",
+  "text": "b42bdb83680c8c023f0fee220b14b2911bab1260169589752cdf26dc60ea30e2",
+  "compiler": "59ec92b3f9f3513e0633331af304733e3094de30884e662a8cb584a51c1c42b5",
+  "assembler": "b8cfdb6ecb6931642914020f92a62e653378f57230eed4895f69afa050d47b5e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-296"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "D_0034c988": "0x0034c988",
+      "D_0034cda0": "0x0034cda0",
+      "D_0034cd98": "0x0034cd98",
+      "FUN_00112640": "0x00112640",
+      "D_0034cdb8": "0x0034cdb8",
+      "FUN_0010eda0": "0x0010eda0",
+      "D_0034cda8": "0x0034cda8",
+      "D_0034cdb0": "0x0034cdb0"
+    },
+    "relocations": 20
+  },
+  "runtime": "8f2e7011095c19e49e6e744ab18feadb63be37ec69b38b2d9eb3ed2698948722",
+  "differences": 0,
+  "exact": true
+}

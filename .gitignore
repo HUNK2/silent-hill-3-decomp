@@ -1,0 +1,23 @@
+# Your own copy of the game, and everything built from it
+/original/
+/build/
+*.iso
+*.bin
+*.elf
+*.irx
+*.rel
+SLUS_206.22
+
+# Compilers
+/sh3/tools/*
+!/sh3/tools/README.md
+*.exe
+*.dll
+
+# Working files
+/sh3/tmp/
+*.o
+*.log
+node_modules/
+__pycache__/
+.env*

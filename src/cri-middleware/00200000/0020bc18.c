@@ -1,0 +1,1 @@
+extern char D_003c3ba8[]; extern int debug_printf(const char *,...); int f(void) { return debug_printf(D_003c3ba8); }

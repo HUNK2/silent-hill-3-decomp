@@ -1,0 +1,35 @@
+{
+  "owner": "sol-31",
+  "key": "main-00120f30",
+  "bodyBytes": 108,
+  "spanBytes": 108,
+  "compiledBytes": 108,
+  "source": "5a64622eb012537a4539cf675de4d64f3f740f869ea2b04b0e03afa452dc4e83",
+  "text": "c4cf1a5ca4ea89522650ec73453775e7dde7b64db2da9d799a5ea031d990df93",
+  "compiler": "59ec92b3f9f3513e0633331af304733e3094de30884e662a8cb584a51c1c42b5",
+  "assembler": "b8cfdb6ecb6931642914020f92a62e653378f57230eed4895f69afa050d47b5e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-296",
+    "--ps2-gmatrix"
+  ],
+  "linked": false,
+  "linkage": null,
+  "runtime": "8f2e7011095c19e49e6e744ab18feadb63be37ec69b38b2d9eb3ed2698948722",
+  "hardware": {
+    "kind": "gmatrix",
+    "header": "vu-gnu-matrix-v1.h",
+    "sha256": "950f2e7acad5aab5e824c8ec396cc64536ac2be169156e81f8b661d216c8aa56",
+    "translationUnit": "875911bd7c86f3fd24ebe6f7d127e6865fd4421a32719da86e6eeaaed2978f91"
+  },
+  "differences": 0,
+  "exact": true
+}

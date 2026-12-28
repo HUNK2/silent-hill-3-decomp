@@ -1,0 +1,1 @@
+void func(char *p, unsigned int a, unsigned int b) { *(unsigned int *)(p+44)=b; *(unsigned int *)(p+40)=a; }

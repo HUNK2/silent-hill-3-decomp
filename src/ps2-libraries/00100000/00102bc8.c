@@ -1,0 +1,1 @@
+extern char D_003c99d8; void *func(void) { return &D_003c99d8; }

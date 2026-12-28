@@ -1,0 +1,42 @@
+{
+  "owner": "sol-11",
+  "key": "split-0011e338",
+  "bodyBytes": 232,
+  "spanBytes": 368,
+  "compiledBytes": 368,
+  "source": "2716aad91db72c05a3aa16f7c13efcec9a1a59b3d500bbde5ec75dd028e6b25e",
+  "text": "21febda8b8079e17891e323b91672a15d68fd9e88c75a4616fc60274291fb22e",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "FUN_0011e998": "0x0011e998",
+      "D_003bc008": "0x003bc008",
+      "FUN_0011ae80": "0x0011ae80",
+      "FUN_0011e768": "0x0011e768",
+      "FUN_0011e5c0": "0x0011e5c0"
+    },
+    "relocations": 10,
+    "rodata": {
+      "address": 3915856,
+      "bytes": 20,
+      "sha256": "c634b46b8d7abed8d4a0ce74aebdaaf19928446afda93584a605d82aea42a2d7"
+    }
+  },
+  "differences": 0,
+  "exact": true
+}

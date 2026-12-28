@@ -1,0 +1,1 @@
+extern int loadfile_load_buffer_with_result(int,int,int,int); int f(int a,int b,int c,int d) { return loadfile_load_buffer_with_result(a,b,c,d); }

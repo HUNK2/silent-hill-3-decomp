@@ -1,0 +1,36 @@
+{
+  "owner": "astra-claude-18",
+  "key": "main-00117820",
+  "bodyBytes": 592,
+  "spanBytes": 592,
+  "compiledBytes": 592,
+  "source": "a464066279cd16631be5dc8dfe31a1dcf5c27b58ccd94bc3168a0ce5ad7fbe49",
+  "text": "09813cca960fda4dd2e81decff6b40537072033110e283539cb32c4aeb789655",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "D_003bbca0": "0x003bbca0",
+      "FUN_0011e998": "0x0011e998",
+      "FUN_00117a70": "0x00117a70",
+      "FUN_0011c2e8": "0x0011c2e8"
+    },
+    "relocations": 5
+  },
+  "differences": 0,
+  "exact": true
+}

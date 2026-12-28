@@ -1,0 +1,5 @@
+address	name	reason	batch
+0020d5e8	sjrmt_ring_create	Sends IOP call 0x20; ring is inferred only because its three arguments fit sj_ring_create.	batch-61
+0020d640	sjrmt_mem_create	Sends IOP call 0x21; mem is inferred only because its pointer and size pair fits sj_mem_create.	batch-61
+0020e0c8	sjx_advance_serial	Adds one to the halfword at +2, which the send callback copies into every record; that it is a serial number is assumed and it has no caller.	batch-61
+0020e2a0	svm_int_to_decimal	Writes decimal remainders into the buffer, then overwrites them with reversed text from 01f207c0, which nothing else in the source names; converting a number is the apparent intent, not what it is seen to do.	batch-61

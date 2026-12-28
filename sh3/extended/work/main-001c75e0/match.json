@@ -1,0 +1,38 @@
+{
+  "owner": "sol-claude-13",
+  "key": "main-001c75e0",
+  "bodyBytes": 276,
+  "spanBytes": 276,
+  "compiledBytes": 276,
+  "source": "8876caa5e46cb18e91ebd5e1582d8b011dbbebae578cf228136c42e74c1edd29",
+  "text": "0ac4f19421342ec904113e0c8683fe6b2217f1f763c5b1a9ee359c3897b618e4",
+  "compiler": "c894c769efbce7938f7c334ee408e6e3c1fae2da033e02cbdecfe9f88210f236",
+  "flags": [
+    "-c",
+    "-O3,p",
+    "-sym=off,noelf",
+    "-sdatathreshold",
+    "0",
+    "-cwd",
+    "source"
+  ],
+  "options": [
+    "--ps2-vu"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "FUN_001db410": "0x001db410"
+    },
+    "relocations": 3
+  },
+  "hardware": {
+    "kind": "vu",
+    "header": "vu-vector-v1.h",
+    "sha256": "3b52f16c44a8f559023fe7e9ec4b70237297f07b17f0afcbb1e6b6c087a589ad",
+    "translationUnit": "c8614d4195a5b789b5c8eb83a3befce521bb9670a223d13b7949a333684f4608"
+  },
+  "differences": 0,
+  "exact": true
+}

@@ -1,0 +1,44 @@
+{
+  "owner": "terra-02",
+  "key": "split-001ab820",
+  "bodyBytes": 20,
+  "spanBytes": 20,
+  "compiledBytes": 20,
+  "source": "0b2c4b5be9bc4856c6b18151bbf0e74812962220abd6191f1af4e32cb5b11786",
+  "text": "010a4fc5a847f389900cd78099ca0eedcb12a3eaf47abdc89ed82ce6b2935c15",
+  "compiler": "c894c769efbce7938f7c334ee408e6e3c1fae2da033e02cbdecfe9f88210f236",
+  "flags": [
+    "-c",
+    "-O3,p",
+    "-sym=off,noelf",
+    "-sdatathreshold",
+    "0",
+    "-cwd",
+    "source"
+  ],
+  "options": [],
+  "linked": "unit",
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "D_01d976e0": "0x01d976e0"
+    },
+    "relocations": 3,
+    "sections": [
+      {
+        "id": "001ab800",
+        "address": 1751040,
+        "bytes": 8,
+        "sha256": "2835ff1f9b2c536c6646d5b9cd9639655ab9aeb55e8ce644b02998243240bd82"
+      },
+      {
+        "id": "001ab820",
+        "address": 1751072,
+        "bytes": 12,
+        "sha256": "0c7ccae18959931d3cb0494105d9c26a644d0117f7ebd2d919df952b11d7ed86"
+      }
+    ]
+  },
+  "differences": 0,
+  "exact": true
+}

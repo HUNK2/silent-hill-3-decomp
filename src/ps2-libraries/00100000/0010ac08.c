@@ -1,0 +1,1 @@
+extern int scecd_search_file_on_layer(int,int,int); int f(int a,int b) { return scecd_search_file_on_layer(a,b,0); }

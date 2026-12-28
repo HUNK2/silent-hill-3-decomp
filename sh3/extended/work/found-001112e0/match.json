@@ -1,0 +1,31 @@
+{
+  "owner": "sol-10",
+  "key": "found-001112e0",
+  "bodyBytes": 200,
+  "spanBytes": 208,
+  "compiledBytes": 208,
+  "source": "d9abcc05d03ffa968748b937af097e3af543d541a3b4378d2f269f8673a1c77b",
+  "text": "2f4ccbd776940d79b2a1342d398b0a87e1aa95b5cd6f9f524b09699714d50bcf",
+  "compiler": "59ec92b3f9f3513e0633331af304733e3094de30884e662a8cb584a51c1c42b5",
+  "assembler": "b8cfdb6ecb6931642914020f92a62e653378f57230eed4895f69afa050d47b5e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL",
+    "-g",
+    "-gstabs"
+  ],
+  "options": [
+    "--ee-296",
+    "--as-debug"
+  ],
+  "linked": false,
+  "linkage": null,
+  "runtime": "8f2e7011095c19e49e6e744ab18feadb63be37ec69b38b2d9eb3ed2698948722",
+  "differences": 0,
+  "exact": true
+}

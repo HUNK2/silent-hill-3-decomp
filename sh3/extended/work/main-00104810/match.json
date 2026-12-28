@@ -1,0 +1,34 @@
+{
+  "owner": "sol-30",
+  "key": "main-00104810",
+  "bodyBytes": 44,
+  "spanBytes": 44,
+  "compiledBytes": 44,
+  "source": "a3fc3d3cb1e3f56c758b4a21319576471dd25e78a2f98dde25bcd19f654453cb",
+  "text": "955dc33b01de7023db5ee4ed62933c467f62b3e63097a45d4c910d209f04d3f5",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc",
+    "--ps2-sync"
+  ],
+  "linked": false,
+  "linkage": null,
+  "hardware": {
+    "kind": "sync",
+    "header": "ee-sync-v1.h",
+    "sha256": "0f704ddef4e49ee9b3a930daed43ec2c7b3c94fc271057a153e5c0883bd6f53e",
+    "translationUnit": "6c8b51254f489b080cf388d986db9bdd6c283b101ff6a410458f542d98e36204"
+  },
+  "differences": 0,
+  "exact": true
+}

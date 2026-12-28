@@ -1,0 +1,1 @@
+extern int fileio_send_path_command(int,int); int f(int a) { return fileio_send_path_command(a,16); }

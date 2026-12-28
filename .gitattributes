@@ -1,0 +1,2 @@
+# Every byte counts: file hashes are part of the checks, so git must not change line endings.
+* -text

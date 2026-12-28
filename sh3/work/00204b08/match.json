@@ -1,0 +1,10 @@
+{
+  "id": "00204b08",
+  "source": "895d53347f25db9a5dbb26ae2a2718ca99276e90b4873928e71f8836e81cdc66",
+  "compiler": "c894c769efbce7938f7c334ee408e6e3c1fae2da033e02cbdecfe9f88210f236",
+  "flags": "-c -O3,p -sym=off,noelf -sdatathreshold 0 -cwd source",
+  "text": "5944295877e6aa09647dd69896985877562feb2badcce327920b7f7b55601342",
+  "bytes": 8,
+  "exact": true,
+  "differences": 0
+}

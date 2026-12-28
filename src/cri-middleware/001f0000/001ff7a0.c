@@ -1,0 +1,1 @@
+signed char func(char *p) { return *(signed char *)(p + (152)); }

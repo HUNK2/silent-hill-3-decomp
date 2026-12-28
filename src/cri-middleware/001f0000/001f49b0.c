@@ -1,0 +1,1 @@
+int cri_key_advance(volatile unsigned short *a,const volatile unsigned short *b,const volatile unsigned short *c) { unsigned y=*b; unsigned x=*a; unsigned z=*c; *a=(unsigned short)(x*y+z); return 0; }

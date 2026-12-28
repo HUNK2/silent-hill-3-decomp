@@ -1,0 +1,36 @@
+{
+  "owner": "sol-17",
+  "key": "split-0020cdf8",
+  "bodyBytes": 304,
+  "spanBytes": 308,
+  "compiledBytes": 308,
+  "source": "bb64935c5eec47c2489727fdec61b884813f41b9757191db3c9f28cd1d5341f5",
+  "text": "fce65c8f5ed6d238bde2cbbb2e445e8532c584da0cf47b1574fca8e98b69874f",
+  "compiler": "59ec92b3f9f3513e0633331af304733e3094de30884e662a8cb584a51c1c42b5",
+  "assembler": "b8cfdb6ecb6931642914020f92a62e653378f57230eed4895f69afa050d47b5e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-296"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "FUN_0020bd40": "0x0020bd40",
+      "FUN_0020d2d8": "0x0020d2d8",
+      "FUN_0020bd80": "0x0020bd80"
+    },
+    "relocations": 3
+  },
+  "runtime": "8f2e7011095c19e49e6e744ab18feadb63be37ec69b38b2d9eb3ed2698948722",
+  "differences": 0,
+  "exact": true
+}

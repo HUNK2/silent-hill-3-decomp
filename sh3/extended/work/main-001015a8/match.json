@@ -1,0 +1,49 @@
+{
+  "owner": "sol-30",
+  "key": "main-001015a8",
+  "bodyBytes": 104,
+  "spanBytes": 104,
+  "compiledBytes": 104,
+  "source": "6d89480c6e916b98221f750fe36881aced08737b2424d6ced90aa61e2b9f962e",
+  "text": "ee335d16185867b68f4f38c2ab367c03da2028d299e37a899cd35a753fa94a63",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc",
+    "--ps2-status",
+    "--ps2-sync"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "FUN_001096a0": "0x001096a0",
+      "FUN_001007a0": "0x001007a0",
+      "FUN_001096e8": "0x001096e8"
+    },
+    "relocations": 3
+  },
+  "hardware": {
+    "kind": "status-sync",
+    "header": "ee-status-v1.h",
+    "sha256": "647c85ed0bd577077f311eacbd157132098fe68d592bae4d32787a6c6cb49189",
+    "translationUnit": "1bf04ab276cb79145057d64fc3a57e0a54fc8f4ebde268b42c94110944d8af34",
+    "additional": [
+      {
+        "header": "ee-sync-v1.h",
+        "sha256": "0f704ddef4e49ee9b3a930daed43ec2c7b3c94fc271057a153e5c0883bd6f53e"
+      }
+    ]
+  },
+  "differences": 0,
+  "exact": true
+}

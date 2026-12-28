@@ -1,0 +1,32 @@
+{
+  "owner": "sol-11",
+  "key": "main-00120e60",
+  "bodyBytes": 28,
+  "spanBytes": 28,
+  "compiledBytes": 28,
+  "source": "d779ca46cd4e3c565447eee79ecbe84f80624492ddba4cabab50b2ba6154cb48",
+  "text": "e2fbfce8a43413e4b513ddf27490210b47f89688e1ca4f8e69722083a8e762f7",
+  "compiler": "c894c769efbce7938f7c334ee408e6e3c1fae2da033e02cbdecfe9f88210f236",
+  "flags": [
+    "-c",
+    "-O3,p",
+    "-sym=off,noelf",
+    "-sdatathreshold",
+    "0",
+    "-cwd",
+    "source"
+  ],
+  "options": [
+    "--ps2-vu"
+  ],
+  "linked": false,
+  "linkage": null,
+  "hardware": {
+    "kind": "vu",
+    "header": "vu-vector-v1.h",
+    "sha256": "3b52f16c44a8f559023fe7e9ec4b70237297f07b17f0afcbb1e6b6c087a589ad",
+    "translationUnit": "a6b193e858b688da78f67c915299be4f8df1cdc47017da0228c23a18ec9197a6"
+  },
+  "differences": 0,
+  "exact": true
+}

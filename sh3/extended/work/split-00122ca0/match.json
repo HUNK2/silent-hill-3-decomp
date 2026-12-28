@@ -1,0 +1,41 @@
+{
+  "owner": "astra-claude-17",
+  "key": "split-00122ca0",
+  "bodyBytes": 1664,
+  "spanBytes": 1680,
+  "compiledBytes": 1680,
+  "source": "d3098aa4414a872afe87f42f7fb1ee103ed1c823adcf7be1110999340650caf4",
+  "text": "59c589ea171ef7a5b3e733c2dc20627cbaf7e945e543af041304169f1c4c4dc8",
+  "compiler": "59ec92b3f9f3513e0633331af304733e3094de30884e662a8cb584a51c1c42b5",
+  "assembler": "b8cfdb6ecb6931642914020f92a62e653378f57230eed4895f69afa050d47b5e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-296",
+    "--ps2-gwide"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "D_003bc510": "0x003bc510"
+    },
+    "relocations": 6
+  },
+  "runtime": "8f2e7011095c19e49e6e744ab18feadb63be37ec69b38b2d9eb3ed2698948722",
+  "hardware": {
+    "kind": "gwide",
+    "header": "ee-gnu-product-v1.h",
+    "sha256": "274f0add0932374b8b7194b24c219e8f7202b8d2af181e3bd320ed9be7d1997c",
+    "translationUnit": "189c7eb963a50ab70a49526ad127e5e9e4b553f1d5ee3b395156e9868a246e24"
+  },
+  "differences": 0,
+  "exact": true
+}

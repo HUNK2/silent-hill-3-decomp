@@ -1,0 +1,61 @@
+{
+  "owner": "astra-claude-18",
+  "key": "main-0010b0b0",
+  "bodyBytes": 736,
+  "spanBytes": 736,
+  "compiledBytes": 736,
+  "source": "e591234c99a1a9683b232c1de27c0a72482af3f9dde6513e1c154d5e8a6d2324",
+  "text": "af811e66c0856ca0a6df8e443a93e6b2374e6e005dc6d5da070e0ce2c0b6ff9e",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "FUN_0010aed0": "0x0010aed0",
+      "FUN_001032a8": "0x001032a8",
+      "FUN_00100950": "0x00100950",
+      "D_0034ac50": "0x0034ac50",
+      "D_0034ac24": "0x0034ac24",
+      "D_003ce450": "0x003ce450",
+      "D_0034ac3c": "0x0034ac3c",
+      "D_0034ac40": "0x0034ac40",
+      "D_003ce668": "0x003ce668",
+      "D_0034ac38": "0x0034ac38",
+      "D_003ce6c0": "0x003ce6c0",
+      "D_0034ac48": "0x0034ac48",
+      "D_0034ac44": "0x0034ac44",
+      "D_0034ac34": "0x0034ac34",
+      "D_0034ac4c": "0x0034ac4c",
+      "FUN_00103918": "0x00103918",
+      "D_0034ac10": "0x0034ac10",
+      "FUN_00102b00": "0x00102b00",
+      "D_003bb398": "0x003bb398",
+      "FUN_001031f8": "0x001031f8",
+      "D_0034be00": "0x0034be00",
+      "FUN_00103ae8": "0x00103ae8",
+      "D_003bb3b8": "0x003bb3b8",
+      "FUN_0010a728": "0x0010a728",
+      "D_0034ac28": "0x0034ac28",
+      "D_0034ac2c": "0x0034ac2c",
+      "D_0034ac20": "0x0034ac20",
+      "FUN_0010a690": "0x0010a690",
+      "FUN_0010a878": "0x0010a878"
+    },
+    "relocations": 62
+  },
+  "differences": 0,
+  "exact": true
+}

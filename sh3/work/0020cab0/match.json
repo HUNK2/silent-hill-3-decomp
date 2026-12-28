@@ -1,0 +1,10 @@
+{
+  "id": "0020cab0",
+  "source": "67222ae23358a63bd4a4fd2fbf62636f1d7731b53b650f173e1a45203dd1cb70",
+  "compiler": "c894c769efbce7938f7c334ee408e6e3c1fae2da033e02cbdecfe9f88210f236",
+  "flags": "-c -O3,p -sym=off,noelf -sdatathreshold 0 -cwd source",
+  "text": "a365902a69202c0c918b4aa28750b7a3a4b99527211886333d5eec83ddd3aeab",
+  "bytes": 8,
+  "exact": true,
+  "differences": 0
+}

@@ -1,0 +1,1 @@
+void func(char *p, unsigned char x) { *(unsigned char *)(p + (109)) = x; }

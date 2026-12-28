@@ -1,0 +1,33 @@
+{
+  "owner": "sol-claude-22",
+  "key": "main-00120288",
+  "bodyBytes": 88,
+  "spanBytes": 88,
+  "compiledBytes": 88,
+  "source": "c0a3ff29620b4c3e86301b8711ca16fb71fa1e79e7af9232440348bed94fdfb8",
+  "text": "47816e9f384da3e897ff73adf8f0e60f61f23856e089ddb7e422437d831b15ec",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "FUN_001203e8": "0x001203e8"
+    },
+    "relocations": 1
+  },
+  "differences": 0,
+  "exact": true
+}

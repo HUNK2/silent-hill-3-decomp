@@ -1,0 +1,38 @@
+{
+  "owner": "terra-claude-01",
+  "key": "found-001fad78",
+  "bodyBytes": 64,
+  "spanBytes": 64,
+  "compiledBytes": 64,
+  "source": "919c33eb5d762cf1c72cf1da06173a2a5f358fcd01317d2ede4acfb31eaeba62",
+  "text": "68ac064d6c65d07d60ae7fe0399b08044ecbece8ca7d3cd6a86981e2a51d991b",
+  "compiler": "59ec92b3f9f3513e0633331af304733e3094de30884e662a8cb584a51c1c42b5",
+  "assembler": "b8cfdb6ecb6931642914020f92a62e653378f57230eed4895f69afa050d47b5e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-296"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "FUN_0020e8c0": "0x0020e8c0",
+      "FUN_0020e8d8": "0x0020e8d8",
+      "FUN_0020e948": "0x0020e948",
+      "FUN_0020e960": "0x0020e960",
+      "FUN_0020e978": "0x0020e978"
+    },
+    "relocations": 5
+  },
+  "runtime": "8f2e7011095c19e49e6e744ab18feadb63be37ec69b38b2d9eb3ed2698948722",
+  "differences": 0,
+  "exact": true
+}

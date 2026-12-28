@@ -1,0 +1,34 @@
+{
+  "owner": "sol-31",
+  "key": "main-001208f0",
+  "bodyBytes": 32,
+  "spanBytes": 32,
+  "compiledBytes": 32,
+  "source": "38c5ca4133ade668f5681b899b73617d3caee03c804c8b1010d9f6c709d06c60",
+  "text": "0c3a6b8b784e72d10d27913827945ae9895ea8497cfca6c812b3497cffcd92a2",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc",
+    "--ps2-gmult"
+  ],
+  "linked": false,
+  "linkage": null,
+  "hardware": {
+    "kind": "gmult",
+    "header": "ee-gnu-mult-low-v1.h",
+    "sha256": "58c22997d50fc854d919fb437c7c1b49a5a409f0c2cb7bb1e6e5d2fb01ac963e",
+    "translationUnit": "d661516097fcc660eeb15e4455234bf3627408b1b2bbe3b45958e4dac46dfc05"
+  },
+  "differences": 0,
+  "exact": true
+}

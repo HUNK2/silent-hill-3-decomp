@@ -1,0 +1,32 @@
+{
+  "owner": "sol-31",
+  "key": "main-00120ea8",
+  "bodyBytes": 60,
+  "spanBytes": 60,
+  "compiledBytes": 60,
+  "source": "06db7ab66c9e1e411706744b641fa346988d0d452328d02234b207410611fcab",
+  "text": "3b1f2e377f736cc556303d9ca55c5c348e09238ac05df5b9768a7c86fe1078ef",
+  "compiler": "c894c769efbce7938f7c334ee408e6e3c1fae2da033e02cbdecfe9f88210f236",
+  "flags": [
+    "-c",
+    "-O3,p",
+    "-sym=off,noelf",
+    "-sdatathreshold",
+    "0",
+    "-cwd",
+    "source"
+  ],
+  "options": [
+    "--ps2-sqrtnorm"
+  ],
+  "linked": false,
+  "linkage": null,
+  "hardware": {
+    "kind": "sqrtnorm",
+    "header": "vu-sqrt-normalize-v1.h",
+    "sha256": "6e75a4c907d9a8109f83c149c7f45afb68ae5e7ddbe5f351368332e2ed7b4e34",
+    "translationUnit": "b763281ba3751dab26cc253950cb4b3597be48ad670ea976e121a282391d2a59"
+  },
+  "differences": 0,
+  "exact": true
+}

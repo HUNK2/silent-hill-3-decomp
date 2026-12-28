@@ -1,0 +1,24 @@
+{
+  "owner": "terra-02",
+  "key": "found-001f3050",
+  "bodyBytes": 8,
+  "spanBytes": 8,
+  "compiledBytes": 8,
+  "source": "8cda03b1be6c18df812e8458ea4cc22ddc3c99ae521dca682bf48d522a0fb0a6",
+  "text": "c2ed7d0f72b503f60f549d1631f6cfb9d6d8fa4f3ab5defe2ff5831c8c55de8a",
+  "compiler": "c894c769efbce7938f7c334ee408e6e3c1fae2da033e02cbdecfe9f88210f236",
+  "flags": [
+    "-c",
+    "-O3,p",
+    "-sym=off,noelf",
+    "-sdatathreshold",
+    "0",
+    "-cwd",
+    "source"
+  ],
+  "options": [],
+  "linked": false,
+  "linkage": null,
+  "differences": 0,
+  "exact": true
+}

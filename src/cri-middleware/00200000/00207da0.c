@@ -1,0 +1,1 @@
+extern char D_003c3000[]; extern void htci_call_error_callback(int,void *); int f(unsigned char *p) { if(!p) { htci_call_error_callback(0,D_003c3000); return 0; } return *(signed char *)(p+2); }

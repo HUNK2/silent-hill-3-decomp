@@ -1,0 +1,43 @@
+{
+  "owner": "astra-claude-16",
+  "key": "split-0012b180",
+  "bodyBytes": 524,
+  "spanBytes": 532,
+  "compiledBytes": 532,
+  "source": "16d3dd60dbfc1fde285a012d1d1d2237aad5ddb9ea41005a7ca1cdb05eaf975d",
+  "text": "2541702a02e1755efa9b766766b5d516ddf45715eef5398435b109c657de2338",
+  "compiler": "59ec92b3f9f3513e0633331af304733e3094de30884e662a8cb584a51c1c42b5",
+  "assembler": "b8cfdb6ecb6931642914020f92a62e653378f57230eed4895f69afa050d47b5e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL",
+    "-g",
+    "-gstabs"
+  ],
+  "options": [
+    "--ee-296",
+    "--as-debug"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "dpadd": "0x00124558",
+      "dpcmp": "0x00124b00"
+    },
+    "relocations": 13,
+    "rodata": {
+      "address": 3921200,
+      "bytes": 8,
+      "sha256": "e790bfdaea1d276f0b68356677597e2229f198cdb33fbbeab4e6d30bf8e72279"
+    }
+  },
+  "runtime": "8f2e7011095c19e49e6e744ab18feadb63be37ec69b38b2d9eb3ed2698948722",
+  "differences": 0,
+  "exact": true
+}

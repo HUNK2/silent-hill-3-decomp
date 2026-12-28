@@ -1,0 +1,40 @@
+{
+  "owner": "sol-10",
+  "key": "main-0010b588",
+  "bodyBytes": 196,
+  "spanBytes": 196,
+  "compiledBytes": 196,
+  "source": "5dea8aa28dc56638b9a51c84c1c494a5ec336b7df365996aa0d9b98e6a042244",
+  "text": "7f1267b6c8d3a8a4fa4a6916fde09ffd82dbf880f78336b6ece4ce7464ad21fb",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "D_0034c240": "0x0034c240",
+      "FUN_0010af40": "0x0010af40",
+      "FUN_001031f8": "0x001031f8",
+      "D_0034be00": "0x0034be00",
+      "D_0034c648": "0x0034c648",
+      "FUN_00103ae8": "0x00103ae8",
+      "FUN_00100a80": "0x00100a80",
+      "D_0034ac2c": "0x0034ac2c"
+    },
+    "relocations": 16
+  },
+  "differences": 0,
+  "exact": true
+}

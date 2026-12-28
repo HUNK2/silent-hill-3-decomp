@@ -1,0 +1,901 @@
+address	name	reason	batch
+00100650	ResetEE	It makes kernel call 1, which is the documented ResetEE.	batch-53
+00100660	SetGsCrt	It makes kernel call 2, which is the documented SetGsCrt, and sceGsResetGraph passes it interlace, mode and field values.	batch-53
+00100680	_Exit	It makes kernel call 4 and the only caller 00109d10 runs cleanup and then makes this exit call.	batch-53
+001006a0	_LoadExecPS2	It makes kernel call 6 and the only caller 00109cc8 prepares arguments and passes them to it.	batch-53
+001006b0	_ExecPS2	It makes kernel call 7 and the only caller 00109c58 prepares arguments and passes them to it.	batch-53
+001006e0	AddSbusIntcHandler	It makes kernel call 10, which is the documented AddSbusIntcHandler.	batch-53
+001006f0	RemoveSbusIntcHandler	It makes kernel call 11, which is the documented RemoveSbusIntcHandler.	batch-53
+00100700	Interrupt2Iop	It makes kernel call 12, which is the documented Interrupt2Iop.	batch-53
+00100710	SetVTLBRefillHandler	It makes kernel call 13, which is the documented SetVTLBRefillHandler, and 00108e28 and 00108e88 install exception handlers with it.	batch-53
+00100720	SetVCommonHandler	It makes kernel call 14, which is the documented SetVCommonHandler, and 00108e88 installs a common exception handler with it.	batch-53
+00100730	SetVInterruptHandler	It makes kernel call 15, which is the documented SetVInterruptHandler.	batch-53
+00100760	RemoveIntcHandler	It makes kernel call 17, which is the documented RemoveIntcHandler, and movie_close and sceGsResetGraph pass it a cause and a handler id.	batch-53
+00100770	AddDmacHandler	It makes kernel call 18, and sceSifInitCmd calls this stub with only channel, handler and position, the form without an extra argument.	batch-53
+00100780	AddDmacHandler2	It makes kernel call 18, and both picture converters call this stub with a fourth value, the argument for the handler.	batch-53
+00100790	RemoveDmacHandler	It makes kernel call 19, which is the documented RemoveDmacHandler, and callers pass it a channel and the id returned when the handler was added.	batch-53
+001007a0	_EnableIntc	It makes kernel call 20 and the wrapper 001015a8 adds interrupt masking around it.	batch-53
+001007b0	_DisableIntc	It makes kernel call 21 and the wrapper 00101540 adds interrupt masking around it.	batch-53
+001007c0	_EnableDmac	It makes kernel call 22 and the wrapper 00101678 adds interrupt masking around it.	batch-53
+001007d0	_DisableDmac	It makes kernel call 23 and the wrapper 00101610 adds interrupt masking around it.	batch-53
+001007e0	SetAlarm	It makes kernel call 252, which is the documented SetAlarm, and callers pass it an interval, a handler and an argument.	batch-53
+001007f0	ReleaseAlarm	It makes kernel call 253, which is the documented ReleaseAlarm.	batch-53
+00100800	_iEnableIntc	It makes kernel call -26 and the wrapper 001016e0 adds a sync after it.	batch-53
+00100810	_iDisableIntc	It makes kernel call -27 and the wrapper 00101700 adds a sync after it.	batch-53
+00100820	_iEnableDmac	It makes kernel call -28 and the wrapper 00101720 adds a sync after it.	batch-53
+00100830	_iDisableDmac	It makes kernel call -29 and the wrapper 00101740 adds a sync after it.	batch-53
+00100840	iSetAlarm	It makes kernel call -254, which is the documented iSetAlarm.	batch-53
+00100850	iReleaseAlarm	It makes kernel call -255, which is the documented iReleaseAlarm.	batch-53
+00100860	CreateThread	It makes kernel call 32, which is the documented CreateThread.	batch-53
+00100870	DeleteThread	It makes kernel call 33, which is the documented DeleteThread.	batch-53
+00100880	StartThread	It makes kernel call 34, which is the documented StartThread, and 00101838 and 0010a518 start a new thread with it.	batch-53
+00100890	ExitThread	It makes kernel call 35, which is the documented ExitThread.	batch-53
+001008a0	ExitDeleteThread	It makes kernel call 36, which is the documented ExitDeleteThread.	batch-53
+001008b0	TerminateThread	It makes kernel call 37, which is the documented TerminateThread.	batch-53
+001008c0	iTerminateThread	It makes kernel call -38, which is the documented iTerminateThread.	batch-53
+001008d0	DisableDispatchThread	It makes kernel call 39, which is the documented DisableDispatchThread.	batch-53
+001008e0	EnableDispatchThread	It makes kernel call 40, which is the documented EnableDispatchThread.	batch-53
+001008f0	ChangeThreadPriority	It makes kernel call 41, which is the documented ChangeThreadPriority.	batch-53
+00100900	iChangeThreadPriority	It makes kernel call -42, which is the documented iChangeThreadPriority.	batch-53
+00100910	RotateThreadReadyQueue	It makes kernel call 43, which is the documented RotateThreadReadyQueue.	batch-53
+00100920	_iRotateThreadReadyQueue	It makes kernel call -44 and it is the interrupt form of the queue rotation that 001019a8 defers to a helper thread.	batch-53
+00100930	ReleaseWaitThread	It makes kernel call 45, which is the documented ReleaseWaitThread.	batch-53
+00100940	iReleaseWaitThread	It makes kernel call -46, which is the documented iReleaseWaitThread.	batch-53
+00100950	GetThreadId	It makes kernel call 47, which is the documented GetThreadId, and callers use the result as the current thread id.	batch-53
+00100960	ReferThreadStatus	It makes kernel call 48, which is the documented ReferThreadStatus.	batch-53
+00100970	iReferThreadStatus	It makes kernel call -49, which is the documented iReferThreadStatus.	batch-53
+00100980	SleepThread	It makes kernel call 50, which is the documented SleepThread.	batch-53
+00100990	WakeupThread	It makes kernel call 51, which is the documented WakeupThread.	batch-53
+001009a0	_iWakeupThread	It makes kernel call -52 and the wrapper 00101910 calls it for any thread but the current one.	batch-53
+001009b0	CancelWakeupThread	It makes kernel call 53, which is the documented CancelWakeupThread.	batch-53
+001009c0	iCancelWakeupThread	It makes kernel call -54, which is the documented iCancelWakeupThread.	batch-53
+001009d0	SuspendThread	It makes kernel call 55, which is the documented SuspendThread.	batch-53
+001009e0	_iSuspendThread	It makes kernel call -56 and the wrapper 00101a28 calls it for any thread but the current one.	batch-53
+001009f0	ResumeThread	It makes kernel call 57, which is the documented ResumeThread.	batch-53
+00100a00	iResumeThread	It makes kernel call -58, which is the documented iResumeThread.	batch-53
+00100a40	EndOfHeap	It makes kernel call 62, which is the documented EndOfHeap, and sbrk compares the new break with its result.	batch-53
+00100a60	CreateSema	It makes kernel call 64, which is the documented CreateSema.	batch-53
+00100a70	DeleteSema	It makes kernel call 65, which is the documented DeleteSema.	batch-53
+00100a80	SignalSema	It makes kernel call 66, which is the documented SignalSema.	batch-53
+00100a90	iSignalSema	It makes kernel call -67, which is the documented iSignalSema.	batch-53
+00100aa0	WaitSema	It makes kernel call 68, which is the documented WaitSema, and 00101760 waits on its semaphore with it.	batch-53
+00100ab0	PollSema	It makes kernel call 69, which is the documented PollSema.	batch-53
+00100ac0	iPollSema	It makes kernel call -70, which is the documented iPollSema.	batch-53
+00100ad0	ReferSemaStatus	It makes kernel call 71, which is the documented ReferSemaStatus.	batch-53
+00100ae0	iReferSemaStatus	It makes kernel call -72, which is the documented iReferSemaStatus.	batch-53
+00100b00	SetOsdConfigParam	It makes kernel call 74, which is the documented SetOsdConfigParam.	batch-53
+00100b10	GetOsdConfigParam	It makes kernel call 75, which is the documented GetOsdConfigParam, and 001099d0 reads and restores the configuration word with it.	batch-53
+00100b20	GetGsHParam	It makes kernel call 76, which is the documented GetGsHParam.	batch-53
+00100b30	GetGsVParam	It makes kernel call 77, which is the documented GetGsVParam.	batch-53
+00100b40	SetGsHParam	It makes kernel call 78, which is the documented SetGsHParam.	batch-53
+00100b50	SetGsVParam	It makes kernel call 79, which is the documented SetGsVParam.	batch-53
+00100c20	EnableIntcHandler	It makes kernel call 92, which is the documented EnableIntcHandler.	batch-53
+00100c30	iEnableIntcHandler	It makes kernel call -92, which is the documented iEnableIntcHandler.	batch-53
+00100c40	DisableIntcHandler	It makes kernel call 93, which is the documented DisableIntcHandler.	batch-53
+00100c50	iDisableIntcHandler	It makes kernel call -93, which is the documented iDisableIntcHandler.	batch-53
+00100c60	EnableDmacHandler	It makes kernel call 94, which is the documented EnableDmacHandler.	batch-53
+00100c70	iEnableDmacHandler	It makes kernel call -94, which is the documented iEnableDmacHandler.	batch-53
+00100c80	DisableDmacHandler	It makes kernel call 95, which is the documented DisableDmacHandler.	batch-53
+00100c90	iDisableDmacHandler	It makes kernel call -95, which is the documented iDisableDmacHandler.	batch-53
+00100ca0	KSeg0	It makes kernel call 96, which is the documented KSeg0.	batch-53
+00100cb0	EnableCache	It makes kernel call 97, which is the documented EnableCache.	batch-53
+00100cc0	DisableCache	It makes kernel call 98, which is the documented DisableCache.	batch-53
+00100cd0	GetCop0	It makes kernel call 99, which is the documented GetCop0.	batch-53
+00100ce0	FlushCache	Kernel system call 0x64, which is FlushCache; callers pass operation 0 for writeback.	batch-4
+00100cf0	CpuConfig	It makes kernel call 102, which is the documented CpuConfig.	batch-53
+00100d00	iGetCop0	It makes kernel call -103, which is the documented iGetCop0.	batch-53
+00100d10	iFlushCache	It makes kernel call -104, which is the documented iFlushCache.	batch-53
+00100d20	iCpuConfig	It makes kernel call -106, which is the documented iCpuConfig.	batch-53
+00100d30	sceSifStopDma	It makes kernel call 107, which is the documented sceSifStopDma.	batch-53
+00100d40	SetCPUTimerHandler	It makes kernel call 108, which is the documented SetCPUTimerHandler.	batch-53
+00100d50	SetCPUTimer	It makes kernel call 109, which is the documented SetCPUTimer.	batch-53
+00100d60	SetOsdConfigParam2	It makes kernel call 110, which is the documented SetOsdConfigParam2.	batch-53
+00100d70	GetOsdConfigParam2	It makes kernel call 111, which is the documented GetOsdConfigParam2, and callers read configuration bytes through it.	batch-53
+00100d80	GsGetIMR	It makes kernel call 112, which is the documented GsGetIMR.	batch-53
+00100d90	iGsGetIMR	It makes kernel call -112, which is the documented iGsGetIMR.	batch-53
+00100da0	GsPutIMR	It makes kernel call 113, which is the documented GsPutIMR, and sceGsResetGraph and sceGsPutIMR write the interrupt mask with it.	batch-53
+00100db0	iGsPutIMR	It makes kernel call -113, which is the documented iGsPutIMR.	batch-53
+00100dc0	SetPgifHandler	It makes kernel call 114, which is the documented SetPgifHandler.	batch-53
+00100dd0	SetVSyncFlag	It makes kernel call 115, which is the documented SetVSyncFlag, and 00100f80 passes it the addresses of a flag and a status word.	batch-53
+00100de0	SetSyscall	It makes kernel call 116, which is the documented SetSyscall.	batch-53
+00100df0	_print	It makes kernel call 117 and it is the kernel debug print call by number and nothing here calls it.	batch-53
+00100e00	sceSifDmaStat	It makes kernel call 118, which is the documented sceSifDmaStat.	batch-53
+00100e10	isceSifDmaStat	It makes kernel call -118, which is the documented isceSifDmaStat.	batch-53
+00100e20	sceSifSetDma	It makes kernel call 119, which is the documented sceSifSetDma.	batch-53
+00100e30	isceSifSetDma	It makes kernel call -119, which is the documented isceSifSetDma.	batch-53
+00100e40	sceSifSetDChain	It makes kernel call 120, which is the documented sceSifSetDChain.	batch-53
+00100e50	isceSifSetDChain	It makes kernel call -120, which is the documented isceSifSetDChain.	batch-53
+00100e60	sceSifSetReg	It makes kernel call 121, which is the documented sceSifSetReg, and 00102bd8 writes SIF registers with it.	batch-53
+00100e70	sceSifGetReg	It makes kernel call 122, which is the documented sceSifGetReg, and 00102bd8 reads SIF registers with it.	batch-53
+00100e80	_ExecOSD	It makes kernel call 123 and the only caller 00109d38 prepares arguments and passes them to it.	batch-53
+00100e90	Deci2Call	It makes kernel call 124, which is the documented Deci2Call.	batch-53
+00100ea0	PSMode	It makes kernel call 125, which is the documented PSMode.	batch-53
+00100eb0	MachineType	It makes kernel call 126, which is the documented MachineType.	batch-53
+00100ec0	GetMemorySize	It makes kernel call 127, which is the documented GetMemorySize, and 00109100 compares the result with 32 MB.	batch-53
+00100ed0	_InitTLB	It makes kernel call 130 and 00109100 calls it when the memory size is not 32 MB.	batch-53
+00101028	write	For descriptors 1 and 2 it opens the TTY if needed and writes the buffer, else returns -1; a terminal-only write, called by libc_write_r with descriptor, buffer and length.	batch-53
+001010a8	read	For descriptor 0 it opens the TTY if needed and reads into the buffer, else returns -1; a terminal-only read, called by libc_read_r with descriptor, buffer and length.	batch-53
+00101160	sbrk	It grows the heap break by the argument, returns the old break, and sets errno 12 and returns -1 past EndOfHeap.	batch-53
+00101210	isatty	It returns 1, and the stdio buffer setup calls it with a descriptor to choose line buffering for a terminal.	batch-53
+00101218	fstat	Fills the status record with character device mode 2000h for any descriptor and returns 0; libc_fstat_r calls it with descriptor and record, and the stdio buffer setup reads the mode.	batch-53
+00101358	SyncDCache	Disables interrupts, writes back and invalidates data cache lines in an address range, then restores interrupts.	batch-4
+001013d8	iSyncDCache	It aligns the range and writes back the data cache like SyncDCache but without masking interrupts.	batch-53
+00101498	InvalidDCache	Disables interrupts, discards data cache lines in an address range without writing them back, then restores interrupts.	batch-4
+00101518	iInvalidDCache	It aligns the range and invalidates the data cache like InvalidDCache but without masking interrupts.	batch-53
+00101540	DisableIntc	It masks interrupts if they are enabled, makes kernel call 21 through the stub, syncs and restores them.	batch-53
+001015a8	EnableIntc	It masks interrupts if they are enabled, makes kernel call 20 through the stub, syncs and restores them.	batch-53
+00101610	DisableDmac	It masks interrupts if they are enabled, makes kernel call 23 through the stub, syncs and restores them.	batch-53
+00101678	EnableDmac	It masks interrupts if they are enabled, makes kernel call 22 through the stub, syncs and restores them.	batch-53
+001016e0	iEnableIntc	It makes interrupt-context kernel call -26 through the stub and then syncs.	batch-53
+00101700	iDisableIntc	It makes interrupt-context kernel call -27 through the stub and then syncs.	batch-53
+00101720	iEnableDmac	It makes interrupt-context kernel call -28 through the stub and then syncs.	batch-53
+00101740	iDisableDmac	It makes interrupt-context kernel call -29 through the stub and then syncs.	batch-53
+00101838	InitThread	It creates the semaphore and priority 0 helper thread that serve deferred thread calls, returns the thread id and is run at program start.	batch-53
+00101910	iWakeupThread	It wakes another thread with kernel call -52, or queues the request to the helper thread when the target is the current one.	batch-53
+001019a8	iRotateThreadReadyQueue	It checks the priority and queues request 1, which the helper thread performs with RotateThreadReadyQueue.	batch-53
+00101a28	iSuspendThread	It suspends another thread with kernel call -56, or queues the request to the helper thread when the target is the current one.	batch-53
+00101ac0	sceDeci2Open	It makes Deci2Call request 1 with a protocol number, context and handler, and the TTY setup stores the returned socket.	batch-53
+00101b30	sceDeci2ReqSend	It makes Deci2Call request 3 with a socket and destination byte, which the TTY writer uses to start a send.	batch-53
+00101b60	sceDeci2Poll	It makes Deci2Call request 4 with a socket, which the TTY writer repeats while the send is busy.	batch-53
+00101b88	sceDeci2ExRecv	It makes Deci2Call request -5 with socket, buffer and length, used by the TTY handler to receive packet data.	batch-53
+00101bc0	sceDeci2ExSend	It makes Deci2Call request -6 with socket, buffer and length, used by the TTY handler to send packet data.	batch-53
+00101c78	kputs	It passes a string to Deci2Call request 16, and the character buffer flushes finished lines through it.	batch-53
+00102b90	sceSifGetSreg	Returns software register i of the array 003c9b00, which the IOP writes by command 0x80000001; sceSifInitRpc waits on register 0 with it.	batch-54
+00102ba8	sceSifSetSreg	Stores a value in software register i of the array 003c9b00, the one sceSifGetSreg reads, and returns it; no caller.	batch-54
+00102bd8	sceSifInitCmd	Sets up the SIF command buffers and handler tables, adds the DMA channel 5 interrupt handler and exchanges buffer addresses with the IOP.	batch-54
+00102e58	sceSifExitCmd	Disables DMA channel 5, removes the SIF command handler and clears the initialised flag.	batch-54
+00102e90	sceSifSetCmdBuffer	Swaps the user handler table and its size in the command state (offsets 20 and 24) and returns the old table.	batch-54
+00102ea8	sceSifSetSysCmdBuffer	Swaps the system handler table and its size in the command state (offsets 12 and 16) and returns the old table.	batch-54
+00102ec0	sceSifAddCmdHandler	Puts handler and data in the system table for a negative command id, else in the user table.	batch-54
+00102ef0	sceSifRemoveCmdHandler	Clears the handler of a command id in the system or user table.	batch-54
+00103050	sceSifSendCmd	Passes command, packet, size and payload addresses to the common sender with mode 0.	batch-54
+00103090	isceSifSendCmd	Same as sceSifSendCmd with mode bit 1, which selects the interrupt-safe DMA call; used from the RPC command handlers.	batch-54
+001031f8	sceSifWriteBackDCache	Writes back and invalidates the data cache lines covering an address and length; used before every SIF DMA.	batch-54
+001032a8	sceSifInitRpc	Calls sceSifInitCmd, sets up the RPC packet tables, adds the RPC command handlers and waits for the IOP side.	batch-54
+00103448	sceSifExitRpc	Calls sceSifExitCmd and clears the RPC initialised flag.	batch-54
+001036c0	sceSifGetOtherData	Sends command 0x8000000c with source, destination and size and optionally waits on a semaphore for the copy.	batch-54
+00103918	sceSifBindRpc	Sends command 0x80000009 for a server id and waits, filling the client structure whose server field callers then test.	batch-54
+00103ae8	sceSifCallRpc	Takes client, function number, mode, send and receive buffers and end callback, writes back the cache and sends command 0x8000000a.	batch-54
+00103cd8	sceSifCheckStatRpc	Returns 1 while the client's packet is still in use with the same id, that is while the call has not finished.	batch-54
+00103d18	sceSifSetRpcQueue	Initialises a queue with its thread id and appends it to the global list of queues.	batch-54
+00103db0	sceSifRegisterRpc	Fills a server entry with id, function, buffer, cancel function and buffer, then appends it to the queue's server list.	batch-54
+00103e80	sceSifRemoveRpc	Unlinks a server entry from a queue's server list with interrupts off.	batch-54
+00103f18	sceSifRemoveRpcQueue	Unlinks a queue from the global queue list with interrupts off.	batch-54
+00103fa8	sceSifGetNextRequest	Takes the first pending request off a queue, sets the busy flag and returns it, or clears the flag when none is left.	batch-54
+00104000	sceSifExecRequest	Calls the server function of a request and sends its result and the end reply back to the client.	batch-54
+001041c8	sceSifRpcLoop	Loops forever: executes every pending request of a queue, then sleeps the thread.	batch-54
+00104840	sceFsInit	Initialises RPC, adds the reply handlers, binds server 0x80000001, sends function 0xff and marks the file library ready.	batch-54
+00104ad8	sceFsReset	Clears the file library's initialised flag and stored version; main calls it around the IOP reboot.	batch-54
+00104b10	sceOpen	Sends function 0 with path, flags and mode, takes a free descriptor and returns it; the game's open wrapper calls it.	batch-54
+00104d98	sceClose	Sends function 1 for a descriptor and frees its table entry.	batch-54
+00104f18	sceLseek	Sends function 4 with descriptor, offset and origin and returns the 32-bit result.	batch-54
+00105150	sceRead	Sends function 2 with descriptor, buffer and length after writing back the buffer's cache.	batch-54
+001053b0	sceWrite	Sends function 3 with buffer and length, copying the unaligned first bytes into the packet.	batch-54
+00105670	sceIoctl	Sends function 5 with descriptor, command and 1024-byte argument, answering command 1 (still busy) and 2 and 3 locally.	batch-54
+001059e8	sceIoctl2	Sends function 26 with descriptor, command, input buffer and length and output buffer and length.	batch-54
+00105f60	sceFormat	Sends function 14 with a device name, a block device name and an argument block of up to 1024 bytes.	batch-54
+00106838	sceChstat	Sends function 13 with a path, a 64-byte attribute block and a mask of fields to change.	batch-54
+00106e20	sceMount	Sends function 20 with mount name, block device name, flags and an argument block.	batch-54
+001070b0	sceLseek64	Sends function 22 with a 64-bit offset and origin and returns a 64-bit result.	batch-54
+001072e8	sceDevctl	Sends function 23 with device name, command, argument block and output buffer; the game's devctl wrappers call it.	batch-54
+001078c8	sceSifInitIopHeap	Binds RPC server 0x80000003, the IOP heap server, retrying until it answers.	batch-54
+00107950	sceSifAllocIopHeap	Calls IOP heap function 1 with a size and returns the address; sound and movie code allocate IOP memory with it.	batch-54
+00107a40	sceSifFreeIopHeap	Calls IOP heap function 2 with an IOP address and returns the status.	batch-54
+00107ad8	sceSifLoadIopHeap	Calls IOP heap function 3 with a path and an IOP address, loading the file into IOP memory.	batch-54
+00107fa8	sceSifLoadFileReset	Marks the loader unbound and clears its stored version; main calls it around the IOP reboot.	batch-54
+001085b0	sceSifLoadModuleBuffer	Loads a module from an IOP buffer with arguments, dropping the module result; its game caller prints loadModuleBuffer.	batch-54
+00108818	sceSifLoadModule	Loads a module by path with arguments using loader function 0 and drops the start result.	batch-54
+00108838	sceSifLoadStartModule	Loads a module by path with loader function 0 and returns the start result through the fourth argument.	batch-54
+00108960	sceSifLoadElfPart	Loads the named section of an ELF file with loader function 1 and returns its entry data.	batch-54
+00108980	sceSifLoadElf	Calls the ELF load with the section name all.	batch-54
+00108b78	sceSifResetIop	Sends the reset command 0x80000003 with an argument string to the IOP and clears the SIF ready flags.	batch-54
+00108cb8	sceSifIsAliveIop	Returns whether SIF register 4 has bit 0x10000, which the IOP SIF manager sets when it starts and sceSifResetIop clears.	batch-54
+00108ce0	sceSifSyncIop	Returns 1 once SIF register 4 shows the IOP has booted (0x40000); main waits on it after the reboot.	batch-54
+00108d18	sceSifRebootIop	Builds rom0:UDNL plus the image path and resets the IOP with it; the game's caller prints rebootIop.	batch-54
+00109040	PutTLBEntry	Stub for kernel call 0x55.	batch-54
+00109050	iPutTLBEntry	Stub for kernel call -0x55, the interrupt form of PutTLBEntry.	batch-54
+00109060	SetTLBEntry	Stub for kernel call 0x56; the TLB initialiser calls it with index and three register values.	batch-54
+001090a0	iSetTLBEntry	Stub for kernel call -0x56, the interrupt form of SetTLBEntry.	batch-54
+001090b0	GetTLBEntry	Stub for kernel call 0x57.	batch-54
+001090c0	iGetTLBEntry	Stub for kernel call -0x57, the interrupt form of GetTLBEntry.	batch-54
+001090d0	ProbeTLBEntry	Stub for kernel call 0x58.	batch-54
+001090e0	iProbeTLBEntry	Stub for kernel call -0x58, the interrupt form of ProbeTLBEntry.	batch-54
+001090f0	ExpandScratchPad	Stub for kernel call 0x59.	batch-54
+001096a0	DIntr	Executes di until the status register shows interrupts off and returns whether they were on.	batch-4
+001096e8	EIntr	Enables interrupts and returns whether they were already on.	batch-4
+00109c58	ExecPS2	Copies the arguments, resets the TLB and makes kernel call 7 with entry, global pointer and argument list.	batch-54
+00109cc8	LoadExecPS2	Copies the arguments, resets the TLB and makes kernel call 6 with file name, count and arguments.	batch-54
+00109d10	Exit	Resets the TLB and makes kernel call 4 with the exit code; startup jumps here after main returns.	batch-54
+00109d38	ExecOSD	Copies the arguments, resets the TLB and makes kernel call 123.	batch-54
+00109ec8	sceSdRemoteInit	Binds sound server 0x80000701; its bind error text names sceSdRemoteInit.	batch-54
+0010a008	sceSdRemote	Sends a sound library command number (0x8010 to 0x90f0) with arguments by RPC and returns the result, with a flag for waiting.	batch-4
+0010a358	sceCdCallback	Refuses while sceCdSync(1) reports a command, else swaps the callback pointer 003ce440 and returns the old one; the callback thread prints that pointer as sceCdCbfunc.	batch-54
+0010a518	sceCdInitEeCB	Creates and starts the callback thread with the given priority and stack, or only changes its priority.	batch-54
+0010a7c0	sceCdPOffCallback	Sets up the power-off handler if needed, swaps the function and argument and returns the old function.	batch-54
+0010ac08	sceCdSearchFile	Calls the file search with option 0; the search prints CdSearchFile messages.	batch-54
+0010ae30	sceCdSync	Waits for or polls the running N command; prints N cmd wait.	batch-54
+0010aed0	sceCdSyncS	Waits for or polls the running S command; prints S cmd wait.	batch-54
+0010b0b0	sceCdInit	Resets the library state, binds the init server and sends the mode; its bind error text names CD_Init.	batch-54
+0010b390	sceCdDiskReady	Asks the disk ready server with a wait mode; its bind error text names CdDiskReady.	batch-54
+0010b588	sceCdMmode	Sends the media type with S command 0x22; main prints CdMmode with the result of the game's wrapper.	batch-54
+0010b650	sceCdRead	Starts a read of sectors into a buffer with a three-byte mode and prints cdread messages.	batch-54
+0010b830	sceCdGetError	Calls S command 4 and returns the drive error or -1; the CRI drive error check reads it after reads.	batch-54
+0010b8c8	sceCdBreak	Sends S command 22 to stop the drive command; CRI's text on failure says sceCdBreak is fail.	batch-54
+0010b980	sceCdReadClock	Calls S command 1, copies the eight clock bytes out and prints Clock read messages.	batch-54
+0010ba78	sceMcInit	Binds the memory card server, checks the mcserv and mcman versions and prints libmc messages.	batch-54
+0010bca0	sceMcChangeThreadPriority	Sends libmc request 20 with one value asynchronously, the ChangeThreadPriority function number.	batch-55
+0010bd58	sceMcGetSlotMax	Sends libmc request 21 with a port synchronously and returns the received number, as GetSlotMax does.	batch-55
+0010be20	sceMcOpen	Sends libmc function 2 with port, slot, path name and mode.	batch-55
+0010bf48	sceMcMkdir	Calls the open request with mode 0x40 and records function number 11, the Mkdir number; the game's make-directory request calls it.	batch-55
+0010bf80	sceMcClose	Sends libmc function 3 with one file descriptor.	batch-55
+0010c038	sceMcSeek	Sends libmc function 4 with descriptor, offset and origin; the game's seek request calls it.	batch-55
+0010c1a0	sceMcRead	Sends libmc function 5 with descriptor, buffer and size, flushing both buffers and installing the unaligned-piece callback.	batch-55
+0010c2b8	sceMcWrite	Sends libmc function 6 with descriptor, buffer and size, sending the unaligned head bytes inside the request.	batch-55
+0010c4a0	sceMcSync	Takes mode, function pointer and result pointer, waits or polls the RPC and returns -1 when no request is pending.	batch-55
+0010c5d8	sceMcGetInfo	Sends libmc function 1 with port, slot and three optional outputs for type, free and format.	batch-55
+0010c758	sceMcUdCheckNewCard	Its own failure message names sceMcUdCheckNewCard.	batch-55
+0010c7c8	sceMcGetDir	Sends libmc function 13 with port, slot, path, mode, entry count and table of 64 byte entries.	batch-55
+0010c998	sceMcChdir	Sends libmc function 12 with port, slot, new directory and a buffer for the current one.	batch-55
+0010cad8	sceMcFormat	Sends libmc function 16 with port and slot only.	batch-55
+0010cba8	sceMcDelete	Sends libmc function 15 with port, slot and path name.	batch-55
+0010ccc0	sceMcFlush	Sends libmc function 10 with one file descriptor.	batch-55
+0010cd78	sceMcSetFileInfo	Sends libmc function 14 with port, slot, path, a table entry and a 3 bit valid mask.	batch-55
+0010cf40	sceMcRename	Sends the file-info request with mode 16 and a second name, recording function number 19, the Rename number.	batch-55
+0010d098	sceMcUnformat	Sends libmc function 17 with port and slot only.	batch-55
+0010d168	sceMcGetEntSpace	Sends libmc function 18 with port, slot and directory path.	batch-55
+0010d270	abs	Returns the absolute value of an integer.	batch-4
+0010d288	atoi	Returns strtol of the string with a null end pointer and base 10.	batch-55
+0010d2b0	bsearch	Binary search with key, table, count, element size and compare function.	batch-55
+0010d380	_calloc_r	newlib _calloc_r: allocates count times size from the reentrancy block and clears it.	batch-55
+0010d438	_close_r	newlib _close_r: clears errno, calls the one argument close stub and copies errno into the reentrancy block; used by the stream close callback.	batch-55
+0010d490	quorem	newlib quorem, the digit step of dtoa: divides one Bigint by another for a single digit quotient and leaves the remainder.	batch-55
+0010d6c0	_dtoa_r	newlib _dtoa_r: converts a double to a digit string by mode and digit count, returning Infinity or NaN.	batch-55
+0010e928	__errno	newlib __errno: returns the reentrancy pointer, whose first word callers write as errno.	batch-55
+0010e938	exit	Runs the registered atexit handlers and cleanup hook, then passes the status to the exit routine.	batch-55
+0010e9e8	fflush	Writes out a stream's buffered bytes, or walks all streams when given null.	batch-55
+0010eb60	__sfmoreglue	newlib __sfmoreglue: allocates a glue block followed by the requested number of cleared streams.	batch-55
+0010ebd8	__sfp	newlib __sfp: finds or adds a free stream, initialises its fields and sets errno 12 on failure.	batch-55
+0010ecd0	_cleanup_r	newlib _cleanup_r: walks all streams of the given block with fflush.	batch-55
+0010ecf0	_cleanup	newlib _cleanup: calls the reentrant cleanup on the global reentrancy block.	batch-55
+0010ed10	__sinit	newlib __sinit: installs the cleanup hook and sets up the three standard streams.	batch-55
+0010eda0	_free_r	newlib _free_r: returns a chunk to the dlmalloc bins, merging neighbours and trimming the top.	batch-55
+0010f098	_malloc_trim_r	newlib _malloc_trim_r: gives surplus pages of the top chunk back through sbrk.	batch-55
+0010f208	_fstat_r	newlib _fstat_r: calls the two argument fstat stub and copies errno into the reentrancy block.	batch-55
+0010f268	__sfvwrite	newlib __sfvwrite: writes a list of memory pieces to a stream in unbuffered, full or line buffered mode.	batch-55
+0010f648	_fwalk	newlib _fwalk: calls a function on every open stream in the glue list and ORs the results.	batch-55
+0010f6e0	_setlocale_r	newlib _setlocale_r: accepts only the C or empty locale and records category and name in the reentrancy block.	batch-55
+0010f770	_localeconv_r	newlib _localeconv_r: returns the address of the static lconv structure.	batch-55
+0010f780	setlocale	Calls the reentrant setlocale on the global reentrancy block with category and name.	batch-55
+0010f7a8	localeconv	Returns the reentrant localeconv result; vfprintf reads decimal_point from it.	batch-55
+0010f7c8	_lseek_r	newlib _lseek_r: calls the three argument seek stub and copies errno; used by the stream seek callback.	batch-55
+0010f828	__smakebuf	newlib __smakebuf: chooses a stream buffer from fstat results, falling back to the one byte buffer.	batch-55
+0010f980	malloc_extend_top	newlib malloc_extend_top: grows the dlmalloc top chunk with sbrk and fences off the old one.	batch-55
+0010fbd8	_malloc_r	newlib _malloc_r: dlmalloc allocation from the bins, last remainder or top chunk under the malloc lock.	batch-55
+00110300	_mbtowc_r	newlib _mbtowc_r for the C locale: stores one byte as a wide character and returns whether it was nonzero.	batch-55
+00110338	memchr	Searches the first n bytes for a byte value and returns its address or null.	batch-55
+00110418	memcmp	Compares n bytes and returns the difference of the first unequal pair.	batch-55
+001104b0	memcpy	Copies a byte count from source to destination and returns the destination, used with sizeof amounts by callers.	batch-4
+00110560	memmove	Copies n bytes, backwards when the regions overlap, and returns the destination.	batch-55
+00110668	memset	Fills a byte range with the second argument in quadword, doubleword and byte loops and returns the destination.	batch-4
+00110728	__malloc_lock	newlib __malloc_lock: takes a recursive lock keyed on the current thread id around the allocator.	batch-55
+001107a8	__malloc_unlock	newlib __malloc_unlock: drops the lock count and signals the semaphore when it reaches zero.	batch-55
+001107f8	_Balloc	newlib _Balloc: takes a Bigint of the size class from the free list or callocs one.	batch-55
+001108a0	_Bfree	newlib _Bfree: pushes a Bigint back on the free list of its size class.	batch-55
+001110e8	__mcmp	newlib __mcmp: compares two Bigints by length then words.	batch-55
+00111150	__mdiff	newlib __mdiff: returns the signed difference of two Bigints.	batch-55
+001117a0	_mprec_log10	newlib _mprec_log10: returns ten to a small power from the table or by repeated multiplication.	batch-55
+00111810	_puts_r	newlib _puts_r: writes the string and a newline to the block's stdout and returns 10 or -1.	batch-55
+00111898	puts	Calls the reentrant puts on the global reentrancy block.	batch-55
+001118b8	qsort	Recursive Bentley-McIlroy sort of an array with element width and compare function.	batch-55
+001122a8	srand	Stores the seed in the 64 bit field at 0xa8 of the reentrancy block that rand advances.	batch-55
+001122c0	rand	Advances a 64-bit state in the reent structure by multiplier 6364136223846793005 plus 1 and returns the upper 31 bits, the C library rand.	batch-4
+00112328	_read_r	newlib _read_r: calls the three argument read stub and copies errno; used by the stream read callback.	batch-55
+00112388	copysign	Returns the first double with the sign bit of the second.	batch-55
+001123d0	isinf	Returns 1 only when the double has all exponent bits set and a zero mantissa.	batch-55
+00112418	isnan	Returns 1 only when the double has all exponent bits set and a nonzero mantissa.	batch-55
+00112458	scalbn	Multiplies a double by two to the integer power by editing the exponent, with over and underflow handling.	batch-55
+00112640	_sbrk_r	newlib _sbrk_r: calls sbrk and copies errno into the reentrancy block; malloc uses it.	batch-55
+00112698	copysignf	Returns the first float with the sign bit of the second.	batch-55
+001126d8	scalbnf	Multiplies a float by two to the integer power by editing the exponent.	batch-55
+001127a0	_sprintf_r	newlib _sprintf_r: builds a string stream with the given reentrancy block and formats variable arguments into it.	batch-55
+00112828	sprintf	Sets up a string stream with flags 0x208 and size 0x7fffffff, runs the formatter and terminates the output with a zero byte.	batch-4
+001128b8	__sread	newlib __sread: stream read callback that calls read and advances the stored offset.	batch-55
+00112920	__swrite	newlib __swrite: stream write callback that seeks to the end in append mode and writes.	batch-55
+001129a0	__sseek	newlib __sseek: stream seek callback that records the new offset or clears its valid flag.	batch-55
+00112a08	__sclose	newlib __sclose: stream close callback that closes the descriptor.	batch-55
+00112a28	strcasecmp	Compares two strings after lower casing each character through the ctype table.	batch-55
+00112b00	strcat	Finds the end of the destination string by word-at-a-time zero detection and copies the second string there.	batch-4
+00112c30	strcmp	Compares two strings and returns the difference of the first unequal bytes.	batch-55
+00112d78	strcpy	Copies a zero-terminated string with word-at-a-time zero detection; callers build paths by calling it before strcat.	batch-4
+00112e90	strlen	Returns the number of bytes before the terminating zero.	batch-55
+00112fc8	strncat	Finds the end of the destination, appends at most n bytes of the source and terminates it.	batch-55
+00113178	strncmp	Compares at most n bytes of two strings, stopping at a zero.	batch-55
+00113330	strncpy	Copies at most n bytes of a string and pads the rest with zeros.	batch-55
+001134f0	strrchr	Returns the last position of a character in a string, including the terminator.	batch-55
+00113540	strstr	Returns the first position where the second string occurs in the first, or null.	batch-55
+001135c8	_strtol_r	newlib _strtol_r: parses a signed 64 bit number with base detection, end pointer and errno 34 on overflow.	batch-55
+00113800	strtol	Calls the reentrant signed parser with the global reentrancy block.	batch-55
+00113830	_strtoul_r	newlib _strtoul_r: the unsigned form of the parser, saturating to all ones with errno 34.	batch-55
+00113a60	strtoul	Calls the reentrant unsigned parser with the global reentrancy block.	batch-55
+00113a90	__sprint	newlib __sprint in vfprintf: flushes the collected pieces to the stream and resets the list.	batch-55
+00113ad8	__sbprintf	newlib __sbprintf: formats into a temporary stack buffer for an unbuffered stream and flushes it.	batch-55
+00113b90	vfprintf	Takes stream, format and argument list, initialises stdio and runs the printf formatting core.	batch-55
+00115278	cvt	newlib vfprintf cvt: converts a double through dtoa for e, f or g formats and pads with zeros.	batch-55
+00115518	vsprintf	Formats an argument list into a string using the global reentrancy block.	batch-55
+00115570	_vsprintf_r	newlib _vsprintf_r: formats an argument list into a string with the given reentrancy block.	batch-55
+001155c8	_write_r	newlib _write_r: calls the three argument write stub and copies errno; used by the stream write callback.	batch-55
+00115628	__swsetup	newlib __swsetup: prepares a stream for writing and allocates its buffer.	batch-55
+00115890	sceDmaGetChan	Returns the DMA channel register address from a ten-entry table by channel number; the result goes to the sync and send routines.	batch-4
+001158b8	sceDmaReset	Clears all channel registers, DMAC status and priority, applies a zeroed environment and enables the DMAC if asked.	batch-55
+00115998	sceDmaPutEnv	Validates an environment structure and writes it to the DMAC control, priority, skip, ring and stall registers.	batch-55
+00115b70	sceDmaGetEnv	Returns the environment structure last saved by the put function.	batch-55
+00115ba8	sceDmaPutStallAddr	Writes the DMAC stall address register 0x1000e060 and returns the old value.	batch-55
+00115bc0	sceDmaSend	Waits, sets the tag address and starts a from-memory chain transfer.	batch-55
+00115c28	sceDmaSendN	Waits, sets the memory address and quadword count and starts a from-memory normal transfer, next to sceDmaSend in the libdma code.	batch-55
+00115ca0	sceDmaSendI	Waits, sets address and quadword count and starts a from-memory interleave transfer.	batch-55
+00115d18	sceDmaRecv	Waits, clears the quadword count and starts a to-memory chain transfer without setting any address.	batch-55
+00115d60	sceDmaRecvN	Waits, sets address and count and starts a to-memory normal transfer.	batch-55
+00115de0	sceDmaRecvI	Waits, sets address and count and starts a to-memory interleave transfer.	batch-55
+00115e60	sceDmaSync	With mode 1 returns the channel's busy bit, otherwise waits for it to clear with the libdma sync timeout message.	batch-55
+00115e98	sceDmaWatch	Takes channel, address, mode and timeout: mode 1 reports whether the memory address is still below the value, otherwise waits until it is reached; the only libdma call with these arguments.	batch-55
+00115ed0	sceDmaPause	Suspends the DMAC with interrupts off, clears the channel start bit and returns the old control word.	batch-55
+00115f68	sceDmaRestart	Writes back a saved channel control word and returns the old busy bit.	batch-55
+00115f80	sceGsResetGraph	Takes mode, interlace, output mode and field mode, resets the GS and calls the SetGsCrt kernel function.	batch-55
+00116110	sceGsGetGParam	Takes nothing and returns the block holding interlace, output mode, field mode and GS revision, which sceGsResetGraph fills; it lies beside the PsIIlibgraph version text.	batch-55
+00116120	sceGsResetPath	Resets VIF1, VU1 and GIF and sends the initial VIF codes.	batch-55
+00116238	sceGsSetDefDispEnv	Fills the display environment registers; its own message calls it sceGsDefDispEnv.	batch-55
+001165b0	sceGsPutDispEnv	Writes a display environment to the GS privileged registers according to the output mode.	batch-55
+00116738	sceGsSetDefDrawEnv	Builds the eight drawing environment register writes from format, size, depth test and depth format.	batch-55
+00116920	sceGsSetDefClear	Builds the screen clear packet from depth test, rectangle, colour and depth.	batch-55
+00116a28	sceGsPutDrawEnv	Sends a packet on DMA channel 2; its own message names sceGsPutDrawEnv.	batch-55
+00116b10	sceGsSetDefDBuff	Fills two display environments, two draw environments and optional clears for double buffering.	batch-55
+00116da8	sceGsSwapDBuff	Puts the display and draw environments of the buffer selected by the low bit of the frame number.	batch-55
+00116e08	sceGsSyncPath	The function prints the program texts that begin with sceGsSyncPath: when DMA, VIF1, VU1 or GIF does not finish.	batch-4
+00117120	sceGsPutIMR	Reads the interrupt mask, writes the new one through the kernel call and returns the old one.	batch-55
+00117160	sceGsSetHalfOffset	Sets a drawing environment's XY offset from a centre position and the half line flag.	batch-55
+001171e8	sceGsGetIMR	Returns the result of the get interrupt mask kernel call.	batch-55
+001172d8	sceIpuStopDMA	Stops both IPU DMA channels and saves their registers, then IPU_BP and IPU_CTRL, into one nine-word structure that 001173c0 restores.	batch-55
+001173c0	sceIpuRestartDMA	Takes the structure 001172d8 fills, moves the to-IPU address back by the data still queued, restores the bit position and restarts both channels.	batch-55
+00117510	sceIpuSync	Mode 0 waits for the IPU busy bit to clear and mode 1 returns it; the sync call of libipu, whose version text and tables sit together in the data.	batch-55
+001175e0	sceIpuInit	Takes nothing, resets the IPU and loads the default quantiser matrices, colour table and thresholds with the SETIQ, SETVQ and SETTH commands.	batch-55
+00119b50	_sliceA0	Reads a slice header and first address increment; its own error text is "_sliceA0(): error happens".	batch-55
+0011d0f8	sceMpegDemuxPssRing	Takes decoder, data, size, ring base and ring size, parses packs and PES packets, calls the stream callbacks and returns the bytes used; the movie feed calls it on its ring buffer.	batch-56
+0011d3f0	sceMpegDemuxPss	Calls 0011d0f8 with the same data and size and no ring buffer (base 0, size -1).	batch-56
+0011d410	sceMpegAddStrCallback	Takes decoder, stream type, channel, callback and data, adds the entry to the stream callback table and returns the old callback; the movie code registers its video and sound callbacks with it.	batch-56
+0011dc78	sceMpegInit	Takes no decoder: stops both IPU DMA channels and calls sceIpuInit at 001175e0, so it is the layer above it; movie_open calls it once before sceMpegCreate.	batch-56
+0011dd20	sceMpegCreate	Takes decoder, work area and size, checks "The size of work area is too small" and builds the decoder state; the movie video create calls it.	batch-56
+0011df58	sceMpegGetPicture	Sets the conversion flag, output address and macroblock limit and decodes the next picture, which is then converted to RGB32 by the IPU.	batch-56
+0011dfa0	sceMpegGetPictureRAW8	Clears the RGB flag at +0xb0, sets address and macroblock limit and decodes, so the output step 0011c020 copies raw 384-byte macroblocks instead of converting. The text sceMpegGetPicture() belongs to the movie code that calls it.	batch-56
+0011dfe8	sceMpegGetPictureRAW8xy	As 0011dfa0, with the RGB flag clear, but takes a width and height in macroblocks, multiplies them for the limit and sets the row strides from them.	batch-56
+0011e038	sceMpegSetDecodeMode	Stores three limits at +0x94 to +0x9c, which the decode loop uses as the numbers of I, P and B pictures to decode (-1 for all).	batch-56
+0011e050	sceMpegGetDecodeMode	Reads the three I, P and B picture limits at +0x94 to +0x9c into three pointers.	batch-56
+0011e070	sceMpegIsEnd	Returns the first decoder word, set when no more pictures are found; the movie decode loop runs until it is non-zero.	batch-56
+0011e090	sceMpegReset	Clears the end flag and counters, resets the IPU and DMA channels and reselects MPEG-1 defaults; used at creation and after the decode loop.	batch-56
+0011e138	sceMpegAddCallback	Stores a callback and its data in slot i of the decoder's table and returns the old one; the movie registers types 0, 1, 2, 3 and 5 with it.	batch-56
+0011f2f8	scePad2Init	Sets the library's initialised flag and clears its 16 socket records; the controller start-up calls it with 0 after the dbc start.	batch-56
+0011f338	scePad2End	Clears the flag scePad2Init sets and deletes every one of the 16 sockets still in use, the closing half of the libpad2 start-up call.	batch-56
+0011f3a0	scePad2CreateSocket	Takes optional parameters and a 64-byte aligned buffer, creates a dbc socket and returns its number; controller_open calls it.	batch-56
+0011f4e8	scePad2DeleteSocket	Deletes the dbc socket of one number and clears its record.	batch-56
+0011f540	scePad2Read	Copies the newest button data of a socket to the caller's buffer and returns its length.	batch-56
+0011f618	scePad2GetButtonProfile	Asks the device for its button bit mask, builds the button layout from it and returns the length; the controller reads it before reading data.	batch-56
+0011f708	scePad2GetState	Returns the connection state byte of a socket, which the controller update switches on.	batch-56
+0011fb18	scePad2StateIntToStr	Copies the state name for 0 to 3 from a table of NOLINK and the other state texts, or an empty string.	batch-56
+0011fb50	sceGifPkInit	Sets the packet's base and write pointers and clears the open tag; the movie GIF packet builders call it first.	batch-56
+0011fb60	sceGifPkReset	Moves the write pointer back to the base and clears the open tag.	batch-56
+0011fb70	sceGifPkTerminate	Pads the packet to 16 bytes and adds the quadword count to the open DMA tag.	batch-56
+0011fbc8	sceGifPkEnd	Terminates, then writes a DMA tag with the end ID 0x70000000 and two option words.	batch-56
+0011fc40	sceGifPkOpenGifTag	Writes a 128-bit GIF tag and remembers its place at field 0xc for the close call.	batch-56
+0011fc58	sceGifPkCloseGifTag	Computes the loop count from the words written since the open tag, adds it to the tag and pads the packet.	batch-56
+0011fd00	sceGifPkAddGsAD	Appends a 64-bit value and a GS register number, the A+D format, to a packet without VIF codes.	batch-4
+0011fd28	sceVif0PkInit	Stores the buffer address as cursor and base and clears the open tag pointer, before callers add tags for VIF0.	batch-4
+0011fd38	sceVif0PkTerminate	Pads the packet to a quadword, writes the length into the open DMA tag and returns the end address.	batch-4
+0011fd90	sceVif0PkCnt	Closes the previous DMA tag and opens a new one with ID bits 0x10000000 (cnt), in the VIF0 packet group.	batch-4
+0011fde8	sceVif0PkRef	Closes the previous tag and writes a DMA tag with ID bits 0x30000000 (ref), an address and two VIF code words, in the VIF0 packet group.	batch-4
+0011fe80	sceVif0PkCall	Terminates, then writes a DMA tag with the call ID 0x50000000 and the target address.	batch-56
+0011fef0	sceVif0PkEnd	Closes the previous DMA tag and opens one with ID bits 0x70000000 (end), in the VIF0 packet group.	batch-4
+0011ff48	sceVif0PkReserve	Returns the write pointer and advances it by the given number of words.	batch-56
+0011ff60	sceVif0PkAddCode	Appends one 32-bit word to the packet; callers pass VIF codes such as 0x14000000 (MSCAL) and 0x60010000 (UNPACK) for VIF0 transfers.	batch-4
+0011ff78	sceVif0PkAddData	Appends one 32-bit data word to the VIF0 packet; callers use it for float data after a code word.	batch-4
+0011ff90	sceVif0PkRefMpg	Splits microcode into chunks of 128 quadwords and adds a ref tag with an MPG code (0x4a000000) for each.	batch-4
+00120058	sceVif1PkInit	Sets the packet's base and write pointers and clears the open tag; callers build VIF1 packets after it.	batch-56
+00120068	sceVif1PkReset	Moves the write pointer back to the base and clears the open tag.	batch-56
+00120078	sceVif1PkTerminate	Pads to 16 bytes and adds the quadword count to the open DMA tag; the VIF1 packet Cnt, Ref and End routines call it.	batch-56
+001200d0	sceVif1PkCnt	Closes the previous DMA tag and opens a new one with ID bits 0x10000000 (cnt).	batch-4
+00120128	sceVif1PkRef	Closes the previous tag and writes a DMA tag with ID bits 0x30000000 (ref), an address and two VIF code words.	batch-4
+001201c0	sceVif1PkCall	Terminates, then writes a DMA tag with the call ID 0x50000000 and the target address.	batch-56
+00120230	sceVif1PkEnd	Closes the previous DMA tag and opens one with ID bits 0x70000000 (end), in the VIF1 packet group.	batch-4
+00120288	sceVif1PkOpenDirectCode	Aligns the packet and opens a VIF DIRECT code (0x50000000), or DIRECT with the stall bit when the argument is set.	batch-4
+001202e0	sceVif1PkCloseDirectCode	Adds the quadword count since the open DIRECT code into that code and clears the open pointer.	batch-56
+00120310	sceVif1PkOpenGifTag	Writes a 128-bit GIF tag at the cursor and remembers its address in field 0x14, which the matching close routine completes.	batch-4
+00120328	sceVif1PkCloseGifTag	Computes the loop count from the data written since the open GIF tag, adds it to the tag, clears field 0x14 and pads to a quadword.	batch-4
+001203d0	sceVif1PkReserve	Returns the write pointer and advances it by the given number of words.	batch-56
+001203e8	sceVif1PkAlign	Writes zero words until the cursor reaches the given offset within a power of two boundary; sceVif1PkOpenDirectCode uses it.	batch-56
+00120468	sceVif1PkAddCode	Appends one 32-bit word at the packet cursor; callers pass VIF codes such as 0x11000000 (FLUSH) and 0x10000000 (FLUSHE).	batch-4
+00120480	sceVif1PkAddData	Appends one 32-bit data word to the VIF1 packet; callers use it after a STMASK or row code, unlike the identical routine for codes.	batch-4
+00120498	sceVif1PkAddUpkData32	Appends one 32-bit word to the VIF1 packet; its callers write only the data words that follow an UNPACK code (0x64020000).	batch-4
+001204b0	sceVif1PkAddUpkData128	Appends one 128-bit value as four words; the movie packets call it after UNPACK V4-32 codes.	batch-56
+00120500	sceVif1PkAddGsData	Appends one 64-bit value to the VIF1 packet; callers write GS registers and GIF data inside DIRECT blocks.	batch-4
+00120528	sceVif1PkAddGsAD	Appends a 64-bit value followed by a GS register number, the A+D format; callers pass register 0x42 (ALPHA_1).	batch-4
+00120638	sceScfGetLanguage	Returns the console's language setting, or the stored one on a T ROM; the game turns it into its language option.	batch-56
+001206b8	sceScfGetAspect	Returns bits 1 and 2 of the console configuration, the screen type field, or on a T ROM the byte at +2 of the stored settings.	batch-56
+001206f8	sceScfGetSpdif	Returns bit 0 of the console configuration, the optical output field, or on a T ROM the byte at +5 of the stored settings.	batch-56
+00120738	sceScfGetTimeZone	Returns the time zone offset in minutes, 540 when no settings exist, or the stored value on a T ROM.	batch-56
+00120788	sceScfGetDateNotation	Returns the top two bits of the second configuration byte, which the game uses as date order.	batch-56
+001207f0	sceScfGetSummerTime	Returns bit 4 of the second configuration byte, which the time conversion counts as 60 extra minutes.	batch-56
+00120858	sceScfGetTimeNotation	Returns bit 5 of the second configuration byte, which the game uses to choose the time format.	batch-56
+00120c28	sceScfGetGMTfromRTC	Subtracts 540 minutes from the clock record, turning the console clock's Japan time into GMT.	batch-56
+00120c30	sceScfGetLocalTimefromRTC	Adds time zone plus summer time minus 540 minutes to the clock record; the game converts its clock reading with it.	batch-56
+00120c78	sceVibGetProfile	Reads a socket's vibration motor profile and returns its size; the controller stores both after the button profile.	batch-56
+00120cf8	sceVibSetActParam	Takes socket, profile size, profile, data size and motor data and sends them; controller_send_vibration calls it.	batch-56
+00120de8	sceVu0ApplyMatrix	Multiplies a 4x4 matrix by one vector and stores the resulting vector, argument order output, matrix, vector.	batch-4
+00120e18	sceVu0MulMatrix	VU0 loop that multiplies the four rows of one matrix by another and stores the product.	batch-4
+00120e60	sceVu0OuterProduct	Stores the cross product of two vectors and clears W.	batch-4
+00120e80	sceVu0InnerProduct	Returns the three-component dot product of two vectors.	batch-4
+00120ea8	sceVu0Normalize	Normalises an XYZ vector with the VU0 square root and clears W.	batch-4
+00120ee8	sceVu0TransposeMatrix	Writes the transpose of a 4 by 4 matrix.	batch-56
+00120f30	sceVu0InversMatrix	Inverts a rotation and translation matrix by transposing the rotation and transforming the negative translation.	batch-4
+00120fa0	sceVu0DivVector	Divides all four components of a vector by a scalar on VU0.	batch-56
+00120fc0	sceVu0DivVectorXYZ	Divides the x, y and z components of a vector by a scalar on VU0.	batch-56
+00120fe0	sceVu0InterVector	Writes first times t plus second times (1 minus t) over all four components.	batch-56
+00121008	sceVu0AddVector	Adds two four-lane vectors with VU0 and stores the sum.	batch-4
+00121020	sceVu0SubVector	Subtracts two four-lane vectors with VU0.	batch-4
+00121038	sceVu0MulVector	Multiplies two vectors component by component.	batch-56
+00121050	sceVu0ScaleVector	Multiplies all four vector lanes by a float factor.	batch-4
+00121068	sceVu0TransMatrix	Adds an XYZ offset to the translation row of a matrix and keeps its W.	batch-4
+00121098	sceVu0CopyVector	Copies one aligned 16-byte vector with lq/sq; it sits among the other libvu0 vector routines.	batch-4
+001210a8	sceVu0CopyMatrix	Copies four aligned quadwords, one 4x4 matrix.	batch-4
+001210d0	sceVu0FTOI4Vector	Converts four floats to fixed point with 4 fraction bits with VU0.	batch-4
+001210e0	sceVu0FTOI0Vector	Converts four floats to plain integers with VU0.	batch-4
+001210f0	sceVu0ITOF4Vector	Converts four fixed point values with 4 fraction bits to floats with vitof4.	batch-56
+00121100	sceVu0ITOF0Vector	Converts four integers to floats with vitof0.	batch-56
+00121110	sceVu0UnitMatrix	Writes the 4x4 identity matrix to an aligned destination.	batch-4
+001211b0	sceVu0RotMatrixZ	Builds the x-y rotation from an angle and multiplies the given matrix by it.	batch-56
+00121258	sceVu0RotMatrixX	Builds the y-z rotation from an angle and multiplies the given matrix by it.	batch-56
+00121300	sceVu0RotMatrixY	Computes sine and cosine, builds a rotation around Y and multiplies the given matrix by it.	batch-4
+001213a8	sceVu0RotMatrix	Applies the Z, Y and X matrix rotations in turn from the three lanes of an angle vector.	batch-4
+001213f8	sceVu0ClampVector	Clamps all four components of a vector between two floats.	batch-56
+00121420	sceVu0CameraMatrix	Builds an orthonormal basis from direction and up, translates it to the position and inverts it.	batch-56
+001214d0	sceVu0NormalLightMatrix	Negates and normalises three light directions into rows and transposes the matrix.	batch-56
+00121590	sceVu0LightColorMatrix	Copies four colour vectors into the four rows of a matrix.	batch-56
+001215f8	sceVu0ViewScreenMatrix	Builds the projection from screen distance, aspect, centre, depth range and clip planes.	batch-56
+00121700	sceVu0DropShadowMatrix	Builds a shadow projection matrix from a light vector and plane values, for a point or parallel light by a mode flag.	batch-56
+00121890	sceVu0RotTransPersN	Transforms n vectors by a matrix, divides by w and converts them to fixed point, with an option for integer z and w.	batch-56
+001218e8	sceVu0RotTransPers	Transforms a vector by a matrix, divides by W and stores the screen point as fixed point, with a mode for the depth format.	batch-4
+00121930	sceVu0CopyVectorXYZ	Copies the first three floats of a vector.	batch-56
+00121950	sceVu0InterVectorXYZ	Interpolates x, y and z between two vectors and keeps w from the first.	batch-56
+00121980	sceVu0ScaleVectorXYZ	Scales the XYZ lanes by a float and preserves W.	batch-4
+00121998	sceVu0ClipScreen	Returns clip flags for one point against the range 0 to 4096 in x and y and its w.	batch-56
+001219e0	sceVu0ClipScreen3	The same test as 00121998 for three points at once.	batch-56
+00121a40	sceVu0ClipAll	Transforms n vertices and returns 1 only if every one lies outside the given minimum and maximum.	batch-56
+00121ad0	sceVpu0Reset	Resets VIF0 and VU0 through their registers and writes a start sequence to the VIF0 FIFO.	batch-56
+00121b88	sceDbcInit	Binds the two libdbc servers, checks the module version and passes the work address; the controller start-up calls it.	batch-56
+00121d28	sceDbcSetWorkAddr	Its own error text is "sceDbcSetWorkAddr: rpc error" and it sends one address to the server.	batch-56
+00121d98	sceDbcCreateSocket	Its own error text is "sceDbcCreateSocket: rpc error" and it sends the socket parameters and two buffer addresses.	batch-56
+00121e60	sceDbcDeleteSocket	Its own error text is "sceDbcDeleteSocket: rpc error" and it sends a socket number.	batch-56
+00121ed0	sceDbcGetDepNumber	Its own error text is "sceDbcGetDepNumber: rpc error" and it asks for one socket's device number.	batch-56
+00122018	sceDbcInitSocket	Its own error text is "sceDbcInitSocket: rpc error" and it sends server function 0x80000915.	batch-56
+00122088	sceDbcResetSocket	Its own error text is "sceDbcResetSocket: rpc error" and it sends server function 0x80000916.	batch-56
+001220f8	sceDbcGetDeviceStatus	Its own error text is "sceDbcGetDeviceStatus: rpc error" and it returns the server's reply.	batch-56
+00122168	sceDbcSRData	Its own error text is "sceDbcSRData: rpc error" and it sends data and copies received data back.	batch-56
+001222b0	sceDbcSendData	Its own error text is "sceDbcSendData: rpc error" and it sends a counted byte block.	batch-56
+00122398	sceDbcSendData2	Its own error text is "sceDbcSendData2: rpc error" and it sends the block on the second server without waiting.	batch-56
+00122478	sceDbcReceiveData	Its own error text is "sceDbcReceiveData: rpc error" and it copies the returned bytes to the caller.	batch-56
+00122608	__divdi3	Divides two signed 64-bit integers, negating around an unsigned long division, as libgcc __divdi3 does.	batch-56
+00122ca0	__moddi3	Returns the signed 64-bit remainder with the sign of the first argument, as libgcc __moddi3 does.	batch-56
+00123330	__udivdi3	Divides two unsigned 64-bit integers, as libgcc __udivdi3 does.	batch-56
+001238b0	__umoddi3	Returns the unsigned 64-bit remainder, as libgcc __umoddi3 does.	batch-56
+00123e18	__floatdidf	Converts a signed 64-bit integer to double from its two halves, as libgcc __floatdidf does.	batch-56
+00123ec0	__fixunsdfdi	Converts a double to an unsigned 64-bit integer in two 32-bit steps, 0 for negatives, as libgcc __fixunsdfdi does.	batch-56
+001249e0	__fpcmp_parts_d	Orders two unpacked doubles by NaN, infinity, zero, sign, exponent and fraction, as libgcc __fpcmp_parts_d does.	batch-57
+00124ca8	__make_dp	Puts class, sign, exponent and fraction into a record and packs it as a double, as libgcc __make_dp does.	batch-57
+00124dd0	__ieee754_asin	fdlibm double arcsine core with pio2_hi/lo, pio4 and the pS/qS polynomials; __ieee754_asin.	batch-57
+00125428	__ieee754_fmod	fdlibm bit-by-bit double remainder with signed-zero table; __ieee754_fmod.	batch-57
+00125848	__ieee754_pow	fdlibm double power with yisint, log2 and exp polynomials; __ieee754_pow.	batch-57
+00126798	__ieee754_rem_pio2	Reduces a double by pi/2 using 33-bit parts and calls the large-argument kernel; __ieee754_rem_pio2.	batch-57
+00126d50	__ieee754_sqrt	fdlibm bit-by-bit double square root with rounding through one-tiny; __ieee754_sqrt.	batch-57
+00127070	__ieee754_acosf	Single precision arccosine: returns 0 or pi at +-1 and pi/2 for tiny input; __ieee754_acosf.	batch-57
+00127498	__ieee754_asinf	Single precision arcsine with the same polynomials and pio2 high and low parts; __ieee754_asinf.	batch-57
+00127838	__ieee754_atan2f	Takes y and x, handles quadrants with m from both signs and calls atanf; __ieee754_atan2f.	batch-57
+00127a18	__ieee754_fmodf	Shift-and-subtract float remainder with a signed-zero table; __ieee754_fmodf.	batch-57
+00127be8	__ieee754_powf	Single precision power with yisint handling and split log2 and exp polynomials; __ieee754_powf.	batch-57
+001283c8	__ieee754_rem_pio2f	Float pi/2 reduction with three constant parts and a call to the float large-argument kernel; __ieee754_rem_pio2f.	batch-57
+00128778	__ieee754_sqrtf	Bit-by-bit float square root with final rounding; __ieee754_sqrtf.	batch-57
+00128848	__kernel_cos	fdlibm cosine kernel on |x| < pi/4 with tail y and qx correction; __kernel_cos.	batch-57
+00128b20	__kernel_rem_pio2	Multiword 2/pi reduction with 24-bit chunks and a recompute loop; __kernel_rem_pio2.	batch-57
+00129670	__kernel_sin	fdlibm sine kernel with the flag that says whether a tail y is used; __kernel_sin.	batch-57
+001298a8	__kernel_tan	fdlibm tangent kernel returning tan or -1/tan by its mode argument; __kernel_tan.	batch-57
+00129e10	__kernel_cosf	Float cosine kernel with the C1..C6 polynomial and qx correction; __kernel_cosf.	batch-57
+00129f60	__kernel_rem_pio2f	Float multiword 2/pi reduction using 8-bit chunks; __kernel_rem_pio2f.	batch-57
+0012a7c8	__kernel_sinf	Float sine kernel with S1..S6 and the tail flag; __kernel_sinf.	batch-57
+0012a8d0	__kernel_tanf	Float tangent kernel returning tan or -1/tan by its mode argument; __kernel_tanf.	batch-57
+0012ab58	atan	fdlibm double arctangent with four argument ranges and table of high and low parts.	batch-57
+0012b020	cos	Small-argument test, pi/2 reduction and quadrant switch starting with the cosine kernel.	batch-57
+0012b148	fabs	Clears the sign bit of a double, the fdlibm fabs.	batch-4
+0012b180	floor	Clears fraction bits of a double and steps negative values downward, with the huge+x inexact test.	batch-57
+0012b398	tan	Calls the tangent kernel directly or after pi/2 reduction, choosing tan or -1/tan by quadrant parity.	batch-57
+0012b440	atanf	Single precision fdlibm arctangent with four argument ranges and high and low tables.	batch-57
+0012b6d0	ceilf	Rounds a float upward, giving -0 for small negatives and 1 for small positives.	batch-57
+0012b7a8	cosf	Single precision fdlibm cosine: small-angle test, pi/2 reduction and quadrant switch starting with the cosine kernel.	batch-4
+0012b880	fabsf	Clears the sign bit of a float.	batch-57
+0012b8a8	floorf	Rounds a float downward, giving -1 for small negatives and 0 for small positives.	batch-57
+0012b980	sinf	Single precision fdlibm sine: small-angle test, pi/2 reduction and quadrant switch starting with the sine kernel.	batch-4
+0012ba68	tanf	Calls the float tangent kernel directly or after pi/2 reduction.	batch-57
+0012bae0	asin	Public wrapper that only calls __ieee754_asin.	batch-57
+0012baf8	fmod	Public wrapper that only calls __ieee754_fmod.	batch-57
+0012bb10	pow	Passes its two arguments to __ieee754_pow; an amusement stage calls it with a value and 2.0.	batch-57
+0012bb28	acosf	Public wrapper that only calls __ieee754_acosf.	batch-57
+0012bb40	asinf	Public wrapper that only calls __ieee754_asinf.	batch-57
+0012bb58	atan2f	Public wrapper that only calls __ieee754_atan2f.	batch-57
+0012bb70	fmodf	Thin wrapper around the float remainder kernel; callers reduce angles by 6.2831855.	batch-4
+0012bb88	powf	Public wrapper that only calls __ieee754_powf.	batch-57
+0012bba0	sqrtf	Public wrapper that only calls __ieee754_sqrtf.	batch-57
+0012ca70	main	The program's main function: the entry code calls it with argc and argv and it holds the main loop.	batch-22
+0012d250	debug_print_player_position	Formats the texts player (%f, %f, %f) and rot_y from the player position and angle.	batch-19
+0012d3d0	debug_effect_menu_update	Draws the menu of effect names from table 0034ee80 with a cursor and calls the matching function of table 0034ede0.	batch-19
+0012d5e0	debug_effect_set_flame_0	Entry of the test menu function table that is named flame_0 in the name table.	batch-19
+0012d6a0	debug_effect_set_flame_1	Entry of the test menu function table that is named flame_1 in the name table.	batch-19
+0012d760	debug_effect_set_flame_1_chain	Test menu entry named flame_1_chain_start in the name table.	batch-19
+0012d9f0	debug_effect_set_flame_2_pheno	Test menu entry named flame_2_pheno in the name table.	batch-19
+0012da50	debug_effect_set_flame_thrower	Test menu entry named flame_thrower in the name table.	batch-19
+0012dae0	debug_effect_set_blood	Test menu entry named blood; it requests a blood pool.	batch-19
+0012db30	debug_effect_set_bloodsplash	Test menu entry named bloodsplash in the name table.	batch-19
+0012dba0	debug_effect_set_water_0	Test menu entry named water0; it starts a water surface and water drops.	batch-19
+0012dbd0	debug_effect_set_candle	Test menu entry named candle; switching it off deletes effect class 0x34.	batch-19
+001306c0	vblank_start_threads	Creates the two worker threads with the name strings V-Blank Start and V-Blank End.	batch-36
+001403e0	cluster_anim_get_cluster_count	Returns the word compared with the work's count under the error "ClusterAnimeSet: n_clusters mismatch".	batch-30
+001407b0	cluster_anim_set	Attaches animation data to a work record; its error texts begin "ClusterAnimeSet".	batch-30
+00151530	fsmfar_init	Creates the semaphores, the name arena and the descriptor slots and prints 'Already init.' from fsmfar.c on a second call.	batch-17
+00151a90	fsMfArReport	Prints the usage figures under the heading '----fsMfArReport: file table status...'.	batch-17
+00151ff0	fsmfar_read	Reads through adxf_file_read, clipped to the archive entry, and reports 'read: invalid fd.' for a bad number.	batch-17
+001520d0	fsmfar_write	Writes through adxf_file_write, refused for archive entries, and reports 'write: invalid fd.' for a bad number.	batch-17
+00152160	fsmfar_lseek	Seeks relative to the archive entry and reports 'lseek: invalid fd.' for a bad number.	batch-17
+00152240	fsmfar_close	Closes the underlying file, frees the slot and reports 'close: invalid fd.' for a bad number.	batch-17
+001522d0	fsmfar_fstat	Returns the entry or file length and reports 'fstat: invalid fd.' for a bad number.	batch-17
+00152fe0	fsserve_init_iop_heap	Calls 00155e00 (IOP heap client bind) and prints 'InitIopHeap: ok.' or 'failed.'.	batch-44
+00153120	fsserve_add_path_rules_from_text	Adds each line not starting with '#' as a path rule and prints 'Append path rules from text: %d'.	batch-44
+00154160	fsserve_stat_unlocked	Prints 'Stat   : ' and calls fsmfar_stat on each path candidate until one succeeds.	batch-44
+00154570	fsserve_load_file_range_unlocked	Forces read-only flags, prints 'Load   : ' when the offset is 0 and reads that range of the named file through 001542c0.	batch-44
+00154db0	fsserve_load_module_via_iop_heap	Prints 'loadModule2: %s: trying...', reads the file into AllocIopHeap memory, loads the module from it and frees it.	batch-44
+001550d0	fsserve_load_archive_unlocked	Prints 'LoadAr : ' and passes each path candidate to fsmfar_load_archive until one succeeds.	batch-44
+00155520	fswrappedsif_open	Wraps the file open RPC 00104b10 with the status texts 'open: started' and 'open: finished'.	batch-44
+001555b0	fswrappedsif_read	Wraps 00105150 with the status texts 'read: started' and 'read: finished'.	batch-44
+00155630	fswrappedsif_write	Wraps 001053b0 with the status texts 'write: started' and 'write: finished'.	batch-44
+001556b0	fswrappedsif_lseek	Wraps 00104f18 with the status texts 'lseek: started' and 'lseek: finished'.	batch-44
+00155730	fswrappedsif_close	Wraps the file close RPC 00104d98 with the status texts 'close: started' and 'close: finished'.	batch-44
+001557a0	fswrappedsif_devctl	Wraps 001072e8 (six arguments) with the status texts 'devctl: started' and 'devctl: finished'.	batch-44
+00155d00	fswrappedsif_reboot_iop	Prints 'rebootIop: %s: trying...', converts the path and calls 00108d18.	batch-44
+00155d70	fswrappedsif_load_module_buffer	Prints 'loadModuleBuffer: trying...' and calls 001085b0 with the buffer and arguments.	batch-44
+00155e00	fswrappedsif_init_iop_heap	Forwards to 001078c8, which binds the IOP heap RPC; its caller prints 'InitIopHeap: %s'.	batch-44
+00155e10	fswrappedsif_alloc_iop_heap	Calls IOP heap allocation RPC 001079c0 with the size; its caller prints 'AllocIopHeap(%d)...'.	batch-44
+00155e20	fswrappedsif_free_iop_heap	Forwards to IOP heap free RPC 00107a40; its caller prints 'FreeIopHeap: success' or 'failed'.	batch-44
+00155e30	memory_segment_check_guard	Compares the four 16-byte marker rows after a segment with 003be340 and prints "Segment Over !! [Name : %s]" on a difference.	batch-40
+00156000	memory_segments_assign_addresses	Gives each segment an aligned address after the pool base, writes guard markers and prints the "Memory Allocate :" table.	batch-40
+00156480	memory_print_segment_sizes	Only prints free, text, VU text, data, BSS and overlay segment sizes in kB.	batch-40
+00156690	thread_stack_check_guard	Compares the marker row of a stack segment with 003be3b0 and prints "Stack Segment Over !! [Name : %s]".	batch-40
+00156790	thread_stacks_allocate	Gives each stack segment an aligned address, writes markers and prints the "Stack Allocate :" table.	batch-40
+0015da90	message_load_font_files	Reads data/msg/fontdata_k.bin and data/msg/fontdata_j.bin into two buffers.	batch-34
+0015e2d0	sound_set_reverb	Prints 'SD:sdSetReverb() TYPE=%d DEPTH=%d' and passes both values to the driver.	batch-09
+0015e8b0	sound_seq_play	Prints 'SD:sdSysPlaySeq() Not Ready Seq Trg Data!' or 'SD:PLAY SEQ(%d)', starts the sequence and sets the gain of its six channel groups.	batch-09
+0015ecd0	sound_seq_stop	Prints 'SD:STOP SEQ()', stops the sequence in the driver and clears its state.	batch-09
+0015fd50	sound_bank_update_load	Step machine that loads the '.hd', '.td' and '.bd' files of a sound bank, printing 'SD:SE DATA [%s] LOAD START!', and returns 1 when the driver reports it ready.	batch-09
+00160190	sound_seq_no_to_trg_no	Converts a sequence id from 50000 on to its data number; its error text is 'sdChangeSeqNo2TrgNo():ERROR!'.	batch-09
+001605a0	sound_se_stop_all	Sends driver command 0x3a, for which the sound driver sd_call.irx prints "SE ALL STOP"; used at sound reset and game over.	batch-09
+001605b0	sound_set_mono	Prints 'SD:MONO' or 'SD:STEREO' and switches both the stream library and the sound driver.	batch-09
+001608b0	sound_se_call_pos_distance	Its error text names it: 'SD:ERROR! in SeCallPosDistance()'. It returns a 0 to 1 gain from the distances to player and camera.	batch-09
+001682f0	event_load_stage_program	Builds the path bin/ plus the area's stage name plus .bin and loads it when the area changes.	batch-36
+00170830	map_get_area_name	Returns the area's two letter code from 0035fed0, which is used to build data/bg/ paths and save locations.	batch-37
+00172860	thread_import_importer	Slot 0 of the thread function table, named "importer" by the program; returns 0.	batch-22
+001729e0	thread_import_create_thread	Calls the table slot that the program names "createThread" through the importer.	batch-22
+00172a70	thread_import_delete_thread	Calls the table slot that the program names "deleteThread" through the importer.	batch-22
+00172ad0	thread_import_start_thread	Calls the table slot that the program names "startThread" through the importer.	batch-22
+00172b40	thread_import_get_thread_id	Calls the table slot that the program names "getThreadId" through the importer.	batch-22
+00172ba0	thread_import_refer_thread_status	Calls the table slot that the program names "referThreadStatus" through the importer.	batch-22
+00172c20	thread_import_change_thread_priority	Calls the table slot that the program names "changeThreadPriority" through the importer.	batch-22
+00172c90	thread_import_create_sema	Calls entry 10 of the thread function table, which the program's own name table at 003600f0 calls createSema.	batch-4
+00172d10	thread_import_delete_sema	Calls entry 11 of the thread function table, which the program's own name table at 003600f0 calls deleteSema.	batch-4
+00172d70	thread_import_signal_sema	Calls entry 12 of the thread function table, which the program's own name table at 003600f0 calls signalSema.	batch-4
+00172dd0	thread_import_wait_sema	Calls entry 13 of the thread function table, which the program's own name table at 003600f0 calls waitSema.	batch-4
+00172e30	thread_import_poll_sema	Calls the table slot that the program names "pollSema" through the importer.	batch-22
+00172e90	thread_import_isignal_sema	Calls the table slot that the program names "iSignalSema" through the importer.	batch-22
+00172ef0	thread_import_set_alarm	Calls the table slot that the program names "setAlarm" through the importer.	batch-22
+00194260	game_main_init_global	Prints the game's own text "init global..." and, on a stage change, resets the global data.	batch-22
+001942d0	game_main_init_map	Prints the game's own text "init map..." and runs the map initialisers.	batch-22
+0019cba0	cutscene_light_get_kind	Returns the light kind of a track; if it is missing, prints warning : event light old type. and picks 1, 10 or 13 by track type.	batch-06
+0019e640	cutscene_data_release	Prints the game's text elRelease, clears the in-use flag 01d8c7ec and releases the loaded cutscene data.	batch-06
+001b3e40	scene_get_noise_data	Returns byte 648 of the scene data, with the game's warning WARN NO NOISEDATA when there is none.	batch-35
+001c1de0	effect_system_allocate	Divides memory between the object system and work pools and prints "Effect System Work Allocate Size".	batch-14
+001dbd90	dbfntvsnprintf	Formats into a bounded buffer and reports the text _dbfntvsnprintf strbuf overflow, the program name for it.	batch-19
+001dc1f0	semaphore_delete	Wrapper of DeleteSema that the program registers under the name "deleteSema".	batch-22
+001dc200	semaphore_poll	Wrapper of PollSema that the program registers under the name "pollSema".	batch-22
+001dc220	semaphore_isignal	Wrapper of iSignalSema that the program registers under the name "iSignalSema".	batch-22
+001dc230	semaphore_signal	Signal limited to the maximum count, registered by the program under the name "signalSema".	batch-22
+001dc320	thread_delete	Wrapper of DeleteThread that the program registers under the name "deleteThread".	batch-22
+001dc390	thread_start	Wrapper of StartThread that the program registers under the name "startThread".	batch-22
+001dc3a0	thread_sleep	Wrapper of SleepThread that the program registers under the name "sleepThread".	batch-22
+001dc3c0	thread_get_id	Wrapper of GetThreadId that the program registers under the name "getThreadId".	batch-22
+001dc3d0	thread_change_priority	Wrapper of ChangeThreadPriority registered under the name "changeThreadPriority".	batch-22
+001e26f0	adx_load_partition	Prints 'ADXF_LoadPartitionNw Return Code', the named error codes and 'Fatal Error!!! in ADXF_LoadPartitionNw(%s)' around that call.	batch-09
+001e2830	adx_init	Prints 'ADX Setup Thread', 'ADX_BUF_TRACK0', 'ADX_BUF_TRACK1' and "Can't create ADX handle" while it sets up the disc, the threads and two stream players.	batch-09
+001e2ab0	adx_stream_set_volume	Passes the handle of the channel and a value to the wrapper of CRI ADXT_SetOutVol.	batch-09
+001e2b00	adx_stream_start_afs	Passes the handle of the channel, partition and file number to the wrapper of CRI ADXT_StartAfs.	batch-09
+001e2b20	adx_stream_get_status	Returns the result of the wrapper of CRI ADXT_GetStat for the handle of the channel.	batch-09
+001e2b60	adx_stream_get_time	Returns the first output, the sample position, of the wrapper of CRI ADXT_GetTime for the channel.	batch-09
+001e2ba0	adx_stream_pause	Passes the handle of the channel and an on/off flag to the wrapper of CRI ADXT_Pause.	batch-09
+001e2bf0	adx_stream_stop	Passes the handle of the channel to the wrapper of CRI ADXT_Stop.	batch-09
+001e4320	stage_sound_load_stage_se	Loads the area's effect bank from data/bg/ and prints 'SD:SE DATA [%s.*] LOAD START!' or 'NO STAGE SE DATA'.	batch-17
+001e4630	stage_sound_load_enemy_se	Loads the banks of that row one by one and prints 'SD:ENEMY SE DATA [%s.*] LOAD START!'.	batch-17
+001e48f0	stage_sound_apply_reverb	After a delay sets the area's reverb with sound_set_reverb and prints 'SD:REVERB SET(STAGE=%d)'.	batch-17
+001e5050	sound_driver_alloc_iop_buffers	Allocates the sound processor's memory and prints 'IOP Buffer [ size / addr ] ---> td & hd' and '---> movie'.	batch-09
+001e5660	sound_driver_end_load	Marks a bank part as loaded (state 2) and prints 'SD/EE : SD_LOAD_AFS_END [vid / type]'.	batch-09
+001e58d0	sound_driver_malloc_ee	Takes aligned memory from segment 8 and prints 'SD/EE : EE Malloc 0x%08x'.	batch-09
+001e5970	sound_driver_malloc_iop	Takes memory from the sound processor buffer 01eeb308 and prints 'SD/EE : IOP Malloc 0x%08x'.	batch-09
+001e5a10	sound_driver_play_se	Takes one of 48 voice slots, sends play command 0x31 with volume, pan and pitch, and prints 'Spu Slot Full / se_no (%d)' when none is free.	batch-09
+001e5bc0	sound_driver_stop_all_se	Sends command 0x3a, for which the sound driver sd_call.irx prints "SE ALL STOP".	batch-09
+001e5bd0	sound_driver_stop_loop_se	Sends command 0x3b, for which the sound driver sd_call.irx prints "LOOP SE STOP START"; its caller 001e4b30 runs it at a stage or room change.	batch-09
+001e5be0	sound_driver_play_seq	Sends command 0x41 for sequence 50000 to 50199 with its volume; the sound driver prints "SEQ PLAY: call_no (%d)" for it.	batch-09
+001e5cd0	sound_driver_stop_seq	Sends command 0x42 for the running sequence; called by 0015ecd0, which prints 'SD:STOP SEQ()'.	batch-09
+001e5e50	sound_driver_set_reverb	Sends type and depth with command 0x15; called by 0015e2d0, which prints 'sdSetReverb() TYPE=%d DEPTH=%d'.	batch-09
+001e5e70	sound_driver_set_mono	Sends command 0x1602 or 0x1601; called by 001605b0 with 1 for 'SD:MONO' and 0 for 'SD:STEREO'.	batch-09
+001e5ec0	alarm_set	Issues kernel call 252, SetAlarm; the program registers it under the name "setAlarm".	batch-22
+001ec060	fog_draw	Draws the particles with texture files 6 and 7 of the list at 003649d0, which the game calls fog.tbn2 and fognight.tbn2; 002fdfd0 queues it as a callback.	batch-14
+001ec420	stage_overlay_load	Loads a file to the stage base address; the caller builds bin/ plus the area name plus .bin.	batch-35
+001f2890	cdrom_init	Calls 0010b0b0 or devctl 0x438a, and main prints 'sceCdInit' with failed or ok around its result.	batch-17
+001f28f0	cdrom_set_media_mode	Calls 0010b588 or devctl 0x4324 with a mode, and main prints its result as 'ok... CdMmode: %s'.	batch-17
+001f4bf0	ADXB_DecodeHeaderAdx	Parses the ADX header into the handle and reports E1060101 ADXB_DecodeHeaderAdx for AHX data without a handler.	batch-57
+001f85b8	adxf_ChkPrmPt	Reports partition ID out of range or ptinfo NULL with the name adxf_ChkPrmPt.	batch-57
+001f86a0	ADXF_LoadPartitionNw	Loads a partition by file name with a 2048-byte buffer; the game calls it through 002812a0 and 00281250, and 001e26f0 prints the result as the return code of ADXF_LoadPartitionNw.	batch-57
+001f8a10	ADXF_GetPtStat	Passes its partition number to the body 001f8a28 in the same 700 bytes, which reads the AFS table and reports errors naming ADXF_GetPtStat.	batch-57
+001f92e8	ADXF_ReadSj32	Checks its arguments with messages naming ADXF_ReadSj32 and starts a read into a joint.	batch-57
+001f9390	ADXF_ReadNw32	Checks its arguments with messages naming ADXF_ReadNw32, wraps the buffer in a joint and starts the read.	batch-57
+001f9500	ADXF_ReadNw	Rejects a buffer not aligned to 64 bytes with a message naming ADXF_ReadNw, then calls the 32 form.	batch-57
+001f9540	ADXF_Stop	Its messages name ADXF_Stop; it stops the stream, saves the sectors read and sets status 1.	batch-58
+001f9630	ADXF_StopNw	Its messages name ADXF_StopNw; it flags the stream to stop without waiting and returns the status.	batch-58
+001f9818	ADXF_Seek	Its messages name ADXF_Seek; it sets the position from offset and origin 0, 1 or 2 and clamps it to the length.	batch-58
+001f9930	ADXF_Tell	Its null-handle message names ADXF_Tell; it returns the position at +0x14.	batch-58
+001f9960	ADXF_GetFsizeSct	Its null-handle message names ADXF_GetFsizeSct; it returns the word at +0xc.	batch-58
+001f9990	ADXF_GetFsizeByte	Its null-handle message names ADXF_GetFsizeByte; it returns the word at +0x10.	batch-58
+001f99c0	ADXF_GetNumReqSct	Its null-handle message names ADXF_GetNumReqSct; it returns the request start and count from +0x18 and +0x1c.	batch-58
+001f9a10	ADXF_GetNumReadSct	Its null-handle message names ADXF_GetNumReadSct; it returns the word at +0x20.	batch-58
+001f9a40	ADXF_GetStat	Its null-handle message names ADXF_GetStat; it returns the status byte at +1.	batch-58
+001f9e08	ADXF_SetReqRdSct	Its message names ADXF_SetReqRdSct; it stores the request read size at +0x2c unless the handle is reading.	batch-58
+001fa380	adxm_goto_svr_border	Its own message names adxm_goto_svr_border; it raises a server thread and waits until it reaches its loop border.	batch-58
+001fbcc8	ADXRNA_GetStat	Prints ADXRNA_GetStat: not implemented and loops forever.	batch-58
+001fd068	ADXSTM_OpenFnameRangeExRt	Its message names ADXSTM_OpenFnameRangeExRt; same open with a handle from the Rt pool.	batch-58
+001fdea8	ADXT_Create	Reports "E02080804 ADXT_Create: parameter error", takes a free handle of 16 and builds its SJ, decoder, output and stream objects.	batch-59
+001fe1a0	ADXT_Destroy	Reports "E02080805 ADXT_Destroy: parameter error", stops the handle, frees its objects and clears it.	batch-59
+001fe508	ADXT_StartSj	Reports "E02080812 ADXT_StartSj: parameter error", stops the handle and starts decoding from the given SJ.	batch-59
+001fe620	ADXT_Stop	Reports "E02080813 ADXT_Stop: parameter error", closes the stream handle or link feeder and calls the stop core.	batch-59
+001fe708	ADXT_GetStat	Reports "E02080814 ADXT_GetStat: parameter error" and returns the status byte +1.	batch-59
+001fe970	ADXT_GetTime	Reports "E02080815 ADXT_GetTime: parameter error" and returns a time and its unit.	batch-59
+001fecc8	ADXT_GetNumSmpl	Reports "E02080817 ADXT_GetNumSmpl: parameter error" and returns the decoder's total samples from status 2 on.	batch-59
+001fed18	ADXT_GetSfreq	Reports "E02080819 ADXT_GetSfreq: parameter error" and returns the decoder's sample rate.	batch-59
+001fed68	ADXT_GetNumChan	Reports "E02080820 ADXT_GetNumChan: parameter error" and returns the decoder's channel count.	batch-59
+001fedb8	ADXT_GetHdrLen	Reports "E02080822 ADXT_GetHdrLen: parameter error" and returns the decoder word +98 from status 2 on.	batch-59
+001fee08	ADXT_GetFmtBps	Reports "E02080821 ADXT_GetFmtBps: parameter error" and returns decoder header byte +d from status 2 on.	batch-59
+001fee58	ADXT_SetOutPan	Reports "E02080825 ADXT_SetOutPan: parameter error", stores the channel pan at +42 and passes it to the output.	batch-59
+001feec8	ADXT_GetOutPan	Reports "E02080826 ADXT_GetOutPan: parameter error" and returns the stored channel pan.	batch-59
+001fef08	ADXT_SetOutVol	Reports "E02080823 ADXT_SetOutVol: parameter error", stores the volume at +40 and passes it to the output.	batch-59
+001fef48	ADXT_GetOutVol	Reports "E02080824 ADXT_GetOutVol: parameter error" and returns the volume at +40.	batch-59
+001fef78	ADXT_SetSvrFreq	Reports "E02080840 ADXT_SetSvrFreq: parameter error" and stores the server rate at +38.	batch-59
+001fefa8	ADXT_SetReloadTime	Reports "E02080838 ADXT_SetReloadTime: parameter error" and turns a time, rate and channel count into reload sectors.	batch-59
+001ff038	ADXT_SetReloadSct	Reports "E02080839 ADXT_SetReloadSct: parameter error" and stores the reload sector count at +3e.	batch-59
+001ff068	ADXT_GetNumSctIbuf	Reports "E02080834 ADXT_GetNumSctIbuf: parameter error" and returns the input buffer data divided by 2048.	batch-59
+001ff0c8	ADXT_GetNumSmplObuf	Reports "E02080837 ADXT_GetNumSmplObuf: parameter error" and returns the samples in one output buffer.	batch-59
+001ff130	ADXT_GetIbufRemainTime	Reports "E02080835 ADXT_GetIbufRemainTime: parameter error" and converts input buffer bytes into seconds.	batch-59
+001ff218	ADXT_IsIbufSafety	Reports "E02080836 ADXT_IsIbufSafety: parameter error" and tests that the input data reaches the reload level.	batch-59
+001ff290	ADXT_IsCompleted	Reports "E02080802 ADXT_IsCompleted: parameter error" and tests status 5.	batch-59
+001ff390	ADXT_GetErrCode	Reports "E02080843 ADXT_GetErrCode: parameter error" and returns the error code at +60.	batch-59
+001ff3c0	ADXT_ClearErrCode	Reports "E02080844 ADXT_ClearErrCode: parameter error" and clears the error code and its counters.	batch-59
+001ff400	ADXT_GetLpCnt	Reports "E02080829 ADXT_GetLpCnt: parameter error" and returns the loop count at +4c.	batch-59
+001ff430	ADXT_SetLpFlg	Reports "E02080828 ADXT_SetLpFlg: parameter error" and stores the loop flag at +6c.	batch-59
+001ff460	ADXT_GetInputSj	Reports "E02080833 ADXT_GetInputSj: parameter error" and returns the SJ at +14.	batch-59
+001ff490	ADXT_SetWaitPlayStart	Reports "E02080830 ADXT_SetWaitPlayStart: parameter error" and stores the wait flag at +70.	batch-59
+001ff4c0	ADXT_IsReadyPlayStart	Reports "E02080831 ADXT_IsReadyPlayStart: parameter error" and returns the ready flag at +71.	batch-59
+001ff4f0	ADXT_Pause	Reports "E02080846 ADXT_Pause: parameter error", pauses or resumes the output and keeps the clock.	batch-59
+001ff620	ADXT_GetStatPause	Reports "E02080847 ADXT_GetStatPause: parameter error" and returns the pause flag at +72.	batch-59
+001ff7c0	ADXT_GetDecNumSmpl	Reports "E02080818 ADXT_GetDecNumSmpl: parameter error" and returns the decoded sample count.	batch-59
+001ffa90	ADXT_SetKeyString	Reports "E02080860 ADXT_SetKeyString: parameter error" and gives the string to the decoder to derive its key.	batch-59
+001ffad8	ADXT_StartAfs	Reports "E02080811 ADXT_StartAfs: parameter error", opens the partition entry and starts it.	batch-59
+001ffbd0	ADXT_StartFname	Reports "E02080807 ADXT_StartFname: parameter error", opens the named file and starts it.	batch-59
+001ffc98	ADXT_StartMem2	Reports "E02080809 ADXT_StartMem2: parameter error", makes a memory SJ and starts it.	batch-59
+001ffd70	ADXT_StartMemIdx	Reports "E02080810 ADXT_StartMemIdx: parameter error" and starts the indexed entry of a memory archive.	batch-59
+001fff90	adxt_trap_entry	Reports "E8101201 adxt_trap_entry: not enough data" and rewinds the decoder to the loop start.	batch-59
+00200550	adxt_stat_decinfo	Reports "E9081001 adxt_stat_decinfo: can't play this number of channels" and sets up buffers, loop and output from the header.	batch-59
+00201158	ADXT_ExecHndl	Reports "E02080842 ADXT_ExecHndl: parameter error" and runs the handler for the handle's state.	batch-59
+002018f8	cvFsAddDev	Reports the three "cvFsAddDev" errors and registers a device name with its interface function.	batch-59
+00201b58	cvFsDelDev	Reports "cvFsDelDev #1:illegal device name" and empties the matching device entry.	batch-59
+00201c30	cvFsSetDefDev	Reports the "cvFsSetDefDev" errors and stores a registered name as the default device.	batch-59
+00201e30	cvFsOpen	Reports the "cvFsOpen" errors, allocates a handle and calls the device's open.	batch-59
+00202180	cvFsClose	Reports "cvFsClose #1:handle error", calls the device close and frees the handle.	batch-59
+002021f8	cvFsTell	Reports "cvFsTell #1:handle error" and calls the device's tell.	batch-59
+00202260	cvFsSeek	Reports "cvFsSeek #1:handle error" and calls the device's seek.	batch-59
+002022c8	cvFsReqRd	Reports "cvFsReqRd #1:handle error" and calls the device's read request.	batch-59
+00202330	cvFsReqWr	Reports "cvFsReqWr #1:handle error" and calls the device's write request.	batch-59
+00202398	cvFsStopTr	Reports "cvFsStopTr #1:handle error" and calls the device's stop transfer.	batch-59
+00202450	cvFsGetStat	Reports "cvFsGetStat #1:handle error" and returns the device status, 3 on error.	batch-59
+002024b8	cvFsGetFileSize	Reports the "cvFsGetFileSize" errors and calls the device's size function for the path.	batch-59
+00202578	cvFsGetFileSizeEx	Reports the "cvFsGetFileSizeEx" errors and calls the device's extended size function.	batch-59
+00202648	cvFsGetFileSizeByHndl	Reports "cvFsGetFileSizeByHndl #1:illegal file handle" and asks the device with request 300.	batch-59
+002026a8	cvFsGetFreeSize	Reports the "cvFsGetFreeSize" errors and calls the free-size function of the named or default device.	batch-59
+002027e8	cvFsGetSctLen	Reports "cvFsGetSctLen #1:handle error" and calls the device's sector length getter.	batch-59
+00202850	cvFsSetSctLen	Reports "cvFsSetSctLen #3:handle error" and calls the device's sector length setter.	batch-59
+002028a8	cvFsGetNumTr	Reports "cvFsGetNumTr #1:handle error" and returns the device's transferred count.	batch-59
+00202910	cvFsChangeDir	Reports the "cvFsChangeDir" errors and calls the device's change directory.	batch-59
+002029d0	cvFsIsExistFile	Reports the "cvFsIsExistFile" errors and calls the device's existence test.	batch-59
+00202c60	cvFsGetMaxByteRate	Reports "cvFsGetMaxByteRate #1:handle error" and calls the device function.	batch-59
+00202cb8	cvFsMakeDir	Reports the "cvFsMakeDir" errors and calls the device's make directory.	batch-59
+00202d78	cvFsRemoveDir	Reports the "cvFsRemoveDir" errors and calls the device's remove directory.	batch-59
+00202e38	cvFsDeleteFile	Reports the "cvFsDeleteFile" errors and calls the device's delete.	batch-59
+00202ef8	cvFsGetDevName	Reports "cvFsGetDevName #1:vtbl error" and returns the name of the device the handle belongs to.	batch-59
+00202fa8	cvFsOptFn1	Reports "cvFsOptFn1 #1:handle error" and calls device table entry 96.	batch-59
+00203010	cvFsOptFn2	Reports "cvFsOptFn2 #1:handle error" and calls device table entry 100.	batch-59
+00203078	cvFsSetCurVolume	Reports the "cvFsSetCurVolume" errors and sends volume request 1 to the device.	batch-59
+00203138	cvFsAddVolume	Reports the "cvFsAddVolume" errors and sends volume request 2.	batch-59
+00203230	cvFsDelVolume	Reports the "cvFsDelVolume" errors and sends volume request 3.	batch-59
+002032f0	cvFsGetVolumeInfo	Reports the "cvFsGetVolumeInfo" errors and sends volume request 5 with the info buffer.	batch-59
+002033c0	cvFsSetDefVol	Reports the "cvFsSetDefVol" errors and sends volume request 6.	batch-59
+00203588	cvFsGetNumTr64	Reports "cvFsGetNumTr64 #1:handle error" and builds a 64-bit count from control requests 200 and 201.	batch-59
+00203798	cvFsGetFsys64Info	Its error text names cvFsGetFsys64Info, and it asks the handle's device control for selector 299, which DVCI and HTCI answer with 1.	batch-60
+002038b0	SRD_Destroy	Its messages name SRD_Destroy, and it checks the handle is the SRD object, then clears and releases it.	batch-60
+00203b68	srd_wait_hst	Its timeout message reads srd_wait_hst timeout, and it polls sceIoctl until the host read is no longer busy.	batch-60
+00203d60	SRD_Break	Its messages name SRD_Break, and it sets the handle's break flag or reports that it is already set.	batch-60
+002043c0	SRD_WaitForExecServer	Its timeout message names SRD_WaitForExecServer, and it spins while the exec server flag is set.	batch-60
+00204788	DTR_ExecHndl	Its error messages name DTR_ExecHndl, and it moves data between two stream joints with sceSifSetDma for one handle.	batch-60
+00204b70	DTR_Init	Its messages say DTR_Init in and out, and it clears the handle table on first use and counts the user.	batch-60
+002050b0	DTX_Create	Its error message names DTX_Create, and it checks alignment and ID, creates the server side and fills a DTX object.	batch-60
+00205430	DTX_Init	Its error message names DTX_Init, and on the first call it binds the SIF RPC client and counts users.	batch-60
+00205aa0	dvCiGetFileSize	Its error texts name dvCiGetFileSize, and it returns the file's size from the cache or a disc search.	batch-60
+00205bc8	dvCiOpen	Its error texts name dvCiOpen, and it checks arguments, finds the file and sets up a handle.	batch-60
+00205e78	dvCiReqRd	Its error texts name dvCiReqRd, and it starts a DVD read of sectors into a buffer.	batch-60
+00206008	dvCiStopTr	Its timeout message names dvCiStopTr, and it breaks the SRD request and waits until the handle stops reading.	batch-60
+002070c0	htci_wait_by_fd	Its timeout message reads htci_wait_by_fd timeout, and it polls sceIoctl on the descriptor until idle.	batch-60
+00207468	htCiGetFileSize	Its error texts name htCiGetFileSize, and it opens the file and seeks to the end for its size.	batch-60
+002077b8	htCiOpen	Its error texts name htCiOpen, and it checks arguments, opens the host file and sets up a handle.	batch-60
+00207b08	htCiReqRd	Its error texts name htCiReqRd, and it queues a host read of sectors into a buffer.	batch-60
+00207c98	htCiStopTr	Its timeout message names htCiStopTr, and it breaks the SRD request and waits until the handle stops reading.	batch-60
+00208ea8	LSC_Create	Its error texts name LSC_Create, and it allocates an object for a stream joint and sets its minimum buffer level to 80 percent of the buffer.	batch-60
+00209f58	mfci_get_adr_size	Its own messages name mfci_get_adr_size, and it parses the 17 byte hex address.size file name they describe.	batch-61
+0020a1d0	mfCiOpen	Its error messages name mfCiOpen, and it checks name and mode, takes a handle and copies the name.	batch-61
+0020a3b0	mfCiReqRd	Its error messages name mfCiReqRd, and it copies the requested sectors from the memory file into the buffer.	batch-61
+0020a688	mfCiOpenEntry	Its error messages name mfCiOpenEntry, and it takes a handle for a positive entry number.	batch-61
+0020a710	PS2RNA_SetupVoice	Its messages name PS2RNA_SetupVoice, and it records the stereo and mono voice counts and the IOP buffer size.	batch-61
+0020a7d0	ps2rna_init_psj	Its own messages name ps2rna_init_psj, and it builds the SJ objects and SJX link of every slot.	batch-61
+0020af08	PS2RNA_Init	Its messages name PS2RNA_Init, and it sets up SJRMT, SJX, the PSJ slots and the DTX link once.	batch-61
+0020b670	PS2RNA_Start	Prints PS2RNA_Start: not implemented and does nothing else.	batch-61
+0020b748	PS2RNA_ClearBuf	Prints PS2RNA_ClearBuf: not implemented and does nothing else.	batch-61
+0020b768	PS2RNA_SetPcmType	Prints PS2RNA_SetPcmType: not implemented and does nothing else.	batch-61
+0020ba40	PS2RNA_SetStartSmpl	Prints PS2RNA_SetStartSmpl: not implemented and does nothing else.	batch-61
+0020bb68	PS2RNA_SetBitPerSmpl	Its message names PS2RNA_SetBitPerSmpl and rejects any depth other than 16 bits.	batch-61
+0020bba0	PS2RNA_GetStartSmpl	Prints PS2RNA_GetStartSmpl: not implemented and returns 0.	batch-61
+0020bbf0	PS2RNA_IsOverflow	Prints PS2RNA_IsOverflow: not implemented and returns 0.	batch-61
+0020bc18	PS2RNA_ClearOverflow	Prints PS2RNA_ClearOverflow: not implemented and does nothing else.	batch-61
+0020bc40	PS2RNA_DiscardData	Prints PS2RNA_DiscardData: not implemented and returns 0.	batch-61
+0020bc68	PS2RNA_SetTotalNumSmpl	Prints PS2RNA_SetTotalNumSmpl: not implemented and does nothing else.	batch-61
+0020bc88	PS2RNA_SetStmHdInfo	Prints PS2RNA_SetStmHdInfo: not implemented and returns 0.	batch-61
+0020dd78	SJX_Init	Its messages name SJX_Init, and it allocates the IOP buffer and creates the SJX DTX link once.	batch-61
+0020e448	SVM_SetCbSvr	Its message names SVM_SetCbSvr, and it adds a callback in a free slot of one server type.	batch-61
+0020e518	SVM_DelCbSvr	Its message names SVM_DelCbSvr, and it clears one callback slot.	batch-61
+0020e588	SVM_SetCbSvrId	Its messages name SVM_SetCbSvrId, and it sets the callback of a given type and ID.	batch-61
+0020e808	SVM_ExecSvrFuncId	Its messages name SVM_ExecSvrFuncId, and it runs the callback of a given type and ID.	batch-61
+002407a0	mc_server_init	Clears the card state 01f30200 and starts its thread; 0012cef0 calls it with the settings that name the thread MC Server.	batch-10
+0024ce50	area_sound_play_spu_se	Adds a sound to the four-entry list 01f30e10 and plays it at the region's centre; the text for a full list is 'PLAY AREA SPU SE : MAX OVER!'.	batch-09
+0024de60	blood_spray_start	Prints the text "eff_blood_spray" when the hit character is missing, chooses the kind and submits effect class 0x22 at the hit point.	batch-14
+00250960	blood_spread_start	Prints the text "eff_blood_spread" when the hit character is missing, chooses the kind and submits effect class 0x23.	batch-14
+0025d190	adx_file_open	Prints 'adxFileOpen() : OK(id=%d)' or its error texts, and opens entry a0 of AFS partition 1, one file at a time.	batch-09
+0025d230	adx_file_read	Prints 'ADX File Read Buffer=%x' for an unaligned buffer and starts the CRI ADXF_ReadNw read of the open file 01f468e8.	batch-09
+0025d340	adx_file_seek	Passes offset and origin to the wrapper of CRI ADXF_Seek for the open file.	batch-09
+0025d5e0	adx_set_reload_sector	Prints "ADX:UP ReloadSector->(%d)sector" or "ADX:Down ReloadSector->(25)sector" while setting that value.	batch-3
+002782c0	fsChargeInitCtrl	Builds the control structure in the given memory and prints 'fsChargeInitCtrl:' with its parts.	batch-17
+0027ad80	map_resource_load_map	Load callback of the map(I)/map(0..3) entries in table 00394ed0; hands the loaded data to 0027ad30.	batch-37
+0027ae00	map_resource_unload_map	Unload callback of the map(n) entries in table 00394ed0; calls 0027ad30 with a zero data pointer.	batch-37
+0027ae90	map_resource_load_kg2	Load callback of the kg2(n) table entries; stores the address and sets the slot flag, or prints ???.kg2: size==0.	batch-37
+0027af00	map_resource_unload_kg2	Unload callback of the kg2(n) table entries; clears the slot flag with 001b09a0.	batch-37
+0027af20	map_resource_load_lv	Load callback of the lv(n) table entries at 00395190; sets the slot flag and address in 01daa1a0 and 01daa204.	batch-37
+0027af60	map_resource_unload_lv	Unload callback of the lv(n) table entries; clears the slot flag with 001b0980.	batch-37
+0027af80	map_resource_load_cld	Load callback of the cld(n) table entries at 003952d0; stores the address in collision cell pointer 01d96f80[slot].	batch-37
+0027afb0	map_resource_unload_cld	Unload callback of the cld(n) table entries; zeroes the collision cell pointer of the slot.	batch-37
+0027afe0	map_resource_load_uni	Load callback of the uni(G) and uni(I) entries; sets the base (slot 0) or override light sprite resource.	batch-37
+0027b020	map_resource_unload_uni	Unload callback of the uni entries; sets the base or override light sprite resource to 0.	batch-37
+0027b100	map_resource_load_cam	Load callback of the cam(n) table entries; stores the address, fills camera data defaults and rebuilds the list.	batch-37
+0027b140	map_resource_unload_cam	Unload callback of the cam(n) table entries; calls the load callback with address 0.	batch-37
+0027b170	map_resource_unload_global_tex	Unload callback of the tex(G) entry at 00395600; calls the global texture loader with 0.	batch-37
+0027b1a0	map_resource_unload_trans_tex	Unload callback of the tex(T) entry; calls the transparent texture loader with 0.	batch-37
+0027b1b0	map_resource_load_ded	Load callback of the ded(I) entry; copies the data to the scene header 01e548c0 and applies it with 001b4a40.	batch-37
+0027b210	map_resource_unload_ded	Unload callback of the ded(I) entry at 00395674; only returns 1.	batch-37
+00280060	elmalloc_find_free_segment	Returns the first unused segment record of the 32 and otherwise prints "elmalloc over num segment".	batch-40
+00280290	elmalloc_free	Unlinks the segment whose offset matches the address and otherwise prints "elalloc missing free".	batch-40
+002811f0	adx_mt_job_load_dir_info	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001fdae8 and then 00206b58, whose error text is "can't read filelist.(dvCiLoadDirInfo)".	batch-09
+00281220	adx_mt_load_dir_info	Posts job 002811f0 to the multi-thread wrapper, which calls 001fdae8 and then 00206b58, whose error text is "can't read filelist.(dvCiLoadDirInfo)".	batch-09
+00281250	adx_mt_job_load_partition	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001f86a0, the call that the game's error text in 001e26f0 names ADXF_LoadPartitionNw.	batch-09
+002812a0	adx_mt_load_partition	Posts job 00281250 to the multi-thread wrapper, which calls 001f86a0, the call that the game's error text in 001e26f0 names ADXF_LoadPartitionNw.	batch-09
+002812e0	adx_mt_job_get_partition_status	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001f8a10, whose error texts name it ADXF_GetPtStat.	batch-09
+00281310	adx_mt_get_partition_status	Posts job 002812e0 to the multi-thread wrapper, which calls 001f8a10, whose error texts name it ADXF_GetPtStat.	batch-09
+00281340	adx_mt_job_file_open	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001f8e38, whose open step 001f8da0 has error texts naming ADXF_Open.	batch-09
+00281380	adx_mt_file_open	Posts job 00281340 to the multi-thread wrapper, which calls 001f8e38, whose open step 001f8da0 has error texts naming ADXF_Open.	batch-09
+002813b0	adx_mt_job_file_open_afs	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001f8fa0, whose open step 001f8f00 has an error text naming ADXF_OpenAfs.	batch-09
+002813f0	adx_mt_file_open_afs	Posts job 002813b0 to the multi-thread wrapper, which calls 001f8fa0, whose open step 001f8f00 has an error text naming ADXF_OpenAfs.	batch-09
+00281450	adx_mt_job_file_read	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001f9500, whose error text names it ADXF_ReadNw.	batch-09
+002814a0	adx_mt_file_read	Posts job 00281450 to the multi-thread wrapper, which calls 001f9500, whose error text names it ADXF_ReadNw.	batch-09
+002814e0	adx_mt_job_file_stop	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001f9540, whose error texts name it ADXF_Stop.	batch-09
+00281510	adx_mt_file_stop	Posts job 002814e0 to the multi-thread wrapper, which calls 001f9540, whose error texts name it ADXF_Stop.	batch-09
+00281540	adx_mt_job_file_seek	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001f9818, whose error texts name it ADXF_Seek.	batch-09
+00281590	adx_mt_file_seek	Posts job 00281540 to the multi-thread wrapper, which calls 001f9818, whose error texts name it ADXF_Seek.	batch-09
+002815d0	adx_mt_job_file_get_size	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001f9990, whose error text names it ADXF_GetFsizeByte.	batch-09
+00281600	adx_mt_file_get_size	Posts job 002815d0 to the multi-thread wrapper, which calls 001f9990, whose error text names it ADXF_GetFsizeByte.	batch-09
+00281630	adx_mt_job_file_get_sectors_read	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001f9a10, whose error text names it ADXF_GetNumReadSct.	batch-09
+00281660	adx_mt_file_get_sectors_read	Posts job 00281630 to the multi-thread wrapper, which calls 001f9a10, whose error text names it ADXF_GetNumReadSct.	batch-09
+00281690	adx_mt_job_file_get_status	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001f9a40, whose error text names it ADXF_GetStat.	batch-09
+002816c0	adx_mt_file_get_status	Posts job 00281690 to the multi-thread wrapper, which calls 001f9a40, whose error text names it ADXF_GetStat.	batch-09
+00281710	adx_mt_job_stream_create	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001fdea8, whose error text names it ADXT_Create.	batch-09
+00281760	adx_mt_stream_create	Posts job 00281710 to the multi-thread wrapper, which calls 001fdea8, whose error text names it ADXT_Create.	batch-09
+002817a0	adx_mt_job_stream_start_afs	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001ffad8, whose error texts name it ADXT_StartAfs.	batch-09
+002817c0	adx_mt_stream_start_afs	Posts job 002817a0 to the multi-thread wrapper, which calls 001ffad8, whose error texts name it ADXT_StartAfs.	batch-09
+002817e0	adx_mt_job_stream_stop	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001fe620, whose error text names it ADXT_Stop.	batch-09
+002817f0	adx_mt_stream_stop	Posts job 002817e0 to the multi-thread wrapper, which calls 001fe620, whose error text names it ADXT_Stop.	batch-09
+00281810	adx_mt_job_stream_get_status	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001fe708, whose error text names it ADXT_GetStat.	batch-09
+00281840	adx_mt_stream_get_status	Posts job 00281810 to the multi-thread wrapper, which calls 001fe708, whose error text names it ADXT_GetStat.	batch-09
+00281870	adx_mt_job_stream_get_time	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001fe970, whose error text names it ADXT_GetTime.	batch-09
+00281890	adx_mt_stream_get_time	Posts job 00281870 to the multi-thread wrapper, which calls 001fe970, whose error text names it ADXT_GetTime.	batch-09
+002818b0	adx_mt_job_stream_set_volume	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001fef08, whose error text names it ADXT_SetOutVol.	batch-09
+002818d0	adx_mt_stream_set_volume	Posts job 002818b0 to the multi-thread wrapper, which calls 001fef08, whose error text names it ADXT_SetOutVol.	batch-09
+002818f0	adx_mt_job_stream_set_reload_sectors	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001ff038, whose error text names it ADXT_SetReloadSct.	batch-09
+00281910	adx_mt_stream_set_reload_sectors	Posts job 002818f0 to the multi-thread wrapper, which calls 001ff038, whose error text names it ADXT_SetReloadSct.	batch-09
+00281930	adx_mt_job_stream_is_buffer_safe	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001ff218, whose error text names it ADXT_IsIbufSafety.	batch-09
+00281960	adx_mt_stream_is_buffer_safe	Posts job 00281930 to the multi-thread wrapper, which calls 001ff218, whose error text names it ADXT_IsIbufSafety.	batch-09
+00281990	adx_mt_job_stream_pause	Job body run by the multi-thread wrapper: unpacks the arguments and calls 001ff4f0, whose error text names it ADXT_Pause.	batch-09
+002819b0	adx_mt_stream_pause	Posts job 00281990 to the multi-thread wrapper, which calls 001ff4f0, whose error text names it ADXT_Pause.	batch-09
+00281d70	adx_mt_job_startup	First job of the worker thread; it only prints 'multi thread safe adx wrapper service: started.'	batch-09
+00281d80	adx_mt_start	Creates the semaphores and the worker thread of the service whose text is 'multi thread safe adx wrapper service', on the stack listed as 'ADX MT WRAPPER'.	batch-09
+00281e60	fsAdxfInit	Carves the handle pool and 2048-byte sector buffers and creates the semaphores, and its caller 00152d40 prints the result with the text 'fsAdxfInit: ret=%d cache=%d,remain=%d'.	batch-17
+002a9cc0	item_get_combine_result	Takes a list of combined item numbers and returns the product 0x70-0x74, printing debug texts that begin Use/Combine.	batch-18
+002aaef0	item_menu_get_work_used	Returns the allocation cursor minus the work base, printed by the debug text "IMS Work Used/Remain".	batch-30
+002aaf10	item_menu_get_work_free	Returns the work size minus the used bytes, printed by the debug text "IMS Work Used/Remain".	batch-30
+002b1420	item_menu_select	The function passes its name "ItemMenuSelect" and file item_menu_select.c to its debug print.	batch-30
+002b3a20	movie_player_select	Picks the path by number from a table of data/movie/*.pss names and converts subtitle times in seconds to frames.	batch-35
+002b72f0	movie_def_main_thread	Endless yield loop run by the thread that the game itself names MOVIE defMain.	batch-35
+002b7eb0	movie_input_add_dma	Turns full blocks into DMA tags and restarts the channel; reports DMA ADD not active.	batch-35
+002b8e60	movie_video_decode_thread	Body of the thread the game names MOVIE video dec: resets the buffers, decodes and sets state 3.	batch-35
+002b8ef0	movie_video_decode_pictures	Loops getting pictures into the frame queue and builds their packets; reports sceMpegGetPicture() decode error.	batch-35
+002f4510	game_over_screen_run	Loads pictures 116 and 117 (sys_over_1.tex, sys_over_2_tr.tex), draws them, adds game over points and leaves on a button or when the stream stops.	batch-30
+002f5180	coming_soon_screen_run	Loads picture 113 (data/pic/sy/sys_coming.tex), fades it in and waits for a button or 12 seconds; called by the main state machine.	batch-30
+0031d070	save_file_get_icon_title	Copies the Shift-JIS title "SILENT HILL 3 File" and returns the length of its first part for the line break.	batch-13
+0031d0c0	save_file_make_icon_sys	Builds the 0x3c4-byte icon.sys block with "PS2D", title, lights and the icon file name three times.	batch-13
+0031f240	save_card_find_sh2_file	Searches the card for both product codes and prints "MC: found sh2 savefile." when one exists.	batch-13
+00321210	save_menu_load_files	Loads "data/sys/icon.ico", "data/sys/icon.sub" and the background picture for the menu.	batch-13
+00321850	save_file_load_icon	Loads "data/sys/icon.ico" or "data/sys/icon.sub" and waits until the file is read.	batch-13
+00326e30	save_file_get_region	Returns the constant that picks the BASLUS, BESLES, BISLPM or BKSLKA product code in the save name functions.	batch-13
+00326e40	save_file_get_name	Copies the Silent Hill 3 save name of the region, such as BASLUS-20622File, to the output.	batch-13
+00326ee0	save_file_get_sh2_name	Copies the product code such as BASLUS-20228, which 0031f240 searches for before printing "MC: found sh2 savefile.".	batch-13
+00326f80	save_file_get_sh2_alt_name	Copies a second set of product codes such as BESLES-51156, used by 0031f240 as the second search for a "sh2 savefile".	batch-13
+003270a0	save_file_get_sh2_search_path	Writes "/", the first Silent Hill 2 product code and "*"; the search is logged as "MC: start to check files".	batch-13
+00327100	save_file_get_sh2_alt_search_path	Writes "/", the second Silent Hill 2 product code and "*" for the same logged search in 0031f240.	batch-13
+00327230	save_file_get_icon_pattern	Copies the text "icon*", used to search the icon files in the save folder.	batch-13
+00327240	save_file_find_icon_index	Compares a name with "icon.sys" and "icon.ico" and returns 0, 1 or -1.	batch-13
+003377f0	boot_logo_upload	Uploads the 192 by 32 picture at 003af260 to video memory; the picture itself shows the words "SILENT HILL 3".	batch-15
+00337900	boot_logo_draw	Draws one textured sprite from the address 0x2400 where 003377f0 put the "SILENT HILL 3" picture, and waits for it.	batch-15
+00337ab0	boot_logo_show	Sets the display, uploads and draws the "SILENT HILL 3" picture; main calls it once while the game starts.	batch-15
+00349608	kernel_put_tlb_entry	Kernel table maps call 0x55 here; it checks EntryHi, writes a random TLB entry and returns its index.	batch-61
+00349698	kernel_set_tlb_entry	Kernel table maps call 0x56 here; it writes the four TLB registers at a given index below 48.	batch-61
+003496d8	kernel_get_tlb_entry	Kernel table maps call 0x57 here; it reads the TLB entry at an index into four pointers.	batch-61
+00349728	kernel_probe_tlb_entry	Kernel table maps call 0x58 here; it probes for an EntryHi and returns the index and contents.	batch-61
+00349778	kernel_expand_scratch_pad	Kernel table maps call 0x59 here; it maps or removes extra scratchpad pages at 0x70004000 in 4 KB units.	batch-61
+00349cc8	kernel_get_osd_config_param	Kernel table maps call 0x4b here; it copies the stored configuration word fields to the caller.	batch-61
+00349d78	kernel_set_osd_config_param	Kernel table maps call 0x4a here; it copies the caller's configuration word fields into the store.	batch-61
+00349ee8	kernel_get_osd_config_param2	Kernel table maps call 0x6f here; it reads a size and offset of the 128 byte settings block.	batch-61
+00349f90	kernel_set_osd_config_param2	Kernel table maps call 0x6e here; it writes a size and offset of the 128 byte settings block.	batch-61
+0034a6a8	kernel_release_alarm	Kernel table maps calls 0xfd and 0xff here; it removes the alarm with an ID and returns a time or -1.	batch-61
+0034a848	kernel_set_alarm	Kernel table maps calls 0xfc and 0xfe here; it passes the time, handler and argument to the alarm list.	batch-61
+church_02:01f6f8e0	church_02_use_eye_of_night_card	Runs the tarot card door with item 0x4a preselected; the item table 003a9150 gives this item the picture it_eye_of_night, and 01f71370 shows the name Eye of Night for it.	batch-19
+church_02:01f6f900	church_02_use_hanged_man_card	Runs the tarot card door with item 0x4d preselected; the item table 003a9150 gives this item the picture it_hanged_man, and 01f71370 shows the name Hanged Man for it.	batch-19
+church_02:01f6f910	church_02_use_high_priestess_card	Runs the tarot card door with item 0x50 preselected; the item table 003a9150 gives this item the picture it_priestess, and 01f71370 shows the name High Priestess for it.	batch-19
+hospital_f_00:01f6d680	hospital_f_00_view_hospital_map	Shows picture 186, which the picture table names mpb_hospital_b1f, with message 0x1d.	batch-16
+hospital_f_00:01f6e050	hospital_f_00_use_remover	Event that needs item 63, which the item table pictures as it_remover; fades picture hpcc_ad2 into hpcc_ad3 between two messages.	batch-16
+hospital_f_03:01f6d680	hospital_f_03_take_submachine_gun	Shows the popup for item 12, which the item table pictures as it_submachine_gun, and adds it.	batch-16
+hospital_f_03:01f6dcb0	hospital_f_03_use_camera	Event that needs item 65, which the item table pictures as it_camera; plays the camera scene and shows the picture with the keypad code.	batch-16
+mall_b_00:01f6d680	mall_b_00_take_radio	Shows the popup for item 31, which the item table pictures as it_radio, adds it and switches it on.	batch-16
+mall_b_01:01f6e1c0	mall_b_01_use_walnut	Event that needs item 46, which the item table pictures as it_walnut; fades picture muf1_vi2 into muf1_vi3 between two messages.	batch-16
+mall_b_02:01f6d820	mall_b_02_take_cooked_key	Shows the popup for item 47, which the item table pictures as it_cooked_key, and adds it.	batch-16
+mall_f_00:01f6e0c0	mall_f_00_take_mall_map	Shows picture 0xb6, which the picture table names mpb_mall_1f, with the message about getting the shopping mall map.	batch-19
+sewer_00:01f6d870	sewer_00_take_underpass_map	Shows picture mpb_under_a with the message about getting the underpass map.	batch-19
+subway_00:01f6d7d0	subway_00_take_subway_map	Shows picture mpb_sub_a with the message about getting the subway map.	batch-19
+subway_00:01f6de90	subway_00_take_shotgun	Asks about the gift box, adds item 11, pictured as it_shot_gun, and reports getting the shotgun.	batch-19

@@ -1,0 +1,50 @@
+{
+  "owner": "sol-16",
+  "key": "found-001fbc38",
+  "bodyBytes": 68,
+  "source": "ceeda74905ffaf52a05148d7b07c04f5b0691f2794c65896282e3d1f56053565",
+  "compiler": "59ec92b3f9f3513e0633331af304733e3094de30884e662a8cb584a51c1c42b5",
+  "assembler": "b8cfdb6ecb6931642914020f92a62e653378f57230eed4895f69afa050d47b5e",
+  "runtime": "8f2e7011095c19e49e6e744ab18feadb63be37ec69b38b2d9eb3ed2698948722",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0",
+    "-ffunction-sections"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-296"
+  ],
+  "linked": "unit",
+  "spanBytes": 68,
+  "compiledBytes": 68,
+  "text": "05f6f1e789a870e62684f4e8afadaf83cce46f98bd5ea63bcdce311125b5279b",
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "FUN_0020b6c0": "0x0020b6c0",
+      "FUN_0020b738": "0x0020b738"
+    },
+    "relocations": 3,
+    "sections": [
+      {
+        "id": "001fbc38",
+        "address": 2079800,
+        "bytes": 20,
+        "sha256": "2d2cf191d28f3600ac7cfad521fffb1a520ccc134f46ef223c082a31e75e1801"
+      },
+      {
+        "id": "0020b690",
+        "address": 2143888,
+        "bytes": 48,
+        "sha256": "487cf41283318aaccfae494b79206fc14171d84b88155dd3f4773989d3767ab6"
+      }
+    ]
+  },
+  "differences": 0,
+  "exact": true
+}

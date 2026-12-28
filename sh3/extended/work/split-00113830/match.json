@@ -1,0 +1,37 @@
+{
+  "owner": "astra-03",
+  "key": "split-00113830",
+  "bodyBytes": 540,
+  "spanBytes": 556,
+  "compiledBytes": 556,
+  "source": "fca750ff9dfa4fa97c82dc78581106c183954c5713fbf246953d01039d94b61e",
+  "text": "968330ed196ca8948808d1db2b86dc5df429cbc405be75d3551f729205937c36",
+  "compiler": "59ec92b3f9f3513e0633331af304733e3094de30884e662a8cb584a51c1c42b5",
+  "assembler": "b8cfdb6ecb6931642914020f92a62e653378f57230eed4895f69afa050d47b5e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-296"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "D_003bb500": "0x003bb500",
+      "__udivdi3": "0x00123330",
+      "__umoddi3": "0x001238b0",
+      "__muldi3": "0x00122590"
+    },
+    "relocations": 7
+  },
+  "runtime": "8f2e7011095c19e49e6e744ab18feadb63be37ec69b38b2d9eb3ed2698948722",
+  "differences": 0,
+  "exact": true
+}

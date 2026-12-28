@@ -1,0 +1,47 @@
+{
+  "owner": "terra-03",
+  "key": "split-001fcb68",
+  "bodyBytes": 32,
+  "source": "38219ca8bdbf4ce2e25b9eba9b7b94d0434329958f52d1765b553c6b4236cbed",
+  "compiler": "59ec92b3f9f3513e0633331af304733e3094de30884e662a8cb584a51c1c42b5",
+  "assembler": "b8cfdb6ecb6931642914020f92a62e653378f57230eed4895f69afa050d47b5e",
+  "runtime": "8f2e7011095c19e49e6e744ab18feadb63be37ec69b38b2d9eb3ed2698948722",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0",
+    "-ffunction-sections"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-296"
+  ],
+  "linked": "unit",
+  "spanBytes": 32,
+  "compiledBytes": 32,
+  "text": "de36d2eb268041deef5cc0b896bb3b9f9b977d6257431efd805cbdba184c7df6",
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {},
+    "relocations": 1,
+    "sections": [
+      {
+        "id": "001f5040",
+        "address": 2052160,
+        "bytes": 8,
+        "sha256": "9a5de131a3db815e1c5eb97337ed15270c0009b382434022e99eb4314d8e29f1"
+      },
+      {
+        "id": "001fcb68",
+        "address": 2083688,
+        "bytes": 24,
+        "sha256": "35b501cebf892260cff24a35fbf1b2b9fb98af73210270a762a75e61722fc5b7"
+      }
+    ]
+  },
+  "differences": 0,
+  "exact": true
+}

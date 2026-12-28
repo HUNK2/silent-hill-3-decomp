@@ -1,0 +1,83 @@
+{
+  "owner": "astra-03",
+  "key": "main-00267220",
+  "bodyBytes": 8616,
+  "spanBytes": 8616,
+  "compiledBytes": 8616,
+  "source": "eeb3dc79a54f857b410c593d4268a1985852fe68713ae64dfcf3cdd6c68e29e8",
+  "text": "7279c4165a6c22b9787e4b0a4911bdaff1e3f10e0542f83f376b07faf17dd3a1",
+  "compiler": "c894c769efbce7938f7c334ee408e6e3c1fae2da033e02cbdecfe9f88210f236",
+  "flags": [
+    "-c",
+    "-O3,p",
+    "-sym=off,noelf",
+    "-sdatathreshold",
+    "0",
+    "-cwd",
+    "source"
+  ],
+  "options": [],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "FUN_001e0160": "0x001e0160",
+      "FUN_0019a920": "0x0019a920",
+      "FUN_001e21c0": "0x001e21c0",
+      "FUN_002693d0": "0x002693d0",
+      "FUN_00270230": "0x00270230",
+      "FUN_0019aa80": "0x0019aa80",
+      "FUN_0019aa30": "0x0019aa30",
+      "FUN_0012b7a8": "0x0012b7a8",
+      "FUN_00214420": "0x00214420",
+      "FUN_00214410": "0x00214410",
+      "FUN_00267210": "0x00267210",
+      "FUN_0018fe60": "0x0018fe60",
+      "FUN_0015dcd0": "0x0015dcd0",
+      "FUN_00285aa0": "0x00285aa0",
+      "FUN_002701d0": "0x002701d0",
+      "FUN_00213ea0": "0x00213ea0",
+      "FUN_00170810": "0x00170810",
+      "FUN_00199af0": "0x00199af0",
+      "FUN_00213e70": "0x00213e70"
+    },
+    "relocations": 245,
+    "sections": [
+      {
+        "id": "00267220",
+        "address": 2519584,
+        "bytes": 8616,
+        "sha256": "7279c4165a6c22b9787e4b0a4911bdaff1e3f10e0542f83f376b07faf17dd3a1"
+      }
+    ],
+    "rodataSections": [
+      {
+        "address": 3956048,
+        "bytes": 40,
+        "sha256": "28ffc8f540a6a5934cc1188ed65037ca608f375bf1fc85b956ed0067d6f72de8"
+      },
+      {
+        "address": 3956096,
+        "bytes": 40,
+        "sha256": "caa0904a42010d2610a4e3fe96d5e1d62744efe6c4fdfd8311b495641ce44395"
+      },
+      {
+        "address": 3956144,
+        "bytes": 32,
+        "sha256": "bda8c8a13f7b570ddbceeb821879256f09f08977a95c8f4fdb04805f4e85d19d"
+      },
+      {
+        "address": 3956176,
+        "bytes": 36,
+        "sha256": "45440c7044fb21f51c5403cc06a7f2de843420cb1d64dc0ec17b29f8755e31b9"
+      },
+      {
+        "address": 3956224,
+        "bytes": 72,
+        "sha256": "b6fe6b6fbc88af44c0a18d83ce8241672cf5bd25af9e0cae1f32ffa995d0c6e0"
+      }
+    ]
+  },
+  "differences": 0,
+  "exact": true
+}

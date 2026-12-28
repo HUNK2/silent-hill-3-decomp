@@ -1,0 +1,6 @@
+{
+  "game/cutscene/cutscene_screen_effects.c": 20000,
+  "game/effect/room_screen_effects.c": 20000,
+  "stages/hospital_f_02.c": 6000,
+  "stages/mall_b_02.c": 6000
+}

@@ -1,0 +1,42 @@
+{
+  "owner": "sol-claude-18",
+  "key": "main-0010a728",
+  "bodyBytes": 148,
+  "spanBytes": 148,
+  "compiledBytes": 148,
+  "source": "7d517fb1c63c40f92d3ad0a24fd42fa0ea02765b2e943cbd8bfeaf67cd4f7a64",
+  "text": "e11bdf58d1fcda087fd91c2701d92369e8b8a0002ecb6cbd9afd9d441e0c1840",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "D_0034ac14": "0x0034ac14",
+      "D_0034ac54": "0x0034ac54",
+      "FUN_00100a80": "0x00100a80",
+      "D_0034ac20": "0x0034ac20",
+      "FUN_00100a70": "0x00100a70",
+      "D_0034ac28": "0x0034ac28",
+      "D_0034ac2c": "0x0034ac2c",
+      "FUN_001096a0": "0x001096a0",
+      "FUN_00102ef0": "0x00102ef0",
+      "FUN_001096e8": "0x001096e8"
+    },
+    "relocations": 20
+  },
+  "differences": 0,
+  "exact": true
+}

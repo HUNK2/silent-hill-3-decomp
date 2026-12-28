@@ -1,0 +1,35 @@
+{
+  "owner": "sol-37",
+  "key": "found-00120fa0",
+  "bodyBytes": 32,
+  "spanBytes": 32,
+  "compiledBytes": 32,
+  "source": "2fc64ab80ddb42170657a58cab3bc34e7ca882820fcbdcf899c24fab5b83bcd8",
+  "text": "44a4230b262ba5d27be19374e75e69c12bd8a9143b307acde029c4251a41d323",
+  "compiler": "59ec92b3f9f3513e0633331af304733e3094de30884e662a8cb584a51c1c42b5",
+  "assembler": "b8cfdb6ecb6931642914020f92a62e653378f57230eed4895f69afa050d47b5e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-296",
+    "--ps2-divide"
+  ],
+  "linked": false,
+  "linkage": null,
+  "runtime": "8f2e7011095c19e49e6e744ab18feadb63be37ec69b38b2d9eb3ed2698948722",
+  "hardware": {
+    "kind": "divide",
+    "header": "vu-divide-v1.h",
+    "sha256": "9da874f29405ee0ed042227f9ee75b7f592e809261267b0e5f84a6e7ca924b6e",
+    "translationUnit": "bb6f8ea14ec5ee679dacd50dde090e50f70f31fbfb1cdab9fdacd5a8919d15c9"
+  },
+  "differences": 0,
+  "exact": true
+}

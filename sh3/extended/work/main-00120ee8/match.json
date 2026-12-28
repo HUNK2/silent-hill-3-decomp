@@ -1,0 +1,32 @@
+{
+  "owner": "sol-31",
+  "key": "main-00120ee8",
+  "bodyBytes": 68,
+  "spanBytes": 68,
+  "compiledBytes": 68,
+  "source": "32b24a69856aba002c6c0f53e37d4afd79e230638c825181b2b85a2fc6769c3d",
+  "text": "a24c43ed890a0924cee2a8ec27e6c6bd2e76495ad7af9b94b6e7c05353a961e9",
+  "compiler": "c894c769efbce7938f7c334ee408e6e3c1fae2da033e02cbdecfe9f88210f236",
+  "flags": [
+    "-c",
+    "-O3,p",
+    "-sym=off,noelf",
+    "-sdatathreshold",
+    "0",
+    "-cwd",
+    "source"
+  ],
+  "options": [
+    "--ps2-transpose"
+  ],
+  "linked": false,
+  "linkage": null,
+  "hardware": {
+    "kind": "transpose",
+    "header": "ee-transpose-v1.h",
+    "sha256": "f50b5b1c0125d4ab2d9c8b6e3a74e7b8a6dc0ed87d168b60d27bf5308f045798",
+    "translationUnit": "a1dda5c6a50182af3b30979637442ce3f71a9eac4120a2a48482f4d045c8a59e"
+  },
+  "differences": 0,
+  "exact": true
+}

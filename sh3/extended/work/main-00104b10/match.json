@@ -1,0 +1,48 @@
+{
+  "owner": "astra-03",
+  "key": "main-00104b10",
+  "bodyBytes": 644,
+  "spanBytes": 644,
+  "compiledBytes": 644,
+  "source": "ed6df6e1c5d16d416a3650c1d301d1e6539c40ffba9fbcdc804bd4d46208f713",
+  "text": "25d42416f49db9cd4f0ba5332841dbe4dbdd46a4ff4073d1349c7113f1af24f8",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "D_003cb400": "0x003cb400",
+      "FUN_00104738": "0x00104738",
+      "D_003495a4": "0x003495a4",
+      "FUN_00104840": "0x00104840",
+      "FUN_00104a48": "0x00104a48",
+      "FUN_00104768": "0x00104768",
+      "FUN_00104268": "0x00104268",
+      "D_003cc900": "0x003cc900",
+      "D_003cc040": "0x003cc040",
+      "FUN_00100a60": "0x00100a60",
+      "D_003ccb00": "0x003ccb00",
+      "FUN_00103ae8": "0x00103ae8",
+      "FUN_00100a70": "0x00100a70",
+      "FUN_00100aa0": "0x00100aa0",
+      "D_003495b0": "0x003495b0",
+      "FUN_00100a80": "0x00100a80"
+    },
+    "relocations": 37
+  },
+  "differences": 0,
+  "exact": true
+}

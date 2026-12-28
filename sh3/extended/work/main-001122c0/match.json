@@ -1,0 +1,35 @@
+{
+  "owner": "sol-10",
+  "key": "main-001122c0",
+  "bodyBytes": 100,
+  "spanBytes": 100,
+  "compiledBytes": 100,
+  "source": "37aab634841203305e75754dfb2eb633e5e122ee085f7767213ae6f1a6c0ff5e",
+  "text": "cd01c16bc0154bea21fcde401e1312cd5f2d895389ad74b0eb6569f005469f26",
+  "compiler": "59ec92b3f9f3513e0633331af304733e3094de30884e662a8cb584a51c1c42b5",
+  "assembler": "b8cfdb6ecb6931642914020f92a62e653378f57230eed4895f69afa050d47b5e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-296"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "D_0034c978": "0x0034c978",
+      "__muldi3": "0x00122590"
+    },
+    "relocations": 3
+  },
+  "runtime": "8f2e7011095c19e49e6e744ab18feadb63be37ec69b38b2d9eb3ed2698948722",
+  "differences": 0,
+  "exact": true
+}

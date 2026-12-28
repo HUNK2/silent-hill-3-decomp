@@ -1,0 +1,35 @@
+{
+  "owner": "sol-10",
+  "key": "found-001009c0",
+  "bodyBytes": 16,
+  "spanBytes": 16,
+  "compiledBytes": 16,
+  "source": "b7ecfd0feabad3298453ded0fa11e101f23635626648d8ea6a08b0bd832c14a1",
+  "text": "88c0a2ff039963b5c7cfa047ff672913fe5768ec87585ae7078f6625b6efc41d",
+  "compiler": "59ec92b3f9f3513e0633331af304733e3094de30884e662a8cb584a51c1c42b5",
+  "assembler": "b8cfdb6ecb6931642914020f92a62e653378f57230eed4895f69afa050d47b5e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-296",
+    "--ps2-syscall"
+  ],
+  "linked": false,
+  "linkage": null,
+  "runtime": "8f2e7011095c19e49e6e744ab18feadb63be37ec69b38b2d9eb3ed2698948722",
+  "hardware": {
+    "kind": "syscall",
+    "header": "ee-syscall-v1.h",
+    "sha256": "cef1672510d4f2d669bf28c10c3f940d991a43be094d746f5e63d2489beb7591",
+    "translationUnit": "ce8c6b42361d1e0c2e221de35e355cd11339e54aff16e4f5dcb3c80a8543e7d6"
+  },
+  "differences": 0,
+  "exact": true
+}

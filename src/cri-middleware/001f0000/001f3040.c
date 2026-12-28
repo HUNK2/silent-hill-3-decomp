@@ -1,0 +1,1 @@
+void func(char *p, float x) { *(float *)(p + (36)) = x; }

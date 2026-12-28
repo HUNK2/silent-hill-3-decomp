@@ -1,0 +1,27 @@
+{
+  "owner": "terra-claude-17",
+  "key": "main-00103cd8",
+  "bodyBytes": 60,
+  "spanBytes": 60,
+  "compiledBytes": 60,
+  "source": "3913b8f23f02d4176614c80922ac58665f70ac827b600519f27f245f79d4fec4",
+  "text": "11ecce3b9e1c0d7ff8a0e85711c57967b608e6ce193553cdb0aa8909957a4bfc",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc"
+  ],
+  "linked": false,
+  "linkage": null,
+  "differences": 0,
+  "exact": true
+}

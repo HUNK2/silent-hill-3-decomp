@@ -1,0 +1,1 @@
+extern int loadfile_load_elf_common(int,int,int,int); int f(int a,int b,int c) { return loadfile_load_elf_common(a,b,c,1); }

@@ -1,0 +1,47 @@
+{
+  "owner": "sol-02",
+  "key": "main-002f1b50",
+  "bodyBytes": 156,
+  "spanBytes": 156,
+  "compiledBytes": 156,
+  "source": "1c7c7c82638fd964277e3005ef4b9b2592406ac92186403ad4ecc8bd5ecbe3a4",
+  "text": "fe46b9b08c8c1f0555b897167bbd675cd7474c0b312919f17da5fea9bd83b0b2",
+  "compiler": "c894c769efbce7938f7c334ee408e6e3c1fae2da033e02cbdecfe9f88210f236",
+  "flags": [
+    "-c",
+    "-O3,p",
+    "-sym=off,noelf",
+    "-sdatathreshold",
+    "0",
+    "-cwd",
+    "source"
+  ],
+  "options": [],
+  "linked": "unit",
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "D_01f69f80": "0x01f69f80",
+      "FUN_002f17c0": "0x002f17c0",
+      "FUN_0015dc20": "0x0015dc20",
+      "FUN_002f1d50": "0x002f1d50"
+    },
+    "relocations": 23,
+    "sections": [
+      {
+        "id": "002f1b50",
+        "address": 3087184,
+        "bytes": 156,
+        "sha256": "fe46b9b08c8c1f0555b897167bbd675cd7474c0b312919f17da5fea9bd83b0b2"
+      },
+      {
+        "id": "002f05e0",
+        "address": 3081696,
+        "bytes": 180,
+        "sha256": "faf0d8d221fb96993482826544495c79dc4c838ed9c1a24101cceca391774007"
+      }
+    ]
+  },
+  "differences": 0,
+  "exact": true
+}

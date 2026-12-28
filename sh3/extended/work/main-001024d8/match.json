@@ -1,0 +1,46 @@
+{
+  "owner": "astra-claude-17",
+  "key": "main-001024d8",
+  "bodyBytes": 1516,
+  "spanBytes": 1516,
+  "compiledBytes": 1516,
+  "source": "b761c443f8a6f6010bd1ca62b245983f28a6999bb0e77fa61f063f8d0a5785b3",
+  "text": "df05fdf7b861b03ca50379b5b759770ea69d9b7742f08bb107e74797e5c424b3",
+  "compiler": "124f7c6870b7facbaecbc51f0b87c0aad46db5f6ed491c21638e1da991e45be5",
+  "assembler": "5ae3c981bb4e105bd1edfc48c11f15a932dbbf4680be46edc46c55a869885f9e",
+  "flags": [
+    "-quiet",
+    "-O2",
+    "-G0"
+  ],
+  "asFlags": [
+    "-G0",
+    "-EL"
+  ],
+  "options": [
+    "--ee-gcc"
+  ],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "FUN_001096a0": "0x001096a0",
+      "D_0034950c": "0x0034950c",
+      "__moddi3": "0x00122ca0",
+      "__divdi3": "0x00122608",
+      "__umoddi3": "0x001238b0",
+      "__udivdi3": "0x00123330",
+      "FUN_00124120": "0x00124120",
+      "FUN_00102370": "0x00102370",
+      "FUN_001096e8": "0x001096e8"
+    },
+    "relocations": 35,
+    "rodata": {
+      "address": 3911632,
+      "bytes": 292,
+      "sha256": "1002e07ac7a05c563d527f9af2f5f05f58934483fc0ead8faab5309d78117f19"
+    }
+  },
+  "differences": 0,
+  "exact": true
+}

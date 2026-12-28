@@ -1,0 +1,1 @@
+The exact version of this function has its record in sh3/extended/work or sh3/assembly.

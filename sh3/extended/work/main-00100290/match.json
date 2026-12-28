@@ -1,0 +1,32 @@
+{
+  "owner": "sol-claude-20",
+  "key": "main-00100290",
+  "bodyBytes": 252,
+  "spanBytes": 252,
+  "compiledBytes": 252,
+  "source": "c802ec1e1895d35c9c069cd76d714972be137197d2cbbf9264e29a49f070fed1",
+  "text": "ef53064866944443437875898d45302c36a93fa70ed4ae8e479e62a1d6ec6ec1",
+  "compiler": "c894c769efbce7938f7c334ee408e6e3c1fae2da033e02cbdecfe9f88210f236",
+  "flags": [
+    "-c",
+    "-O3,p",
+    "-sym=off,noelf",
+    "-sdatathreshold",
+    "0",
+    "-cwd",
+    "source"
+  ],
+  "options": [],
+  "linked": true,
+  "linkage": {
+    "linker": "8df92c6060a3b001e57b63980b2a51c16f8e7113920af17df4a0053ce75a1cfd",
+    "bindings": {
+      "FUN_001001e0": "0x001001e0",
+      "FUN_0019bb40": "0x0019bb40",
+      "FUN_00100230": "0x00100230"
+    },
+    "relocations": 3
+  },
+  "differences": 0,
+  "exact": true
+}
